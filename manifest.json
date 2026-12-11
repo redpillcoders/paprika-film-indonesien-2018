@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "client": "paprikarider",
+  "project": "indonesien-2018",
+  "title": "Indonesien 2018",
+  "mode": "documentary",
+  "phase": "brief",
+  "created": "2026-12-11T20:14:20Z",
+  "updated": "2026-12-11T20:14:20Z",
+  "storage": {
+    "primary": "local",
+    "backup": null,
+    "archive": null
+  },
+  "assets": [],
+  "derivatives": [],
+  "deliverables": []
+}

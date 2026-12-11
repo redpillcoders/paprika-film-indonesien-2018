@@ -1,0 +1,27 @@
+# Rohmaterial und große Medien nie ins Repo (liegen auf dem Mac / Google Drive)
+01_source_video/**
+02_source_images/**
+03_audio/**
+05_proxies/album/**
+05_proxies/contact/**
+05_proxies/scenes/**
+07_edit_project/**/*.mp4
+08_vfx/**/*.mp4
+09_review/renders/**
+10_exports/**
+11_delivery/**
+*.mov
+*.MOV
+*.mxf
+*.nef
+*.NEF
+*.dng
+# Generierte Takes (PNG) bleiben lokal; Protokolle (shot.json, costs.jsonl) werden versioniert
+08_vfx/**/*.png
+00_brief/referenzen/google_photos/**
+00_brief/referenzen/tagesboegen/**
+# Arbeitsdateien
+__pycache__/
+*.tmp.*
+.DS_Store
+!**/.gitkeep

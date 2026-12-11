@@ -1,0 +1,1 @@
+eq=saturation=0.95:gamma=1.06,curves=r='0/0.0 0.25/0.22 0.5/0.53 0.75/0.82 1/1.0':g='0/0.03 0.25/0.25 0.5/0.52 0.75/0.79 1/0.98':b='0/0.06 0.25/0.26 0.5/0.48 0.75/0.71 1/0.90',curves=master='0/0.0 0.2/0.19 0.5/0.54 0.8/0.86 1/0.99',huesaturation=hue=12:saturation=-0.05:colors=g:strength=1.5,huesaturation=hue=4:saturation=-0.1:colors=y,huesaturation=hue=-6:colors=c+b

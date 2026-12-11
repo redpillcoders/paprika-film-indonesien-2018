@@ -1,0 +1,25 @@
+{
+  "approvals": [
+    {
+      "gate": "concept",
+      "status": "open",
+      "by": null,
+      "at": null,
+      "files": []
+    },
+    {
+      "gate": "rough-cut",
+      "status": "open",
+      "by": null,
+      "at": null,
+      "files": []
+    },
+    {
+      "gate": "final",
+      "status": "open",
+      "by": null,
+      "at": null,
+      "files": []
+    }
+  ]
+}
