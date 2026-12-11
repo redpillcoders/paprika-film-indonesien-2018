@@ -1,0 +1,2988 @@
+{
+  "version": "1.4.0",
+  "target_path": "skills/zeichnung-real-uebergang",
+  "overall_passed": true,
+  "overall_status": "passed",
+  "incomplete_scans": [],
+  "total_validators": 13,
+  "total_skipped": 0,
+  "total_advisory_skipped": 0,
+  "total_errors": 0,
+  "total_warnings": 28,
+  "severity_counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 6,
+    "low": 7
+  },
+  "finding_counts": {
+    "raw_occurrences": 24,
+    "distinct_occurrences": 24,
+    "unique_findings": 24,
+    "duplicates_removed": 0,
+    "occurrences_grouped": 0,
+    "raw_by_severity": {
+      "critical": 0,
+      "high": 0,
+      "medium": 6,
+      "low": 7,
+      "info": 11
+    },
+    "unique_by_severity": {
+      "critical": 0,
+      "high": 0,
+      "medium": 6,
+      "low": 7,
+      "info": 11
+    }
+  },
+  "finding_groups": [
+    {
+      "finding_id": "SEF-017aa1c770be2947806e",
+      "category": "HARNESS",
+      "severity": "info",
+      "check_name": "OC-ALLOWED-TOOLS",
+      "message": "opencode: allowed-tools is ignored by OpenCode.",
+      "suggestion": "Don't rely on allowed-tools to restrict tools; use the harness's permission settings.",
+      "metadata": {
+        "harness": "opencode",
+        "effect": "advisory",
+        "verified_version": "1.19.5",
+        "verified_date": "2026-11-01"
+      },
+      "validators": [
+        "Harness Compatibility"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "SEO-3cb4243dad50d9322f5f",
+          "validator": "Harness Compatibility",
+          "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "line_number": null
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "finding_id": "SEF-03e029934351881ba688",
+      "category": "HARNESS",
+      "severity": "info",
+      "check_name": "OC-RELOAD",
+      "message": "opencode: Skill list and text are cached at startup; edits need a restart.",
+      "suggestion": null,
+      "metadata": {
+        "harness": "opencode",
+        "effect": "advisory",
+        "verified_version": "1.19.5",
+        "verified_date": "2026-11-01"
+      },
+      "validators": [
+        "Harness Compatibility"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "SEO-0bf430befd7fb6e119c0",
+          "validator": "Harness Compatibility",
+          "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "line_number": null
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "finding_id": "SEF-0498456e344a658ba70e",
+      "category": "HARNESS",
+      "severity": "info",
+      "check_name": "CX-ALLOWED-TOOLS",
+      "message": "codex: allowed-tools is ignored by Codex.",
+      "suggestion": "Don't rely on allowed-tools to restrict tools; use the harness's permission settings.",
+      "metadata": {
+        "harness": "codex",
+        "effect": "advisory",
+        "verified_version": "0.166.0",
+        "verified_date": "2026-11-01"
+      },
+      "validators": [
+        "Harness Compatibility"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "SEO-ca1d07086f2718f2b54c",
+          "validator": "Harness Compatibility",
+          "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "line_number": null
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "finding_id": "SEF-3661379ea9e5c1072875",
+      "category": "HARNESS",
+      "severity": "info",
+      "check_name": "CP-RELOAD",
+      "message": "copilot-cli: New skills appear only after `/skills reload` or a restart; edits to existing skills apply at once.",
+      "suggestion": null,
+      "metadata": {
+        "harness": "copilot-cli",
+        "effect": "advisory",
+        "verified_version": "1.0.105",
+        "verified_date": "2026-11-01"
+      },
+      "validators": [
+        "Harness Compatibility"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "SEO-521464256e16947c790e",
+          "validator": "Harness Compatibility",
+          "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "line_number": null
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "finding_id": "SEF-5e6a43e243ce82a1f952",
+      "category": "HARNESS",
+      "severity": "info",
+      "check_name": "HM-ALLOWED-TOOLS",
+      "message": "hermes: allowed-tools is ignored by Hermes.",
+      "suggestion": "Don't rely on allowed-tools to restrict tools; use the harness's permission settings.",
+      "metadata": {
+        "harness": "hermes",
+        "effect": "advisory",
+        "verified_version": "main @ c419cf7c864a (binary reports 2026.9.24)",
+        "verified_date": "2026-11-01"
+      },
+      "validators": [
+        "Harness Compatibility"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "SEO-347ee59b184bf7a4042f",
+          "validator": "Harness Compatibility",
+          "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "line_number": null
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "finding_id": "SEF-5f67f54bb925d315d2bc",
+      "category": "SCRIPT_LINT",
+      "severity": "low",
+      "check_name": "magic_numbers",
+      "message": "make_look_lut.py contains magic numbers",
+      "suggestion": "Extract magic numbers to named constants",
+      "metadata": null,
+      "validators": [
+        "SCRIPT_LINT"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "SEO-42e66e8156f92a2198f6",
+          "validator": "SCRIPT_LINT",
+          "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/scripts/make_look_lut.py",
+          "line_number": null
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "finding_id": "SEF-6aff730a7a6b54ffe3c8",
+      "category": "HARNESS",
+      "severity": "info",
+      "check_name": "OW-REF-BUDGET",
+      "message": "openclaw: 1 files over 64,000 bytes (assets/look_paprika_kino_sonne_v5.cube): OpenClaw's read cap is 16,000-64,000 UTF-8 bytes by model context, so each takes several reads.",
+      "suggestion": "Split large reference files into pieces under 16,000 UTF-8 bytes.",
+      "metadata": {
+        "harness": "openclaw",
+        "effect": "advisory",
+        "verified_version": "2026.10.9",
+        "verified_date": "2026-11-01"
+      },
+      "validators": [
+        "Harness Compatibility"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "SEO-07e9b0daac8e5328c158",
+          "validator": "Harness Compatibility",
+          "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "line_number": null
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "finding_id": "SEF-6d68dab37ccc357a6814",
+      "category": "QUALITY",
+      "severity": "medium",
+      "check_name": "quality_correctness",
+      "message": "Instructions don't mention 'run_script'",
+      "suggestion": "Add explicit run_script() call examples",
+      "metadata": {
+        "dimension": "correctness",
+        "deduction": 10
+      },
+      "validators": [
+        "QUALITY"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "SEO-e2de49d4d9d62f840d64",
+          "validator": "QUALITY",
+          "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "line_number": null
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "finding_id": "SEF-6da7daaec117e1d5e0aa",
+      "category": "SCRIPT_LINT",
+      "severity": "low",
+      "check_name": "magic_numbers",
+      "message": "transition.py contains magic numbers",
+      "suggestion": "Extract magic numbers to named constants",
+      "metadata": null,
+      "validators": [
+        "SCRIPT_LINT"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "SEO-722e5c85e0547597d601",
+          "validator": "SCRIPT_LINT",
+          "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/scripts/transition.py",
+          "line_number": null
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "finding_id": "SEF-7e902cd3289759f17cc4",
+      "category": "QUALITY",
+      "severity": "low",
+      "check_name": "quality_discoverability",
+      "message": "Description very long (recommend 50-150 chars): 293 chars, maximum 200",
+      "suggestion": "Keep descriptions concise for progressive disclosure",
+      "metadata": {
+        "dimension": "discoverability",
+        "deduction": 5
+      },
+      "validators": [
+        "QUALITY"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "SEO-a1e9d5a1381d231aeeb2",
+          "validator": "QUALITY",
+          "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "line_number": null
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "finding_id": "SEF-8384ed85e117759caec1",
+      "category": "HARNESS",
+      "severity": "info",
+      "check_name": "CP-ALLOWED-TOOLS",
+      "message": "copilot-cli: allowed-tools is ignored in -p (headless) mode; interactive behaviour unverified.",
+      "suggestion": "Don't rely on allowed-tools to restrict tools; use the harness's permission settings.",
+      "metadata": {
+        "harness": "copilot-cli",
+        "effect": "advisory",
+        "verified_version": "1.0.105",
+        "verified_date": "2026-11-01"
+      },
+      "validators": [
+        "Harness Compatibility"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "SEO-7b63de8ce45905389ca2",
+          "validator": "Harness Compatibility",
+          "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "line_number": null
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "finding_id": "SEF-8729279b989ad060d385",
+      "category": "HARNESS",
+      "severity": "info",
+      "check_name": "OW-ALLOWED-TOOLS",
+      "message": "openclaw: allowed-tools is ignored by OpenClaw.",
+      "suggestion": "Don't rely on allowed-tools to restrict tools; use the harness's permission settings.",
+      "metadata": {
+        "harness": "openclaw",
+        "effect": "advisory",
+        "verified_version": "2026.10.9",
+        "verified_date": "2026-11-01"
+      },
+      "validators": [
+        "Harness Compatibility"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "SEO-0a5a360acbc0b22acfc9",
+          "validator": "Harness Compatibility",
+          "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "line_number": null
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "finding_id": "SEF-8ed3461c03a245850e27",
+      "category": "SCRIPT_LINT",
+      "severity": "low",
+      "check_name": "magic_numbers",
+      "message": "match_lut.py contains magic numbers",
+      "suggestion": "Extract magic numbers to named constants",
+      "metadata": null,
+      "validators": [
+        "SCRIPT_LINT"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "SEO-e48c805fc70a39278821",
+          "validator": "SCRIPT_LINT",
+          "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/scripts/match_lut.py",
+          "line_number": null
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "finding_id": "SEF-9612bbfb3f32d491ac5d",
+      "category": "QUALITY",
+      "severity": "low",
+      "check_name": "quality_reliability",
+      "message": "No mention of error handling or validation",
+      "suggestion": "Document expected errors and how to handle them",
+      "metadata": {
+        "dimension": "reliability",
+        "deduction": 10
+      },
+      "validators": [
+        "QUALITY"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "SEO-7127a79c14af37b32589",
+          "validator": "QUALITY",
+          "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "line_number": null
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "finding_id": "SEF-a491fddbd29ee4b6bdf1",
+      "category": "HARNESS",
+      "severity": "info",
+      "check_name": "CC-ALLOWED-TOOLS",
+      "message": "claude-code: allowed-tools only pre-approves tools, never restricts, and applies only when the skill is invoked through the Skill tool (e.g. /name), not when the model reads the file. With --headless, see CC-ALLOWED-TOOLS-HEADLESS.",
+      "suggestion": "Don't rely on allowed-tools to restrict tools; use the harness's permission settings.",
+      "metadata": {
+        "harness": "claude-code",
+        "effect": "advisory",
+        "verified_version": "2.1.316",
+        "verified_date": "2026-11-01"
+      },
+      "validators": [
+        "Harness Compatibility"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "SEO-238f006dd89a226e7aed",
+          "validator": "Harness Compatibility",
+          "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "line_number": null
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "finding_id": "SEF-b52b5c33ad209ef59152",
+      "category": "QUALITY",
+      "severity": "medium",
+      "check_name": "quality_correctness",
+      "message": "No documented scripts in table format",
+      "suggestion": "Document the available scripts in a Markdown table",
+      "metadata": {
+        "dimension": "correctness",
+        "deduction": 10
+      },
+      "validators": [
+        "QUALITY"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "SEO-61eaf568c5c77f9fc4ac",
+          "validator": "QUALITY",
+          "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "line_number": null
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "finding_id": "SEF-bc2b03bba077b3492340",
+      "category": "SCHEMA",
+      "severity": "info",
+      "check_name": "author_without_email",
+      "message": "Author has no email address: Paprika Rider / Akos (Projekt Indonesien 2018)",
+      "suggestion": "A name is accepted as attribution unless the profile requires a contact address (such as 'registry'); then use 'Name <email@example.com>'",
+      "metadata": {
+        "current_author": "Paprika Rider / Akos (Projekt Indonesien 2018)",
+        "profile": "default",
+        "shape_ok": false,
+        "domain_ok": false
+      },
+      "validators": [
+        "Schema & Repository Governance"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "SEO-0a07d583190c5dcd33d6",
+          "validator": "Schema & Repository Governance",
+          "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "line_number": null
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "finding_id": "SEF-d629e307a51b3763983a",
+      "category": "SECURITY",
+      "severity": "medium",
+      "check_name": "subprocess module call (AST4)",
+      "message": "Dangerous Code Execution: subprocess.run([\"ffprobe\", \"-v\", \"error\", \"-show_entries\", \"format=duration\", \"-of\", \"csv=p=0\", p], capture_output=True, text=True)",
+      "suggestion": "subprocess module calls execute external commands. Without careful input validation, this enables command injection. Use subprocess.run() with shell=False and an explicit argument list. Validate all inputs and avoid passing user-controlled data to commands.",
+      "metadata": {
+        "skillspector_confidence": 0.7,
+        "artifact_type": "skill",
+        "file_role": "agent_executable",
+        "applicability": "agent-control-path"
+      },
+      "validators": [
+        "Security Scan"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "SEO-3d36946857292cfd2215",
+          "validator": "Security Scan",
+          "file_path": "scripts/transition.py",
+          "line_number": 38
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "finding_id": "SEF-d935518c93d4d410b545",
+      "category": "SECURITY",
+      "severity": "medium",
+      "check_name": "subprocess module call (AST4)",
+      "message": "Dangerous Code Execution: subprocess.run([\"ffmpeg\", \"-v\", \"error\", \"-y\", \"-f\", \"lavfi\", \"-i\", \"haldclutsrc=level=8\", \"-frames:v\", \"1\", \"-pix_fmt\", \"rgb48be\", str(src)], check=True)",
+      "suggestion": "subprocess module calls execute external commands. Without careful input validation, this enables command injection. Use subprocess.run() with shell=False and an explicit argument list. Validate all inputs and avoid passing user-controlled data to commands.",
+      "metadata": {
+        "skillspector_confidence": 0.7,
+        "artifact_type": "skill",
+        "file_role": "agent_executable",
+        "applicability": "agent-control-path"
+      },
+      "validators": [
+        "Security Scan"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "SEO-6a9247bc24af1a94d572",
+          "validator": "Security Scan",
+          "file_path": "scripts/make_look_lut.py",
+          "line_number": 13
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "finding_id": "SEF-dff500639b4200ab729f",
+      "category": "SECURITY",
+      "severity": "medium",
+      "check_name": "subprocess module call (AST4)",
+      "message": "Dangerous Code Execution: subprocess.run([\"ffmpeg\", \"-v\", \"error\", \"-y\", \"-i\", str(src), \"-vf\", f\"format=gbrpf32le,{o.chain},format=rgb48be\", \"-frames:v\", \"1\", str(dst)],\n                   capture_output=True, text=True)",
+      "suggestion": "subprocess module calls execute external commands. Without careful input validation, this enables command injection. Use subprocess.run() with shell=False and an explicit argument list. Validate all inputs and avoid passing user-controlled data to commands.",
+      "metadata": {
+        "skillspector_confidence": 0.7,
+        "artifact_type": "skill",
+        "file_role": "agent_executable",
+        "applicability": "agent-control-path"
+      },
+      "validators": [
+        "Security Scan"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "SEO-1039d0b715554734247e",
+          "validator": "Security Scan",
+          "file_path": "scripts/make_look_lut.py",
+          "line_number": 14
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "finding_id": "SEF-e1ecb1f994059efd37b7",
+      "category": "SECURITY",
+      "severity": "medium",
+      "check_name": "subprocess module call (AST4)",
+      "message": "Dangerous Code Execution: subprocess.run(cmd, capture_output=True, text=True)",
+      "suggestion": "subprocess module calls execute external commands. Without careful input validation, this enables command injection. Use subprocess.run() with shell=False and an explicit argument list. Validate all inputs and avoid passing user-controlled data to commands.",
+      "metadata": {
+        "skillspector_confidence": 0.7,
+        "artifact_type": "skill",
+        "file_role": "agent_executable",
+        "applicability": "agent-control-path"
+      },
+      "validators": [
+        "Security Scan"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "SEO-5686abc42560544740ba",
+          "validator": "Security Scan",
+          "file_path": "scripts/transition.py",
+          "line_number": 67
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "finding_id": "SEF-e5992b3fc5f4ec336729",
+      "category": "HARNESS",
+      "severity": "info",
+      "check_name": "OC-REF-CUT",
+      "message": "opencode: 1 files are over 51,200 bytes or 2,000 lines (assets/look_paprika_kino_sonne_v5.cube); OpenCode's read tool returns at most that per call, so the model must page.",
+      "suggestion": "Split large files into pieces under 51,200 bytes and 2,000 lines.",
+      "metadata": {
+        "harness": "opencode",
+        "effect": "advisory",
+        "verified_version": "1.19.5",
+        "verified_date": "2026-11-01"
+      },
+      "validators": [
+        "Harness Compatibility"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "SEO-b13dc4a80defcfa60b5a",
+          "validator": "Harness Compatibility",
+          "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "line_number": null
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "finding_id": "SEF-ebe4bfea964396c57748",
+      "category": "SCRIPT_LINT",
+      "severity": "low",
+      "check_name": "magic_numbers",
+      "message": "align_plate.py contains magic numbers",
+      "suggestion": "Extract magic numbers to named constants",
+      "metadata": null,
+      "validators": [
+        "SCRIPT_LINT"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "SEO-1732f26fa6d092fcc6fa",
+          "validator": "SCRIPT_LINT",
+          "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/scripts/align_plate.py",
+          "line_number": null
+        }
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "finding_id": "SEF-f0992ca06874e6623dad",
+      "category": "QUALITY",
+      "severity": "low",
+      "check_name": "quality_reliability",
+      "message": "Scripts may lack error handling: make_look_lut.py",
+      "suggestion": "Scripts should handle errors explicitly",
+      "metadata": {
+        "dimension": "reliability",
+        "deduction": 5
+      },
+      "validators": [
+        "QUALITY"
+      ],
+      "occurrences": [
+        {
+          "occurrence_id": "SEO-22c45172cbf75dc5887e",
+          "validator": "QUALITY",
+          "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "line_number": null
+        }
+      ],
+      "occurrence_count": 1
+    }
+  ],
+  "message_counts": {
+    "informational": 3,
+    "independent_errors": 0,
+    "independent_warnings": 3
+  },
+  "skills": [
+    {
+      "name": "zeichnung-real-uebergang",
+      "passed": true,
+      "issue_count": 24
+    }
+  ],
+  "contributors": [
+    {
+      "author": "Unknown",
+      "items": [
+        {
+          "name": "zeichnung-real-uebergang",
+          "passed": true,
+          "issue_count": 24
+        }
+      ],
+      "total_items": 1,
+      "passed_count": 1,
+      "failed_count": 0,
+      "total_issues": 24
+    }
+  ],
+  "top_issues": [
+    {
+      "message": "Dangerous Code Execution",
+      "severity": "medium",
+      "total_count": 4,
+      "skills_affected": [
+        "zeichnung-real-uebergang"
+      ],
+      "category": "SECURITY",
+      "suggestion": "subprocess module calls execute external commands. Without careful input validation, this enables command injection. Use subprocess.run() with shell=False and an explicit argument list. Validate all inputs and avoid passing user-controlled data to commands."
+    },
+    {
+      "message": "No documented scripts in table format",
+      "severity": "medium",
+      "total_count": 1,
+      "skills_affected": [
+        "zeichnung-real-uebergang"
+      ],
+      "category": "QUALITY",
+      "suggestion": "Document the available scripts in a Markdown table"
+    },
+    {
+      "message": "Instructions don't mention 'run_script'",
+      "severity": "medium",
+      "total_count": 1,
+      "skills_affected": [
+        "zeichnung-real-uebergang"
+      ],
+      "category": "QUALITY",
+      "suggestion": "Add explicit run_script() call examples"
+    },
+    {
+      "message": "Description very long (recommend 50-150 chars): 293 chars, maximum 200",
+      "severity": "low",
+      "total_count": 1,
+      "skills_affected": [
+        "zeichnung-real-uebergang"
+      ],
+      "category": "QUALITY",
+      "suggestion": "Keep descriptions concise for progressive disclosure"
+    },
+    {
+      "message": "No mention of error handling or validation",
+      "severity": "low",
+      "total_count": 1,
+      "skills_affected": [
+        "zeichnung-real-uebergang"
+      ],
+      "category": "QUALITY",
+      "suggestion": "Document expected errors and how to handle them"
+    },
+    {
+      "message": "Scripts may lack error handling: make_look_lut.py",
+      "severity": "low",
+      "total_count": 1,
+      "skills_affected": [
+        "zeichnung-real-uebergang"
+      ],
+      "category": "QUALITY",
+      "suggestion": "Scripts should handle errors explicitly"
+    },
+    {
+      "message": "align_plate.py contains magic numbers",
+      "severity": "low",
+      "total_count": 1,
+      "skills_affected": [
+        "zeichnung-real-uebergang"
+      ],
+      "category": "SCRIPT_LINT",
+      "suggestion": "Extract magic numbers to named constants"
+    },
+    {
+      "message": "make_look_lut.py contains magic numbers",
+      "severity": "low",
+      "total_count": 1,
+      "skills_affected": [
+        "zeichnung-real-uebergang"
+      ],
+      "category": "SCRIPT_LINT",
+      "suggestion": "Extract magic numbers to named constants"
+    },
+    {
+      "message": "match_lut.py contains magic numbers",
+      "severity": "low",
+      "total_count": 1,
+      "skills_affected": [
+        "zeichnung-real-uebergang"
+      ],
+      "category": "SCRIPT_LINT",
+      "suggestion": "Extract magic numbers to named constants"
+    },
+    {
+      "message": "transition.py contains magic numbers",
+      "severity": "low",
+      "total_count": 1,
+      "skills_affected": [
+        "zeichnung-real-uebergang"
+      ],
+      "category": "SCRIPT_LINT",
+      "suggestion": "Extract magic numbers to named constants"
+    },
+    {
+      "message": "Author has no email address: Paprika Rider / Akos (Projekt Indonesien 2018)",
+      "severity": "info",
+      "total_count": 1,
+      "skills_affected": [
+        "zeichnung-real-uebergang"
+      ],
+      "category": "SCHEMA",
+      "suggestion": "A name is accepted as attribution unless the profile requires a contact address (such as 'registry'); then use 'Name <email@example.com>'"
+    },
+    {
+      "message": "claude-code: allowed-tools only pre-approves tools, never restricts, and applies only when the skill is invoked through the Skill tool (e.g. /name), not when the model reads the file. With --headless, see CC-ALLOWED-TOOLS-HEADLESS.",
+      "severity": "info",
+      "total_count": 1,
+      "skills_affected": [
+        "zeichnung-real-uebergang"
+      ],
+      "category": "HARNESS",
+      "suggestion": "Don't rely on allowed-tools to restrict tools; use the harness's permission settings."
+    },
+    {
+      "message": "codex: allowed-tools is ignored by Codex.",
+      "severity": "info",
+      "total_count": 1,
+      "skills_affected": [
+        "zeichnung-real-uebergang"
+      ],
+      "category": "HARNESS",
+      "suggestion": "Don't rely on allowed-tools to restrict tools; use the harness's permission settings."
+    },
+    {
+      "message": "copilot-cli: New skills appear only after `/skills reload` or a restart; edits to existing skills apply at once.",
+      "severity": "info",
+      "total_count": 1,
+      "skills_affected": [
+        "zeichnung-real-uebergang"
+      ],
+      "category": "HARNESS",
+      "suggestion": null
+    },
+    {
+      "message": "copilot-cli: allowed-tools is ignored in -p (headless) mode; interactive behaviour unverified.",
+      "severity": "info",
+      "total_count": 1,
+      "skills_affected": [
+        "zeichnung-real-uebergang"
+      ],
+      "category": "HARNESS",
+      "suggestion": "Don't rely on allowed-tools to restrict tools; use the harness's permission settings."
+    },
+    {
+      "message": "hermes: allowed-tools is ignored by Hermes.",
+      "severity": "info",
+      "total_count": 1,
+      "skills_affected": [
+        "zeichnung-real-uebergang"
+      ],
+      "category": "HARNESS",
+      "suggestion": "Don't rely on allowed-tools to restrict tools; use the harness's permission settings."
+    },
+    {
+      "message": "openclaw: allowed-tools is ignored by OpenClaw.",
+      "severity": "info",
+      "total_count": 1,
+      "skills_affected": [
+        "zeichnung-real-uebergang"
+      ],
+      "category": "HARNESS",
+      "suggestion": "Don't rely on allowed-tools to restrict tools; use the harness's permission settings."
+    },
+    {
+      "message": "openclaw: 1 files over 64,000 bytes (assets/look_paprika_kino_sonne_v5.cube): OpenClaw's read cap is 16,000-64,000 UTF-8 bytes by model context, so each takes several reads.",
+      "severity": "info",
+      "total_count": 1,
+      "skills_affected": [
+        "zeichnung-real-uebergang"
+      ],
+      "category": "HARNESS",
+      "suggestion": "Split large reference files into pieces under 16,000 UTF-8 bytes."
+    },
+    {
+      "message": "opencode: Skill list and text are cached at startup; edits need a restart.",
+      "severity": "info",
+      "total_count": 1,
+      "skills_affected": [
+        "zeichnung-real-uebergang"
+      ],
+      "category": "HARNESS",
+      "suggestion": null
+    },
+    {
+      "message": "opencode: allowed-tools is ignored by OpenCode.",
+      "severity": "info",
+      "total_count": 1,
+      "skills_affected": [
+        "zeichnung-real-uebergang"
+      ],
+      "category": "HARNESS",
+      "suggestion": "Don't rely on allowed-tools to restrict tools; use the harness's permission settings."
+    },
+    {
+      "message": "opencode: 1 files are over 51,200 bytes or 2,000 lines (assets/look_paprika_kino_sonne_v5.cube); OpenCode's read tool returns at most that per call, so the model must page.",
+      "severity": "info",
+      "total_count": 1,
+      "skills_affected": [
+        "zeichnung-real-uebergang"
+      ],
+      "category": "HARNESS",
+      "suggestion": "Split large files into pieces under 51,200 bytes and 2,000 lines."
+    }
+  ],
+  "results": [
+    {
+      "validator": "Schema & Repository Governance",
+      "description": "Validate SKILL.md frontmatter and repository structure",
+      "passed": true,
+      "status": "passed",
+      "skipped": false,
+      "skip_reason": null,
+      "incomplete_scans": [],
+      "summary": {
+        "files_scanned": 0,
+        "checks_performed": 10,
+        "errors": 0,
+        "warnings": 2,
+        "critical_count": 0,
+        "high_count": 0,
+        "medium_count": 0,
+        "low_count": 0
+      },
+      "finding_counts": {
+        "raw_occurrences": 1,
+        "distinct_occurrences": 1,
+        "unique_findings": 1,
+        "duplicates_removed": 0,
+        "occurrences_grouped": 0,
+        "raw_by_severity": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 1
+        },
+        "unique_by_severity": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 1
+        }
+      },
+      "findings": [
+        {
+          "finding_id": "SEF-bc2b03bba077b3492340",
+          "occurrence_id": "SEO-0a07d583190c5dcd33d6",
+          "category": "SCHEMA",
+          "severity": "info",
+          "check_name": "author_without_email",
+          "message": "Author has no email address: Paprika Rider / Akos (Projekt Indonesien 2018)",
+          "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "line_number": null,
+          "line_content": "author: Paprika Rider / Akos (Projekt Indonesien 2018)",
+          "suggestion": "A name is accepted as attribution unless the profile requires a contact address (such as 'registry'); then use 'Name <email@example.com>'",
+          "metadata": {
+            "current_author": "Paprika Rider / Akos (Projekt Indonesien 2018)",
+            "profile": "default",
+            "shape_ok": false,
+            "domain_ok": false
+          }
+        }
+      ],
+      "success_details": [
+        {
+          "check": "manifest_exists",
+          "message": "Found skill manifest: SKILL.md",
+          "metadata": {
+            "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md"
+          }
+        },
+        {
+          "check": "frontmatter_valid",
+          "message": "Valid frontmatter for skill 'zeichnung-real-uebergang'",
+          "metadata": {
+            "description_length": 293
+          }
+        },
+        {
+          "check": "folder_hierarchy",
+          "message": "Valid general skill structure: skills/zeichnung-real-uebergang/",
+          "metadata": null
+        },
+        {
+          "check": "naming_convention",
+          "message": "Folder name 'zeichnung-real-uebergang' follows kebab-case convention",
+          "metadata": {
+            "name_length": 24
+          }
+        },
+        {
+          "check": "line_count",
+          "message": "SKILL.md within line limit (86/500)",
+          "metadata": {
+            "line_count": 86,
+            "limit": 500
+          }
+        },
+        {
+          "check": "body_heading",
+          "message": "Body contains a top-level heading",
+          "metadata": null
+        },
+        {
+          "check": "body_recommended_section",
+          "message": "Found recommended section: '## Instructions' (or '## Usage')",
+          "metadata": null
+        },
+        {
+          "check": "body_recommended_section",
+          "message": "Found recommended section: '## Examples'",
+          "metadata": null
+        },
+        {
+          "check": "optional_files",
+          "message": "Found optional supporting files: assets, references, scripts",
+          "metadata": {
+            "files_found": [
+              "assets",
+              "references",
+              "scripts"
+            ]
+          }
+        },
+        {
+          "check": "name_consistency",
+          "message": "Directory name matches frontmatter: 'zeichnung-real-uebergang'",
+          "metadata": null
+        }
+      ],
+      "legacy": {
+        "errors": [],
+        "warnings": [
+          "[SCHEMA-INFO] Author has no email address: Paprika Rider / Akos (Projekt Indonesien 2018) in /home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "Workflow scope: llm skipped. LLM checks disabled by --no-llm."
+        ],
+        "messages": [
+          "[OK] manifest_exists: Found skill manifest: SKILL.md",
+          "[OK] frontmatter_valid: Valid frontmatter for skill 'zeichnung-real-uebergang'",
+          "[OK] folder_hierarchy: Valid general skill structure: skills/zeichnung-real-uebergang/",
+          "[OK] naming_convention: Folder name 'zeichnung-real-uebergang' follows kebab-case convention",
+          "[OK] line_count: SKILL.md within line limit (86/500)",
+          "[OK] body_heading: Body contains a top-level heading",
+          "[OK] body_recommended_section: Found recommended section: '## Instructions' (or '## Usage')",
+          "[OK] body_recommended_section: Found recommended section: '## Examples'",
+          "[OK] optional_files: Found optional supporting files: assets, references, scripts",
+          "[OK] name_consistency: Directory name matches frontmatter: 'zeichnung-real-uebergang'"
+        ]
+      },
+      "tier1_required_checks": [
+        "code-integrity",
+        "license",
+        "lint",
+        "pii",
+        "quality",
+        "schema",
+        "security",
+        "unicode",
+        "version"
+      ],
+      "tier1_unscanned_paths": [],
+      "gating": {
+        "tier": 1,
+        "blocking": true
+      },
+      "publication_target": {
+        "skill_name": "zeichnung-real-uebergang",
+        "skill_digest": "sha256:491c4655c931dd837839da2e0c4aca0d4fd1beded7a74cfe18c2af4d0bb94a97",
+        "skill_digest_algorithm": "skill-evaluator-source-tree/2"
+      },
+      "publication_evidence": {
+        "schema_version": 1,
+        "producer": "skillevaluator.tier1",
+        "tier": 1,
+        "check_id": "schema"
+      },
+      "workflow": {
+        "tier": 1,
+        "stages": {
+          "validation": {
+            "status": "passed"
+          },
+          "llm": {
+            "status": "skipped",
+            "reason": "LLM checks disabled by --no-llm."
+          }
+        }
+      }
+    },
+    {
+      "validator": "Semantic Version Validation",
+      "description": "Validate optional metadata.version labels and require strict bumps",
+      "passed": true,
+      "status": "passed",
+      "skipped": false,
+      "skip_reason": null,
+      "incomplete_scans": [],
+      "summary": {
+        "files_scanned": 0,
+        "checks_performed": 1,
+        "errors": 0,
+        "warnings": 0,
+        "critical_count": 0,
+        "high_count": 0,
+        "medium_count": 0,
+        "low_count": 0
+      },
+      "finding_counts": {
+        "raw_occurrences": 0,
+        "distinct_occurrences": 0,
+        "unique_findings": 0,
+        "duplicates_removed": 0,
+        "occurrences_grouped": 0,
+        "raw_by_severity": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        },
+        "unique_by_severity": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        }
+      },
+      "findings": [],
+      "success_details": [
+        {
+          "check": "version_semver",
+          "message": "Valid semantic version: 1.1.0",
+          "metadata": {
+            "version": "1.1.0",
+            "previous_version": null
+          }
+        }
+      ],
+      "legacy": {
+        "errors": [],
+        "warnings": [],
+        "messages": [
+          "[OK] version_semver: Valid semantic version: 1.1.0"
+        ]
+      },
+      "tier1_required_checks": [
+        "code-integrity",
+        "license",
+        "lint",
+        "pii",
+        "quality",
+        "schema",
+        "security",
+        "unicode",
+        "version"
+      ],
+      "tier1_unscanned_paths": [],
+      "gating": {
+        "tier": 1,
+        "blocking": true
+      },
+      "publication_target": {
+        "skill_name": "zeichnung-real-uebergang",
+        "skill_digest": "sha256:491c4655c931dd837839da2e0c4aca0d4fd1beded7a74cfe18c2af4d0bb94a97",
+        "skill_digest_algorithm": "skill-evaluator-source-tree/2"
+      },
+      "publication_evidence": {
+        "schema_version": 1,
+        "producer": "skillevaluator.tier1",
+        "tier": 1,
+        "check_id": "version"
+      },
+      "workflow": {
+        "tier": 1,
+        "stages": {
+          "validation": {
+            "status": "passed"
+          },
+          "llm": {
+            "status": "skipped",
+            "reason": "LLM checks disabled by --no-llm."
+          }
+        }
+      }
+    },
+    {
+      "validator": "Security Scan",
+      "description": "Detect security vulnerabilities and PII/secrets",
+      "passed": true,
+      "status": "passed",
+      "skipped": false,
+      "skip_reason": null,
+      "incomplete_scans": [],
+      "scanners": {
+        "skillspector": "2.13.7"
+      },
+      "summary": {
+        "files_scanned": 0,
+        "checks_performed": 1,
+        "errors": 0,
+        "warnings": 5,
+        "critical_count": 0,
+        "high_count": 0,
+        "medium_count": 4,
+        "low_count": 0
+      },
+      "finding_counts": {
+        "raw_occurrences": 4,
+        "distinct_occurrences": 4,
+        "unique_findings": 4,
+        "duplicates_removed": 0,
+        "occurrences_grouped": 0,
+        "raw_by_severity": {
+          "critical": 0,
+          "high": 0,
+          "medium": 4,
+          "low": 0,
+          "info": 0
+        },
+        "unique_by_severity": {
+          "critical": 0,
+          "high": 0,
+          "medium": 4,
+          "low": 0,
+          "info": 0
+        }
+      },
+      "findings": [
+        {
+          "finding_id": "SEF-d935518c93d4d410b545",
+          "occurrence_id": "SEO-6a9247bc24af1a94d572",
+          "category": "SECURITY",
+          "severity": "medium",
+          "check_name": "subprocess module call (AST4)",
+          "message": "Dangerous Code Execution: subprocess.run([\"ffmpeg\", \"-v\", \"error\", \"-y\", \"-f\", \"lavfi\", \"-i\", \"haldclutsrc=level=8\", \"-frames:v\", \"1\", \"-pix_fmt\", \"rgb48be\", str(src)], check=True)",
+          "file_path": "scripts/make_look_lut.py",
+          "line_number": 13,
+          "line_content": "a = argparse.ArgumentParser(); a.add_argument(\"out\"); a.add_argument(\"--chain\", required=True); a.add_argument(\"--title\", default=\"Look\")\na.add_argument(\"--size\", type=int, default=33); o = a.parse_ar",
+          "suggestion": "subprocess module calls execute external commands. Without careful input validation, this enables command injection. Use subprocess.run() with shell=False and an explicit argument list. Validate all inputs and avoid passing user-controlled data to commands.",
+          "metadata": {
+            "skillspector_confidence": 0.7,
+            "artifact_type": "skill",
+            "file_role": "agent_executable",
+            "applicability": "agent-control-path"
+          }
+        },
+        {
+          "finding_id": "SEF-dff500639b4200ab729f",
+          "occurrence_id": "SEO-1039d0b715554734247e",
+          "category": "SECURITY",
+          "severity": "medium",
+          "check_name": "subprocess module call (AST4)",
+          "message": "Dangerous Code Execution: subprocess.run([\"ffmpeg\", \"-v\", \"error\", \"-y\", \"-i\", str(src), \"-vf\", f\"format=gbrpf32le,{o.chain},format=rgb48be\", \"-frames:v\", \"1\", str(dst)],\n                   capture_output=True, text=True)",
+          "file_path": "scripts/make_look_lut.py",
+          "line_number": 14,
+          "line_content": "a.add_argument(\"--size\", type=int, default=33); o = a.parse_args()\ntmp = Path(tempfile.mkdtemp()); src, dst = tmp / \"id.png\", tmp / \"look.png\"\nsubprocess.run([\"ffmpeg\", \"-v\", \"error\", \"-y\", \"-f\", \"lav",
+          "suggestion": "subprocess module calls execute external commands. Without careful input validation, this enables command injection. Use subprocess.run() with shell=False and an explicit argument list. Validate all inputs and avoid passing user-controlled data to commands.",
+          "metadata": {
+            "skillspector_confidence": 0.7,
+            "artifact_type": "skill",
+            "file_role": "agent_executable",
+            "applicability": "agent-control-path"
+          }
+        },
+        {
+          "finding_id": "SEF-d629e307a51b3763983a",
+          "occurrence_id": "SEO-3d36946857292cfd2215",
+          "category": "SECURITY",
+          "severity": "medium",
+          "check_name": "subprocess module call (AST4)",
+          "message": "Dangerous Code Execution: subprocess.run([\"ffprobe\", \"-v\", \"error\", \"-show_entries\", \"format=duration\", \"-of\", \"csv=p=0\", p], capture_output=True, text=True)",
+          "file_path": "scripts/transition.py",
+          "line_number": 38,
+          "line_content": "if o.real_out <= o.real_in: sys.exit(\"--real-out muss gr\u00f6\u00dfer als --real-in sein\")\n\ndef dur(p):\n    q = subprocess.run([\"ffprobe\", \"-v\", \"error\", \"-show_entries\", \"format=duration\", \"-of\", \"csv=p=0\", p",
+          "suggestion": "subprocess module calls execute external commands. Without careful input validation, this enables command injection. Use subprocess.run() with shell=False and an explicit argument list. Validate all inputs and avoid passing user-controlled data to commands.",
+          "metadata": {
+            "skillspector_confidence": 0.7,
+            "artifact_type": "skill",
+            "file_role": "agent_executable",
+            "applicability": "agent-control-path"
+          }
+        },
+        {
+          "finding_id": "SEF-e1ecb1f994059efd37b7",
+          "occurrence_id": "SEO-5686abc42560544740ba",
+          "category": "SECURITY",
+          "severity": "medium",
+          "check_name": "subprocess module call (AST4)",
+          "message": "Dangerous Code Execution: subprocess.run(cmd, capture_output=True, text=True)",
+          "file_path": "scripts/transition.py",
+          "line_number": 67,
+          "line_content": "      f\"[d][r]{xf}{finish},format=yuv420p[v]\")\ncmd = [\"ffmpeg\", \"-v\", \"error\", \"-y\", \"-i\", o.drawn, \"-i\", o.real, \"-filter_complex\", fc, \"-map\", \"[v]\", \"-an\",\n       \"-c:v\", \"libx264\", \"-crf\", \"16\", \"",
+          "suggestion": "subprocess module calls execute external commands. Without careful input validation, this enables command injection. Use subprocess.run() with shell=False and an explicit argument list. Validate all inputs and avoid passing user-controlled data to commands.",
+          "metadata": {
+            "skillspector_confidence": 0.7,
+            "artifact_type": "skill",
+            "file_role": "agent_executable",
+            "applicability": "agent-control-path"
+          }
+        }
+      ],
+      "success_details": [
+        {
+          "check": "skillspector",
+          "message": "Security scan completed - 4 advisory finding(s) (no critical/high issues)",
+          "metadata": {
+            "issue_count": 4
+          }
+        }
+      ],
+      "legacy": {
+        "errors": [],
+        "warnings": [
+          "SkillSpector reported 1 reference(s) to files the skill does not bundle (SKILL.md:58 [reference_resolution; reference_missing]); SkillSpector reported no other gap for them, and those lines name no file left out of the scan, so they do not mark the scan incomplete. Files not in the scan, including any outside the scanned path, were not inspected",
+          "[SECURITY-MEDIUM] Dangerous Code Execution: subprocess.run([\"ffmpeg\", \"-v\", \"error\", \"-y\", \"-f\", \"lavfi\", \"-i\", \"haldclutsrc=level=8\", \"-frames:v\", \"1\", \"-pix_fmt\", \"rgb48be\", str(src)], check=True) in scripts/make_look_lut.py:13",
+          "[SECURITY-MEDIUM] Dangerous Code Execution: subprocess.run([\"ffmpeg\", \"-v\", \"error\", \"-y\", \"-i\", str(src), \"-vf\", f\"format=gbrpf32le,{o.chain},format=rgb48be\", \"-frames:v\", \"1\", str(dst)],\n                   capture_output=True, text=True) in scripts/make_look_lut.py:14",
+          "[SECURITY-MEDIUM] Dangerous Code Execution: subprocess.run([\"ffprobe\", \"-v\", \"error\", \"-show_entries\", \"format=duration\", \"-of\", \"csv=p=0\", p], capture_output=True, text=True) in scripts/transition.py:38",
+          "[SECURITY-MEDIUM] Dangerous Code Execution: subprocess.run(cmd, capture_output=True, text=True) in scripts/transition.py:67"
+        ],
+        "messages": [
+          "[OK] skillspector: Security scan completed - 4 advisory finding(s) (no critical/high issues)"
+        ]
+      },
+      "tier1_required_checks": [
+        "code-integrity",
+        "license",
+        "lint",
+        "pii",
+        "quality",
+        "schema",
+        "security",
+        "unicode",
+        "version"
+      ],
+      "tier1_unscanned_paths": [],
+      "skillspector_version": "2.13.7",
+      "skillspector_applicability": {
+        "artifact_type": "skill",
+        "kept_issues": 4,
+        "suppressed_inapplicable_issues": 0,
+        "suppressed_by_file_role": {},
+        "raw_risk_score": 15,
+        "applicable_risk_score": 15
+      },
+      "gating": {
+        "tier": 1,
+        "blocking": true
+      },
+      "publication_target": {
+        "skill_name": "zeichnung-real-uebergang",
+        "skill_digest": "sha256:491c4655c931dd837839da2e0c4aca0d4fd1beded7a74cfe18c2af4d0bb94a97",
+        "skill_digest_algorithm": "skill-evaluator-source-tree/2"
+      },
+      "publication_evidence": {
+        "schema_version": 1,
+        "producer": "skillevaluator.tier1",
+        "tier": 1,
+        "check_id": "security"
+      },
+      "workflow": {
+        "tier": 1,
+        "stages": {
+          "validation": {
+            "status": "passed"
+          },
+          "llm": {
+            "status": "skipped",
+            "reason": "LLM checks disabled by --no-llm."
+          }
+        }
+      }
+    },
+    {
+      "validator": "PII Scan",
+      "description": "Detect PII and local identifiers",
+      "passed": true,
+      "status": "passed",
+      "skipped": false,
+      "skip_reason": null,
+      "incomplete_scans": [],
+      "summary": {
+        "files_scanned": 9,
+        "checks_performed": 2,
+        "errors": 0,
+        "warnings": 0,
+        "critical_count": 0,
+        "high_count": 0,
+        "medium_count": 0,
+        "low_count": 0
+      },
+      "finding_counts": {
+        "raw_occurrences": 0,
+        "distinct_occurrences": 0,
+        "unique_findings": 0,
+        "duplicates_removed": 0,
+        "occurrences_grouped": 0,
+        "raw_by_severity": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        },
+        "unique_by_severity": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        }
+      },
+      "findings": [],
+      "success_details": [
+        {
+          "check": "pii_scan_start",
+          "message": "Scanning 9 files for PII",
+          "metadata": {
+            "file_count": 9
+          }
+        },
+        {
+          "check": "pii_detection",
+          "message": "No PII detected in 9 files (emails, SSNs, phone numbers, paths)",
+          "metadata": {
+            "files_scanned": 9
+          }
+        }
+      ],
+      "legacy": {
+        "errors": [],
+        "warnings": [],
+        "messages": [
+          "[OK] pii_scan_start: Scanning 9 files for PII",
+          "[OK] pii_detection: No PII detected in 9 files (emails, SSNs, phone numbers, paths)"
+        ]
+      },
+      "tier1_required_checks": [
+        "code-integrity",
+        "license",
+        "lint",
+        "pii",
+        "quality",
+        "schema",
+        "security",
+        "unicode",
+        "version"
+      ],
+      "tier1_unscanned_paths": [],
+      "gating": {
+        "tier": 1,
+        "blocking": true
+      },
+      "publication_target": {
+        "skill_name": "zeichnung-real-uebergang",
+        "skill_digest": "sha256:491c4655c931dd837839da2e0c4aca0d4fd1beded7a74cfe18c2af4d0bb94a97",
+        "skill_digest_algorithm": "skill-evaluator-source-tree/2"
+      },
+      "publication_evidence": {
+        "schema_version": 1,
+        "producer": "skillevaluator.tier1",
+        "tier": 1,
+        "check_id": "pii"
+      },
+      "workflow": {
+        "tier": 1,
+        "stages": {
+          "validation": {
+            "status": "passed"
+          },
+          "llm": {
+            "status": "skipped",
+            "reason": "LLM checks disabled by --no-llm."
+          }
+        }
+      }
+    },
+    {
+      "validator": "License Compliance",
+      "description": "Validate license compliance for Skills, Rules, and Workflows",
+      "passed": true,
+      "status": "passed",
+      "skipped": false,
+      "skip_reason": null,
+      "incomplete_scans": [],
+      "summary": {
+        "files_scanned": 0,
+        "checks_performed": 1,
+        "errors": 0,
+        "warnings": 1,
+        "critical_count": 0,
+        "high_count": 0,
+        "medium_count": 0,
+        "low_count": 0
+      },
+      "finding_counts": {
+        "raw_occurrences": 0,
+        "distinct_occurrences": 0,
+        "unique_findings": 0,
+        "duplicates_removed": 0,
+        "occurrences_grouped": 0,
+        "raw_by_severity": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        },
+        "unique_by_severity": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        }
+      },
+      "findings": [],
+      "success_details": [
+        {
+          "check": "license_compliance",
+          "message": "License compliance scan completed (not detected)",
+          "metadata": {
+            "license_status": "not_detected"
+          }
+        }
+      ],
+      "legacy": {
+        "errors": [],
+        "warnings": [
+          "No license information found - manual review required. Add a LICENSE file or 'license' field in frontmatter."
+        ],
+        "messages": [
+          "No license detected in any tier",
+          "[OK] license_compliance: License compliance scan completed (not detected)"
+        ]
+      },
+      "tier1_required_checks": [
+        "code-integrity",
+        "license",
+        "lint",
+        "pii",
+        "quality",
+        "schema",
+        "security",
+        "unicode",
+        "version"
+      ],
+      "tier1_unscanned_paths": [],
+      "gating": {
+        "tier": 1,
+        "blocking": true
+      },
+      "publication_target": {
+        "skill_name": "zeichnung-real-uebergang",
+        "skill_digest": "sha256:491c4655c931dd837839da2e0c4aca0d4fd1beded7a74cfe18c2af4d0bb94a97",
+        "skill_digest_algorithm": "skill-evaluator-source-tree/2"
+      },
+      "publication_evidence": {
+        "schema_version": 1,
+        "producer": "skillevaluator.tier1",
+        "tier": 1,
+        "check_id": "license"
+      },
+      "workflow": {
+        "tier": 1,
+        "stages": {
+          "validation": {
+            "status": "passed"
+          },
+          "llm": {
+            "status": "skipped",
+            "reason": "LLM checks disabled by --no-llm."
+          }
+        }
+      }
+    },
+    {
+      "validator": "Code Risk Analysis",
+      "description": "Static code analysis using Bandit and packaged Semgrep rules",
+      "passed": true,
+      "status": "passed",
+      "skipped": false,
+      "skip_reason": null,
+      "incomplete_scans": [],
+      "scanners": {
+        "bandit": "1.9.4"
+      },
+      "summary": {
+        "files_scanned": 0,
+        "checks_performed": 1,
+        "errors": 0,
+        "warnings": 0,
+        "critical_count": 0,
+        "high_count": 0,
+        "medium_count": 0,
+        "low_count": 0
+      },
+      "finding_counts": {
+        "raw_occurrences": 0,
+        "distinct_occurrences": 0,
+        "unique_findings": 0,
+        "duplicates_removed": 0,
+        "occurrences_grouped": 0,
+        "raw_by_severity": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        },
+        "unique_by_severity": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        }
+      },
+      "findings": [],
+      "success_details": [
+        {
+          "check": "bandit",
+          "message": "Bandit: No security issues found",
+          "metadata": null
+        }
+      ],
+      "legacy": {
+        "errors": [],
+        "warnings": [],
+        "messages": [
+          "Found 4 Python, 0 Shell, 0 JavaScript/TypeScript files",
+          "[OK] bandit: Bandit: No security issues found",
+          "Semgrep not installed; skipped. Optional; install separately with: uv tool install semgrep"
+        ]
+      },
+      "tier1_required_checks": [
+        "code-integrity",
+        "license",
+        "lint",
+        "pii",
+        "quality",
+        "schema",
+        "security",
+        "unicode",
+        "version"
+      ],
+      "tier1_unscanned_paths": [],
+      "gating": {
+        "tier": 1,
+        "blocking": true
+      },
+      "publication_target": {
+        "skill_name": "zeichnung-real-uebergang",
+        "skill_digest": "sha256:491c4655c931dd837839da2e0c4aca0d4fd1beded7a74cfe18c2af4d0bb94a97",
+        "skill_digest_algorithm": "skill-evaluator-source-tree/2"
+      },
+      "publication_evidence": {
+        "schema_version": 1,
+        "producer": "skillevaluator.tier1",
+        "tier": 1,
+        "check_id": "code-integrity"
+      },
+      "workflow": {
+        "tier": 1,
+        "stages": {
+          "validation": {
+            "status": "passed"
+          },
+          "llm": {
+            "status": "skipped",
+            "reason": "LLM checks disabled by --no-llm."
+          }
+        }
+      }
+    },
+    {
+      "validator": "Secrets Detection",
+      "description": "Detect hardcoded secrets, API keys, and credentials using Gitleaks",
+      "passed": true,
+      "status": "passed",
+      "skipped": false,
+      "skip_reason": null,
+      "incomplete_scans": [],
+      "scanners": {
+        "gitleaks": "8.30.0"
+      },
+      "summary": {
+        "files_scanned": 0,
+        "checks_performed": 1,
+        "errors": 0,
+        "warnings": 0,
+        "critical_count": 0,
+        "high_count": 0,
+        "medium_count": 0,
+        "low_count": 0
+      },
+      "finding_counts": {
+        "raw_occurrences": 0,
+        "distinct_occurrences": 0,
+        "unique_findings": 0,
+        "duplicates_removed": 0,
+        "occurrences_grouped": 0,
+        "raw_by_severity": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        },
+        "unique_by_severity": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        }
+      },
+      "findings": [],
+      "success_details": [
+        {
+          "check": "gitleaks",
+          "message": "No secrets detected by Gitleaks",
+          "metadata": null
+        }
+      ],
+      "legacy": {
+        "errors": [],
+        "warnings": [],
+        "messages": [
+          "[OK] gitleaks: No secrets detected by Gitleaks"
+        ]
+      },
+      "tier1_required_checks": [
+        "code-integrity",
+        "license",
+        "lint",
+        "pii",
+        "quality",
+        "schema",
+        "security",
+        "unicode",
+        "version"
+      ],
+      "tier1_unscanned_paths": [],
+      "gating": {
+        "tier": 1,
+        "blocking": true
+      },
+      "publication_target": {
+        "skill_name": "zeichnung-real-uebergang",
+        "skill_digest": "sha256:491c4655c931dd837839da2e0c4aca0d4fd1beded7a74cfe18c2af4d0bb94a97",
+        "skill_digest_algorithm": "skill-evaluator-source-tree/2"
+      },
+      "publication_evidence": {
+        "schema_version": 1,
+        "producer": "skillevaluator.tier1",
+        "tier": 1,
+        "check_id": "code-integrity"
+      },
+      "workflow": {
+        "tier": 1,
+        "stages": {
+          "validation": {
+            "status": "passed"
+          },
+          "llm": {
+            "status": "skipped",
+            "reason": "LLM checks disabled by --no-llm."
+          }
+        }
+      }
+    },
+    {
+      "validator": "Code Integrity & Hygiene",
+      "description": "Validate dead links, dependencies, and static Python test-file discovery",
+      "passed": true,
+      "status": "passed",
+      "skipped": false,
+      "skip_reason": null,
+      "incomplete_scans": [],
+      "summary": {
+        "files_scanned": 4,
+        "checks_performed": 5,
+        "errors": 0,
+        "warnings": 1,
+        "critical_count": 0,
+        "high_count": 0,
+        "medium_count": 0,
+        "low_count": 0
+      },
+      "finding_counts": {
+        "raw_occurrences": 0,
+        "distinct_occurrences": 0,
+        "unique_findings": 0,
+        "duplicates_removed": 0,
+        "occurrences_grouped": 0,
+        "raw_by_severity": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        },
+        "unique_by_severity": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        }
+      },
+      "findings": [],
+      "success_details": [
+        {
+          "check": "symlink_boundaries",
+          "message": "No symlinks point outside the skill directory",
+          "metadata": null
+        },
+        {
+          "check": "dead_links_scan",
+          "message": "Checking 4 markdown files for dead links",
+          "metadata": {
+            "file_count": 4
+          }
+        },
+        {
+          "check": "dead_links",
+          "message": "All relative links valid in 4 markdown file(s)",
+          "metadata": {
+            "files_checked": 4
+          }
+        },
+        {
+          "check": "dependencies",
+          "message": "No dependency files found (requirements.txt, pyproject.toml)",
+          "metadata": null
+        },
+        {
+          "check": "test_discovery",
+          "message": "No standard Python test-file candidates found; target tests were not executed and coverage was not measured. Consider adding tests.",
+          "metadata": {
+            "test_count": 0,
+            "execution_performed": false,
+            "coverage_measured": false,
+            "patterns": [
+              "test_*.py",
+              "*_test.py"
+            ]
+          }
+        }
+      ],
+      "legacy": {
+        "errors": [],
+        "warnings": [
+          "No standard Python test-file candidates found; consider adding tests"
+        ],
+        "messages": [
+          "[OK] symlink_boundaries: No symlinks point outside the skill directory",
+          "[OK] dead_links_scan: Checking 4 markdown files for dead links",
+          "[OK] dead_links: All relative links valid in 4 markdown file(s)",
+          "[OK] dependencies: No dependency files found (requirements.txt, pyproject.toml)",
+          "[OK] test_discovery: No standard Python test-file candidates found; target tests were not executed and coverage was not measured. Consider adding tests."
+        ]
+      },
+      "tier1_required_checks": [
+        "code-integrity",
+        "license",
+        "lint",
+        "pii",
+        "quality",
+        "schema",
+        "security",
+        "unicode",
+        "version"
+      ],
+      "tier1_unscanned_paths": [],
+      "gating": {
+        "tier": 1,
+        "blocking": true
+      },
+      "publication_target": {
+        "skill_name": "zeichnung-real-uebergang",
+        "skill_digest": "sha256:491c4655c931dd837839da2e0c4aca0d4fd1beded7a74cfe18c2af4d0bb94a97",
+        "skill_digest_algorithm": "skill-evaluator-source-tree/2"
+      },
+      "publication_evidence": {
+        "schema_version": 1,
+        "producer": "skillevaluator.tier1",
+        "tier": 1,
+        "check_id": "code-integrity"
+      },
+      "workflow": {
+        "tier": 1,
+        "stages": {
+          "validation": {
+            "status": "passed"
+          },
+          "llm": {
+            "status": "skipped",
+            "reason": "LLM checks disabled by --no-llm."
+          }
+        }
+      }
+    },
+    {
+      "validator": "Dependency Vulnerability Audit",
+      "description": "Scan dependencies for CVE vulnerabilities using pip-audit and Safety",
+      "passed": true,
+      "status": "passed",
+      "skipped": false,
+      "skip_reason": null,
+      "incomplete_scans": [],
+      "summary": {
+        "files_scanned": 0,
+        "checks_performed": 1,
+        "errors": 0,
+        "warnings": 0,
+        "critical_count": 0,
+        "high_count": 0,
+        "medium_count": 0,
+        "low_count": 0
+      },
+      "finding_counts": {
+        "raw_occurrences": 0,
+        "distinct_occurrences": 0,
+        "unique_findings": 0,
+        "duplicates_removed": 0,
+        "occurrences_grouped": 0,
+        "raw_by_severity": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        },
+        "unique_by_severity": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        }
+      },
+      "findings": [],
+      "success_details": [
+        {
+          "check": "dependency_file_discovery",
+          "message": "No dependency files found - vulnerability audit is not applicable",
+          "metadata": null
+        }
+      ],
+      "legacy": {
+        "errors": [],
+        "warnings": [],
+        "messages": [
+          "[OK] dependency_file_discovery: No dependency files found - vulnerability audit is not applicable"
+        ]
+      },
+      "tier1_required_checks": [
+        "code-integrity",
+        "license",
+        "lint",
+        "pii",
+        "quality",
+        "schema",
+        "security",
+        "unicode",
+        "version"
+      ],
+      "tier1_unscanned_paths": [],
+      "gating": {
+        "tier": 1,
+        "blocking": true
+      },
+      "publication_target": {
+        "skill_name": "zeichnung-real-uebergang",
+        "skill_digest": "sha256:491c4655c931dd837839da2e0c4aca0d4fd1beded7a74cfe18c2af4d0bb94a97",
+        "skill_digest_algorithm": "skill-evaluator-source-tree/2"
+      },
+      "publication_evidence": {
+        "schema_version": 1,
+        "producer": "skillevaluator.tier1",
+        "tier": 1,
+        "check_id": "dependency"
+      },
+      "workflow": {
+        "tier": 1,
+        "stages": {
+          "validation": {
+            "status": "passed"
+          },
+          "llm": {
+            "status": "skipped",
+            "reason": "LLM checks disabled by --no-llm."
+          }
+        }
+      }
+    },
+    {
+      "validator": "Unicode Smuggling Detection",
+      "description": "Detect invisible Unicode characters and ASCII smuggling",
+      "passed": true,
+      "status": "passed",
+      "skipped": false,
+      "skip_reason": null,
+      "incomplete_scans": [],
+      "summary": {
+        "files_scanned": 9,
+        "checks_performed": 1,
+        "errors": 0,
+        "warnings": 0,
+        "critical_count": 0,
+        "high_count": 0,
+        "medium_count": 0,
+        "low_count": 0
+      },
+      "finding_counts": {
+        "raw_occurrences": 0,
+        "distinct_occurrences": 0,
+        "unique_findings": 0,
+        "duplicates_removed": 0,
+        "occurrences_grouped": 0,
+        "raw_by_severity": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        },
+        "unique_by_severity": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        }
+      },
+      "findings": [],
+      "success_details": [
+        {
+          "check": "unicode_scan",
+          "message": "No invisible Unicode characters detected in 9 file(s)",
+          "metadata": {
+            "files_scanned": 9
+          }
+        }
+      ],
+      "legacy": {
+        "errors": [],
+        "warnings": [],
+        "messages": [
+          "[OK] unicode_scan: No invisible Unicode characters detected in 9 file(s)"
+        ]
+      },
+      "tier1_required_checks": [
+        "code-integrity",
+        "license",
+        "lint",
+        "pii",
+        "quality",
+        "schema",
+        "security",
+        "unicode",
+        "version"
+      ],
+      "tier1_unscanned_paths": [],
+      "gating": {
+        "tier": 1,
+        "blocking": true
+      },
+      "publication_target": {
+        "skill_name": "zeichnung-real-uebergang",
+        "skill_digest": "sha256:491c4655c931dd837839da2e0c4aca0d4fd1beded7a74cfe18c2af4d0bb94a97",
+        "skill_digest_algorithm": "skill-evaluator-source-tree/2"
+      },
+      "publication_evidence": {
+        "schema_version": 1,
+        "producer": "skillevaluator.tier1",
+        "tier": 1,
+        "check_id": "unicode"
+      },
+      "workflow": {
+        "tier": 1,
+        "stages": {
+          "validation": {
+            "status": "passed"
+          },
+          "llm": {
+            "status": "skipped",
+            "reason": "LLM checks disabled by --no-llm."
+          }
+        }
+      }
+    },
+    {
+      "validator": "QUALITY",
+      "description": "Skill quality scoring across Correctness (35%), Discoverability (25%), Reliability (25%), and Efficiency (15%)",
+      "passed": true,
+      "status": "passed",
+      "skipped": false,
+      "skip_reason": null,
+      "incomplete_scans": [],
+      "summary": {
+        "files_scanned": 0,
+        "checks_performed": 1,
+        "errors": 0,
+        "warnings": 5,
+        "critical_count": 0,
+        "high_count": 0,
+        "medium_count": 2,
+        "low_count": 3
+      },
+      "finding_counts": {
+        "raw_occurrences": 5,
+        "distinct_occurrences": 5,
+        "unique_findings": 5,
+        "duplicates_removed": 0,
+        "occurrences_grouped": 0,
+        "raw_by_severity": {
+          "critical": 0,
+          "high": 0,
+          "medium": 2,
+          "low": 3,
+          "info": 0
+        },
+        "unique_by_severity": {
+          "critical": 0,
+          "high": 0,
+          "medium": 2,
+          "low": 3,
+          "info": 0
+        }
+      },
+      "findings": [
+        {
+          "finding_id": "SEF-b52b5c33ad209ef59152",
+          "occurrence_id": "SEO-61eaf568c5c77f9fc4ac",
+          "category": "QUALITY",
+          "severity": "medium",
+          "check_name": "quality_correctness",
+          "message": "No documented scripts in table format",
+          "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "line_number": null,
+          "line_content": null,
+          "suggestion": "Document the available scripts in a Markdown table",
+          "metadata": {
+            "dimension": "correctness",
+            "deduction": 10
+          }
+        },
+        {
+          "finding_id": "SEF-6d68dab37ccc357a6814",
+          "occurrence_id": "SEO-e2de49d4d9d62f840d64",
+          "category": "QUALITY",
+          "severity": "medium",
+          "check_name": "quality_correctness",
+          "message": "Instructions don't mention 'run_script'",
+          "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "line_number": null,
+          "line_content": null,
+          "suggestion": "Add explicit run_script() call examples",
+          "metadata": {
+            "dimension": "correctness",
+            "deduction": 10
+          }
+        },
+        {
+          "finding_id": "SEF-7e902cd3289759f17cc4",
+          "occurrence_id": "SEO-a1e9d5a1381d231aeeb2",
+          "category": "QUALITY",
+          "severity": "low",
+          "check_name": "quality_discoverability",
+          "message": "Description very long (recommend 50-150 chars): 293 chars, maximum 200",
+          "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "line_number": null,
+          "line_content": null,
+          "suggestion": "Keep descriptions concise for progressive disclosure",
+          "metadata": {
+            "dimension": "discoverability",
+            "deduction": 5
+          }
+        },
+        {
+          "finding_id": "SEF-9612bbfb3f32d491ac5d",
+          "occurrence_id": "SEO-7127a79c14af37b32589",
+          "category": "QUALITY",
+          "severity": "low",
+          "check_name": "quality_reliability",
+          "message": "No mention of error handling or validation",
+          "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "line_number": null,
+          "line_content": null,
+          "suggestion": "Document expected errors and how to handle them",
+          "metadata": {
+            "dimension": "reliability",
+            "deduction": 10
+          }
+        },
+        {
+          "finding_id": "SEF-f0992ca06874e6623dad",
+          "occurrence_id": "SEO-22c45172cbf75dc5887e",
+          "category": "QUALITY",
+          "severity": "low",
+          "check_name": "quality_reliability",
+          "message": "Scripts may lack error handling: make_look_lut.py",
+          "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "line_number": null,
+          "line_content": null,
+          "suggestion": "Scripts should handle errors explicitly",
+          "metadata": {
+            "dimension": "reliability",
+            "deduction": 5
+          }
+        }
+      ],
+      "success_details": [
+        {
+          "check": "quality_score",
+          "message": "Score: 88.0/100 (Grade: B)",
+          "metadata": {
+            "overall_score": 88.0,
+            "grade": "B",
+            "skill_type": "hybrid"
+          }
+        }
+      ],
+      "legacy": {
+        "errors": [],
+        "warnings": [
+          "[QUALITY-MEDIUM] No documented scripts in table format in /home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "[QUALITY-MEDIUM] Instructions don't mention 'run_script' in /home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "[QUALITY-LOW] Description very long (recommend 50-150 chars): 293 chars, maximum 200 in /home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "[QUALITY-LOW] No mention of error handling or validation in /home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "[QUALITY-LOW] Scripts may lack error handling: make_look_lut.py in /home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md"
+        ],
+        "messages": [
+          "[OK] quality_score: Score: 88.0/100 (Grade: B)"
+        ]
+      },
+      "tier1_required_checks": [
+        "code-integrity",
+        "license",
+        "lint",
+        "pii",
+        "quality",
+        "schema",
+        "security",
+        "unicode",
+        "version"
+      ],
+      "tier1_unscanned_paths": [],
+      "quality": {
+        "overall_score": 88.0,
+        "grade": "B",
+        "skill_type": "hybrid",
+        "skill_name": "zeichnung-real-uebergang",
+        "dimensions": {
+          "correctness": {
+            "score": 80.0,
+            "weight": 0.35,
+            "issues_count": 2,
+            "issues": [
+              {
+                "severity": "warning",
+                "message": "No documented scripts in table format",
+                "suggestion": "Document the available scripts in a Markdown table",
+                "deduction": 10
+              },
+              {
+                "severity": "warning",
+                "message": "Instructions don't mention 'run_script'",
+                "suggestion": "Add explicit run_script() call examples",
+                "deduction": 10
+              }
+            ]
+          },
+          "discoverability": {
+            "score": 95.0,
+            "weight": 0.25,
+            "issues_count": 1,
+            "issues": [
+              {
+                "severity": "info",
+                "message": "Description very long (recommend 50-150 chars): 293 chars, maximum 200",
+                "suggestion": "Keep descriptions concise for progressive disclosure",
+                "deduction": 5
+              }
+            ]
+          },
+          "reliability": {
+            "score": 85.0,
+            "weight": 0.25,
+            "issues_count": 2,
+            "issues": [
+              {
+                "severity": "info",
+                "message": "No mention of error handling or validation",
+                "suggestion": "Document expected errors and how to handle them",
+                "deduction": 10
+              },
+              {
+                "severity": "info",
+                "message": "Scripts may lack error handling: make_look_lut.py",
+                "suggestion": "Scripts should handle errors explicitly",
+                "deduction": 5
+              }
+            ]
+          },
+          "efficiency": {
+            "score": 100.0,
+            "weight": 0.15,
+            "issues_count": 0,
+            "issues": []
+          }
+        },
+        "metrics": {
+          "total_tokens": 2207,
+          "estimated_tokens": 2207,
+          "estimate_method": "characters/4",
+          "recommended_max_tokens": 5000,
+          "frontmatter_tokens": 147,
+          "instructions_tokens": 2057,
+          "script_count": 4,
+          "has_examples": true,
+          "has_error_handling": false,
+          "has_frontmatter": true,
+          "has_instructions": true,
+          "has_scripts": true,
+          "has_lib_module": false
+        }
+      },
+      "gating": {
+        "tier": 1,
+        "blocking": true
+      },
+      "publication_target": {
+        "skill_name": "zeichnung-real-uebergang",
+        "skill_digest": "sha256:491c4655c931dd837839da2e0c4aca0d4fd1beded7a74cfe18c2af4d0bb94a97",
+        "skill_digest_algorithm": "skill-evaluator-source-tree/2"
+      },
+      "publication_evidence": {
+        "schema_version": 1,
+        "producer": "skillevaluator.tier1",
+        "tier": 1,
+        "check_id": "quality"
+      },
+      "workflow": {
+        "tier": 1,
+        "stages": {
+          "validation": {
+            "status": "passed"
+          },
+          "llm": {
+            "status": "skipped",
+            "reason": "LLM checks disabled by --no-llm."
+          }
+        }
+      }
+    },
+    {
+      "validator": "SCRIPT_LINT",
+      "description": "AST-based code quality checks for skill scripts",
+      "passed": true,
+      "status": "passed",
+      "skipped": false,
+      "skip_reason": null,
+      "incomplete_scans": [],
+      "summary": {
+        "files_scanned": 0,
+        "checks_performed": 0,
+        "errors": 0,
+        "warnings": 4,
+        "critical_count": 0,
+        "high_count": 0,
+        "medium_count": 0,
+        "low_count": 4
+      },
+      "finding_counts": {
+        "raw_occurrences": 4,
+        "distinct_occurrences": 4,
+        "unique_findings": 4,
+        "duplicates_removed": 0,
+        "occurrences_grouped": 0,
+        "raw_by_severity": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 4,
+          "info": 0
+        },
+        "unique_by_severity": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 4,
+          "info": 0
+        }
+      },
+      "findings": [
+        {
+          "finding_id": "SEF-ebe4bfea964396c57748",
+          "occurrence_id": "SEO-1732f26fa6d092fcc6fa",
+          "category": "SCRIPT_LINT",
+          "severity": "low",
+          "check_name": "magic_numbers",
+          "message": "align_plate.py contains magic numbers",
+          "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/scripts/align_plate.py",
+          "line_number": null,
+          "line_content": null,
+          "suggestion": "Extract magic numbers to named constants",
+          "metadata": null
+        },
+        {
+          "finding_id": "SEF-5f67f54bb925d315d2bc",
+          "occurrence_id": "SEO-42e66e8156f92a2198f6",
+          "category": "SCRIPT_LINT",
+          "severity": "low",
+          "check_name": "magic_numbers",
+          "message": "make_look_lut.py contains magic numbers",
+          "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/scripts/make_look_lut.py",
+          "line_number": null,
+          "line_content": null,
+          "suggestion": "Extract magic numbers to named constants",
+          "metadata": null
+        },
+        {
+          "finding_id": "SEF-8ed3461c03a245850e27",
+          "occurrence_id": "SEO-e48c805fc70a39278821",
+          "category": "SCRIPT_LINT",
+          "severity": "low",
+          "check_name": "magic_numbers",
+          "message": "match_lut.py contains magic numbers",
+          "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/scripts/match_lut.py",
+          "line_number": null,
+          "line_content": null,
+          "suggestion": "Extract magic numbers to named constants",
+          "metadata": null
+        },
+        {
+          "finding_id": "SEF-6da7daaec117e1d5e0aa",
+          "occurrence_id": "SEO-722e5c85e0547597d601",
+          "category": "SCRIPT_LINT",
+          "severity": "low",
+          "check_name": "magic_numbers",
+          "message": "transition.py contains magic numbers",
+          "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/scripts/transition.py",
+          "line_number": null,
+          "line_content": null,
+          "suggestion": "Extract magic numbers to named constants",
+          "metadata": null
+        }
+      ],
+      "success_details": [],
+      "legacy": {
+        "errors": [],
+        "warnings": [
+          "[SCRIPT_LINT-LOW] align_plate.py contains magic numbers in /home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/scripts/align_plate.py",
+          "[SCRIPT_LINT-LOW] make_look_lut.py contains magic numbers in /home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/scripts/make_look_lut.py",
+          "[SCRIPT_LINT-LOW] match_lut.py contains magic numbers in /home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/scripts/match_lut.py",
+          "[SCRIPT_LINT-LOW] transition.py contains magic numbers in /home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/scripts/transition.py"
+        ],
+        "messages": []
+      },
+      "tier1_required_checks": [
+        "code-integrity",
+        "license",
+        "lint",
+        "pii",
+        "quality",
+        "schema",
+        "security",
+        "unicode",
+        "version"
+      ],
+      "tier1_unscanned_paths": [],
+      "gating": {
+        "tier": 1,
+        "blocking": true
+      },
+      "publication_target": {
+        "skill_name": "zeichnung-real-uebergang",
+        "skill_digest": "sha256:491c4655c931dd837839da2e0c4aca0d4fd1beded7a74cfe18c2af4d0bb94a97",
+        "skill_digest_algorithm": "skill-evaluator-source-tree/2"
+      },
+      "publication_evidence": {
+        "schema_version": 1,
+        "producer": "skillevaluator.tier1",
+        "tier": 1,
+        "check_id": "lint"
+      },
+      "workflow": {
+        "tier": 1,
+        "stages": {
+          "validation": {
+            "status": "passed"
+          },
+          "llm": {
+            "status": "skipped",
+            "reason": "LLM checks disabled by --no-llm."
+          }
+        }
+      }
+    },
+    {
+      "validator": "Harness Compatibility",
+      "description": "Advisory: whether each agent harness loads, degrades or drops the skill",
+      "passed": true,
+      "status": "passed",
+      "skipped": false,
+      "skip_reason": null,
+      "incomplete_scans": [],
+      "summary": {
+        "files_scanned": 0,
+        "checks_performed": 1,
+        "errors": 0,
+        "warnings": 10,
+        "critical_count": 0,
+        "high_count": 0,
+        "medium_count": 0,
+        "low_count": 0
+      },
+      "finding_counts": {
+        "raw_occurrences": 10,
+        "distinct_occurrences": 10,
+        "unique_findings": 10,
+        "duplicates_removed": 0,
+        "occurrences_grouped": 0,
+        "raw_by_severity": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 10
+        },
+        "unique_by_severity": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 10
+        }
+      },
+      "findings": [
+        {
+          "finding_id": "SEF-a491fddbd29ee4b6bdf1",
+          "occurrence_id": "SEO-238f006dd89a226e7aed",
+          "category": "HARNESS",
+          "severity": "info",
+          "check_name": "CC-ALLOWED-TOOLS",
+          "message": "claude-code: allowed-tools only pre-approves tools, never restricts, and applies only when the skill is invoked through the Skill tool (e.g. /name), not when the model reads the file. With --headless, see CC-ALLOWED-TOOLS-HEADLESS.",
+          "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "line_number": null,
+          "line_content": null,
+          "suggestion": "Don't rely on allowed-tools to restrict tools; use the harness's permission settings.",
+          "metadata": {
+            "harness": "claude-code",
+            "effect": "advisory",
+            "verified_version": "2.1.316",
+            "verified_date": "2026-11-01"
+          }
+        },
+        {
+          "finding_id": "SEF-0498456e344a658ba70e",
+          "occurrence_id": "SEO-ca1d07086f2718f2b54c",
+          "category": "HARNESS",
+          "severity": "info",
+          "check_name": "CX-ALLOWED-TOOLS",
+          "message": "codex: allowed-tools is ignored by Codex.",
+          "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "line_number": null,
+          "line_content": null,
+          "suggestion": "Don't rely on allowed-tools to restrict tools; use the harness's permission settings.",
+          "metadata": {
+            "harness": "codex",
+            "effect": "advisory",
+            "verified_version": "0.166.0",
+            "verified_date": "2026-11-01"
+          }
+        },
+        {
+          "finding_id": "SEF-3661379ea9e5c1072875",
+          "occurrence_id": "SEO-521464256e16947c790e",
+          "category": "HARNESS",
+          "severity": "info",
+          "check_name": "CP-RELOAD",
+          "message": "copilot-cli: New skills appear only after `/skills reload` or a restart; edits to existing skills apply at once.",
+          "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "line_number": null,
+          "line_content": null,
+          "suggestion": null,
+          "metadata": {
+            "harness": "copilot-cli",
+            "effect": "advisory",
+            "verified_version": "1.0.105",
+            "verified_date": "2026-11-01"
+          }
+        },
+        {
+          "finding_id": "SEF-8384ed85e117759caec1",
+          "occurrence_id": "SEO-7b63de8ce45905389ca2",
+          "category": "HARNESS",
+          "severity": "info",
+          "check_name": "CP-ALLOWED-TOOLS",
+          "message": "copilot-cli: allowed-tools is ignored in -p (headless) mode; interactive behaviour unverified.",
+          "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "line_number": null,
+          "line_content": null,
+          "suggestion": "Don't rely on allowed-tools to restrict tools; use the harness's permission settings.",
+          "metadata": {
+            "harness": "copilot-cli",
+            "effect": "advisory",
+            "verified_version": "1.0.105",
+            "verified_date": "2026-11-01"
+          }
+        },
+        {
+          "finding_id": "SEF-5e6a43e243ce82a1f952",
+          "occurrence_id": "SEO-347ee59b184bf7a4042f",
+          "category": "HARNESS",
+          "severity": "info",
+          "check_name": "HM-ALLOWED-TOOLS",
+          "message": "hermes: allowed-tools is ignored by Hermes.",
+          "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "line_number": null,
+          "line_content": null,
+          "suggestion": "Don't rely on allowed-tools to restrict tools; use the harness's permission settings.",
+          "metadata": {
+            "harness": "hermes",
+            "effect": "advisory",
+            "verified_version": "main @ c419cf7c864a (binary reports 2026.9.24)",
+            "verified_date": "2026-11-01"
+          }
+        },
+        {
+          "finding_id": "SEF-8729279b989ad060d385",
+          "occurrence_id": "SEO-0a5a360acbc0b22acfc9",
+          "category": "HARNESS",
+          "severity": "info",
+          "check_name": "OW-ALLOWED-TOOLS",
+          "message": "openclaw: allowed-tools is ignored by OpenClaw.",
+          "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "line_number": null,
+          "line_content": null,
+          "suggestion": "Don't rely on allowed-tools to restrict tools; use the harness's permission settings.",
+          "metadata": {
+            "harness": "openclaw",
+            "effect": "advisory",
+            "verified_version": "2026.10.9",
+            "verified_date": "2026-11-01"
+          }
+        },
+        {
+          "finding_id": "SEF-6aff730a7a6b54ffe3c8",
+          "occurrence_id": "SEO-07e9b0daac8e5328c158",
+          "category": "HARNESS",
+          "severity": "info",
+          "check_name": "OW-REF-BUDGET",
+          "message": "openclaw: 1 files over 64,000 bytes (assets/look_paprika_kino_sonne_v5.cube): OpenClaw's read cap is 16,000-64,000 UTF-8 bytes by model context, so each takes several reads.",
+          "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "line_number": null,
+          "line_content": null,
+          "suggestion": "Split large reference files into pieces under 16,000 UTF-8 bytes.",
+          "metadata": {
+            "harness": "openclaw",
+            "effect": "advisory",
+            "verified_version": "2026.10.9",
+            "verified_date": "2026-11-01"
+          }
+        },
+        {
+          "finding_id": "SEF-03e029934351881ba688",
+          "occurrence_id": "SEO-0bf430befd7fb6e119c0",
+          "category": "HARNESS",
+          "severity": "info",
+          "check_name": "OC-RELOAD",
+          "message": "opencode: Skill list and text are cached at startup; edits need a restart.",
+          "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "line_number": null,
+          "line_content": null,
+          "suggestion": null,
+          "metadata": {
+            "harness": "opencode",
+            "effect": "advisory",
+            "verified_version": "1.19.5",
+            "verified_date": "2026-11-01"
+          }
+        },
+        {
+          "finding_id": "SEF-017aa1c770be2947806e",
+          "occurrence_id": "SEO-3cb4243dad50d9322f5f",
+          "category": "HARNESS",
+          "severity": "info",
+          "check_name": "OC-ALLOWED-TOOLS",
+          "message": "opencode: allowed-tools is ignored by OpenCode.",
+          "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "line_number": null,
+          "line_content": null,
+          "suggestion": "Don't rely on allowed-tools to restrict tools; use the harness's permission settings.",
+          "metadata": {
+            "harness": "opencode",
+            "effect": "advisory",
+            "verified_version": "1.19.5",
+            "verified_date": "2026-11-01"
+          }
+        },
+        {
+          "finding_id": "SEF-e5992b3fc5f4ec336729",
+          "occurrence_id": "SEO-b13dc4a80defcfa60b5a",
+          "category": "HARNESS",
+          "severity": "info",
+          "check_name": "OC-REF-CUT",
+          "message": "opencode: 1 files are over 51,200 bytes or 2,000 lines (assets/look_paprika_kino_sonne_v5.cube); OpenCode's read tool returns at most that per call, so the model must page.",
+          "file_path": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "line_number": null,
+          "line_content": null,
+          "suggestion": "Split large files into pieces under 51,200 bytes and 2,000 lines.",
+          "metadata": {
+            "harness": "opencode",
+            "effect": "advisory",
+            "verified_version": "1.19.5",
+            "verified_date": "2026-11-01"
+          }
+        }
+      ],
+      "success_details": [
+        {
+          "check": "harness_profile_evaluation",
+          "message": "Completed 7 harness profile evaluation(s) across 1 skill(s).",
+          "metadata": {
+            "harnesses": [
+              "claude-code",
+              "codex",
+              "copilot-cli",
+              "hermes",
+              "openclaw",
+              "opencode",
+              "pi"
+            ],
+            "profiles_evaluated": 7,
+            "skills_evaluated": 1,
+            "evaluations_performed": 7
+          }
+        }
+      ],
+      "legacy": {
+        "errors": [],
+        "warnings": [
+          "[HARNESS-INFO] claude-code: allowed-tools only pre-approves tools, never restricts, and applies only when the skill is invoked through the Skill tool (e.g. /name), not when the model reads the file. With --headless, see CC-ALLOWED-TOOLS-HEADLESS. in /home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "[HARNESS-INFO] codex: allowed-tools is ignored by Codex. in /home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "[HARNESS-INFO] copilot-cli: New skills appear only after `/skills reload` or a restart; edits to existing skills apply at once. in /home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "[HARNESS-INFO] copilot-cli: allowed-tools is ignored in -p (headless) mode; interactive behaviour unverified. in /home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "[HARNESS-INFO] hermes: allowed-tools is ignored by Hermes. in /home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "[HARNESS-INFO] openclaw: allowed-tools is ignored by OpenClaw. in /home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "[HARNESS-INFO] openclaw: 1 files over 64,000 bytes (assets/look_paprika_kino_sonne_v5.cube): OpenClaw's read cap is 16,000-64,000 UTF-8 bytes by model context, so each takes several reads. in /home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "[HARNESS-INFO] opencode: Skill list and text are cached at startup; edits need a restart. in /home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "[HARNESS-INFO] opencode: allowed-tools is ignored by OpenCode. in /home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md",
+          "[HARNESS-INFO] opencode: 1 files are over 51,200 bytes or 2,000 lines (assets/look_paprika_kino_sonne_v5.cube); OpenCode's read tool returns at most that per call, so the model must page. in /home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang/SKILL.md"
+        ],
+        "messages": [
+          "[OK] harness_profile_evaluation: Completed 7 harness profile evaluation(s) across 1 skill(s)."
+        ]
+      },
+      "tier1_required_checks": [
+        "code-integrity",
+        "license",
+        "lint",
+        "pii",
+        "quality",
+        "schema",
+        "security",
+        "unicode",
+        "version"
+      ],
+      "tier1_unscanned_paths": [],
+      "gating": {
+        "tier": 1,
+        "blocking": true
+      },
+      "publication_target": {
+        "skill_name": "zeichnung-real-uebergang",
+        "skill_digest": "sha256:491c4655c931dd837839da2e0c4aca0d4fd1beded7a74cfe18c2af4d0bb94a97",
+        "skill_digest_algorithm": "skill-evaluator-source-tree/2"
+      },
+      "publication_evidence": {
+        "schema_version": 1,
+        "producer": "skillevaluator.tier1",
+        "tier": 1,
+        "check_id": "harness"
+      },
+      "workflow": {
+        "tier": 1,
+        "stages": {
+          "validation": {
+            "status": "passed"
+          },
+          "llm": {
+            "status": "skipped",
+            "reason": "LLM checks disabled by --no-llm."
+          }
+        }
+      }
+    }
+  ],
+  "benchmark_policy": {
+    "tier2_required": true,
+    "tier3_required": true
+  },
+  "publication_status": "incomplete",
+  "publication": {
+    "status": "incomplete",
+    "eligible": false,
+    "reasons": [
+      "Required recognized built-in Tier 2 evidence is missing.",
+      "Tier 3 lacks publication-complete execution evidence."
+    ],
+    "tier3": {
+      "status": "not_run",
+      "evidence_complete": false,
+      "execution_status": "not_run",
+      "verdict": "not_run",
+      "reason": "Tier 3 lacks publication-complete execution evidence."
+    }
+  },
+  "policy": {
+    "profile": "default",
+    "audience": "all",
+    "digest": "sha256:64a069b8853f7123049a675d6853ef8d8b424792bb9a2a5157a73ec312f38ed4",
+    "author_email_regex": null,
+    "severity_overrides": {
+      "SCHEMA.author_missing": "low",
+      "SCHEMA.author_without_email": "info",
+      "SCHEMA.author_format": "high",
+      "WORKFLOWS.author_format": "high",
+      "LICENSE.*": "critical"
+    },
+    "metadata_id_requirement": "ignore",
+    "source": "/root/.local/share/uv/tools/skillevaluator/lib/python3.13/site-packages/skillevaluator/config/profiles/default.yaml"
+  },
+  "quality_config": {
+    "source": "packaged",
+    "file": null,
+    "digest": "sha256:8cfcde6986c5657b9722d0faa3b1f7596cb1bda51c1d5412ce166611cb2808b6",
+    "min_score": 70
+  },
+  "evaluated_source": null,
+  "gating": {
+    "tiers": {
+      "1": {
+        "blocking": true,
+        "validators": [
+          "Schema & Repository Governance",
+          "Semantic Version Validation",
+          "Security Scan",
+          "PII Scan",
+          "License Compliance",
+          "Code Risk Analysis",
+          "Secrets Detection",
+          "Code Integrity & Hygiene",
+          "Dependency Vulnerability Audit",
+          "Unicode Smuggling Detection",
+          "QUALITY",
+          "SCRIPT_LINT",
+          "Harness Compatibility"
+        ],
+        "validator_policies": [
+          {
+            "validator": "Schema & Repository Governance",
+            "blocking": true
+          },
+          {
+            "validator": "Semantic Version Validation",
+            "blocking": true
+          },
+          {
+            "validator": "Security Scan",
+            "blocking": true
+          },
+          {
+            "validator": "PII Scan",
+            "blocking": true
+          },
+          {
+            "validator": "License Compliance",
+            "blocking": true
+          },
+          {
+            "validator": "Code Risk Analysis",
+            "blocking": true
+          },
+          {
+            "validator": "Secrets Detection",
+            "blocking": true
+          },
+          {
+            "validator": "Code Integrity & Hygiene",
+            "blocking": true
+          },
+          {
+            "validator": "Dependency Vulnerability Audit",
+            "blocking": true
+          },
+          {
+            "validator": "Unicode Smuggling Detection",
+            "blocking": true
+          },
+          {
+            "validator": "QUALITY",
+            "blocking": true
+          },
+          {
+            "validator": "SCRIPT_LINT",
+            "blocking": true
+          },
+          {
+            "validator": "Harness Compatibility",
+            "blocking": true
+          }
+        ]
+      }
+    }
+  },
+  "workflow": {
+    "tier": 1,
+    "stages": {
+      "validation": {
+        "status": "passed"
+      },
+      "llm": {
+        "status": "skipped",
+        "reason": "LLM checks disabled by --no-llm."
+      }
+    }
+  },
+  "quality_summary": [
+    {
+      "overall_score": 88.0,
+      "grade": "B",
+      "skill_type": "hybrid",
+      "skill_name": "zeichnung-real-uebergang",
+      "dimensions": {
+        "correctness": {
+          "score": 80.0,
+          "weight": 0.35,
+          "issues_count": 2,
+          "issues": [
+            {
+              "severity": "warning",
+              "message": "No documented scripts in table format",
+              "suggestion": "Document the available scripts in a Markdown table",
+              "deduction": 10
+            },
+            {
+              "severity": "warning",
+              "message": "Instructions don't mention 'run_script'",
+              "suggestion": "Add explicit run_script() call examples",
+              "deduction": 10
+            }
+          ]
+        },
+        "discoverability": {
+          "score": 95.0,
+          "weight": 0.25,
+          "issues_count": 1,
+          "issues": [
+            {
+              "severity": "info",
+              "message": "Description very long (recommend 50-150 chars): 293 chars, maximum 200",
+              "suggestion": "Keep descriptions concise for progressive disclosure",
+              "deduction": 5
+            }
+          ]
+        },
+        "reliability": {
+          "score": 85.0,
+          "weight": 0.25,
+          "issues_count": 2,
+          "issues": [
+            {
+              "severity": "info",
+              "message": "No mention of error handling or validation",
+              "suggestion": "Document expected errors and how to handle them",
+              "deduction": 10
+            },
+            {
+              "severity": "info",
+              "message": "Scripts may lack error handling: make_look_lut.py",
+              "suggestion": "Scripts should handle errors explicitly",
+              "deduction": 5
+            }
+          ]
+        },
+        "efficiency": {
+          "score": 100.0,
+          "weight": 0.15,
+          "issues_count": 0,
+          "issues": []
+        }
+      },
+      "metrics": {
+        "total_tokens": 2207,
+        "estimated_tokens": 2207,
+        "estimate_method": "characters/4",
+        "recommended_max_tokens": 5000,
+        "frontmatter_tokens": 147,
+        "instructions_tokens": 2057,
+        "script_count": 4,
+        "has_examples": true,
+        "has_error_handling": false,
+        "has_frontmatter": true,
+        "has_instructions": true,
+        "has_scripts": true,
+        "has_lib_module": false
+      }
+    }
+  ],
+  "generated_at": "2026-12-11T20:21:40.707732+00:00"
+}

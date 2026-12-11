@@ -29,9 +29,15 @@ a.add_argument("--vignette", default="PI/8"); a.add_argument("--fps", type=int, 
 o = a.parse_args()
 if o.dur > o.hold: sys.exit("--dur muss ≤ --hold sein: die Überblendung soll im ruhenden Endbild liegen")
 W, H = o.size.split("x")
+from pathlib import Path
+for p in [o.drawn, o.real] + [x for x in (o.lut, o.look, o.drawn_lut) if x]:
+    if not Path(p).is_file(): sys.exit(f"Datei fehlt: {p}")
+if o.real_out <= o.real_in: sys.exit("--real-out muss größer als --real-in sein")
 
 def dur(p):
-    return float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p]).decode())
+    q = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p], capture_output=True, text=True)
+    try: return float(q.stdout)
+    except ValueError: sys.exit(f"Video nicht lesbar: {p} ({q.stderr.strip()[-200:]})")
 
 d_drawn = dur(o.drawn)
 norm = f"scale={W}:{H}:flags=lanczos,setsar=1,fps={o.fps},format=gbrp"
@@ -58,6 +64,7 @@ fc = (f"[0:v]{dgrade}{norm},tpad=stop_mode=clone:stop_duration={o.hold}[d];"
       f"[d][r]{xf}{finish},format=yuv420p[v]")
 cmd = ["ffmpeg", "-v", "error", "-y", "-i", o.drawn, "-i", o.real, "-filter_complex", fc, "-map", "[v]", "-an",
        "-c:v", "libx264", "-crf", "16", "-preset", "slow", "-tune", "film", "-movflags", "+faststart", o.out]
-subprocess.run(cmd, check=True)
+r = subprocess.run(cmd, capture_output=True, text=True)
+if r.returncode: sys.exit(f"ffmpeg-Fehler: {r.stderr.strip()[-600:]}")
 print(f"{o.out}: gezeichnet {d_drawn:.2f}s + Halt {o.hold}s, Übergang {o.style} {o.dur}s ab {off:.2f}s"
       f"{' (Realbild eingefroren)' if o.freeze else ''}, echt {o.real_in}–{o.real_out}s, Gesamt {off + o.dur + (o.real_out - o.real_in):.2f}s")

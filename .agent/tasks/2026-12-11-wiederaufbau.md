@@ -14,8 +14,12 @@ Status: in Arbeit · Start 2026-12-11
 ## Erledigt (mit Nachweis)
 - Gerüst per lia-video-standard `new_project.py`; Skripte align_plate, transition, match_lut, make_look_lut, drehbuch2storyboard, check_sources, album_fetch neu (py_compile ok).
 
+- Skill v1.1.0: skillevaluator Tier 1 PASSED 88,0 B; SkillSpector 15/100 SAFE (Berichte 09_review/skill-pruefung/).
+- Album: 290 Fotos neu geladen.
+
 ## Offen
 - Repo anlegen (Akos, GitHub verweigert Anlage aus der Session) → add_repo, push.
 - Drehbuch, Konzept, Aussagen-Register: Akos lädt die per Chat geschickten Fassungen hoch.
 - animatic.py, gen_image.py, gen_video.py, check_prompts.py, check_beats.py neu schreiben.
+- Skillevaluator Tier 2/3: braucht Provider-Schlüssel (z. B. NVIDIA_API_KEY) und Docker oder --env-mode local.
 - Generierte Takes (Bilder, Kling-Clips) verloren; nur als gesendete Videos erhalten.

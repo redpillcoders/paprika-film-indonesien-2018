@@ -8,8 +8,12 @@ import sys, argparse, cv2, numpy as np
 
 a = argparse.ArgumentParser(); a.add_argument("real"); a.add_argument("drawn"); a.add_argument("out"); a.add_argument("--check")
 o = a.parse_args()
-real = cv2.imread(o.real); h, w = real.shape[:2]
-drawn = cv2.resize(cv2.imread(o.drawn), (w, h), interpolation=cv2.INTER_AREA)
+def load(p):
+    img = cv2.imread(p)
+    if img is None: sys.exit(f"Bild nicht lesbar: {p}")
+    return img
+real = load(o.real); h, w = real.shape[:2]
+drawn = cv2.resize(load(o.drawn), (w, h), interpolation=cv2.INTER_AREA)
 
 def edges(img):
     g = cv2.GaussianBlur(cv2.cvtColor(img, cv2.COLOR_BGR2GRAY), (5, 5), 0)
@@ -36,12 +40,14 @@ try:
         _, Hs = cv2.findTransformECC(s, t, Hs.astype(np.float32), cv2.MOTION_HOMOGRAPHY,
                                      (cv2.TERM_CRITERIA_EPS | cv2.TERM_CRITERIA_COUNT, 200, 1e-6), None, 5)
         H = np.linalg.inv(S) @ Hs @ S
-except cv2.error:
+except cv2.error:   # ECC konvergiert nicht (z. B. sehr verschiedene Bilder): Merkmalsabgleich
     method = "orb"
     orb = cv2.ORB_create(4000)
     k1, d1 = orb.detectAndCompute(cv2.cvtColor(real, cv2.COLOR_BGR2GRAY), None)
     k2, d2 = orb.detectAndCompute(cv2.cvtColor(drawn, cv2.COLOR_BGR2GRAY), None)
+    if d1 is None or d2 is None: sys.exit("Ausrichtung unmöglich: keine Bildmerkmale gefunden")
     m = sorted(cv2.BFMatcher(cv2.NORM_HAMMING, crossCheck=True).match(d1, d2), key=lambda x: x.distance)[:400]
+    if len(m) < 8: sys.exit("Ausrichtung unmöglich: zu wenige gemeinsame Merkmale – Platte passt nicht zum Realbild")
     H, _ = cv2.findHomography(np.float32([k1[x.queryIdx].pt for x in m]), np.float32([k2[x.trainIdx].pt for x in m]), cv2.RANSAC, 4.0)
 aligned = cv2.warpPerspective(drawn, H.astype(np.float64), (w, h), flags=cv2.INTER_LINEAR | cv2.WARP_INVERSE_MAP, borderMode=cv2.BORDER_REPLICATE)
 after = cover(real, aligned)

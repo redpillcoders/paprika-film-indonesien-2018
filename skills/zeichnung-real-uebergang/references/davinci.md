@@ -8,11 +8,11 @@ Stand 2026-11-21, Pilot `uebergang_schiff_kino_v004.mp4` (Kraftwerksschiff Banda
 | 2 Primär (je Einstellung) | Schatten anheben, Spitzlichter runden. Pilot: Kurve 0→0.03, 0.15→0.22, 0.40→0.48, 0.80→0.78, 1→0.97 | von Hand, je Shot |
 | 3 Look | Sonne-Look: ca. 20 % heller, Schatten leicht petrol, Lichter warm, Grün +12° Richtung Petrol, Gelb leicht entsättigt | `assets/look_paprika_kino_sonne_v5.cube` (33³; Kette in `look_paprika_kino_sonne_v5.chain.txt`; mittlere Änderung 0,0557, max 0,200) |
 | 4 Halation | Spitzlichter (über 72 %), Blur ~14 px, warm getönt, Screen 15 % | Resolve: Halation-OFX oder Parallel-Node |
-| 5 Vignette | weich, Winkel π/9 | Power Window, Gain −0,05 |
+| 5 Vignette | weich, Winkel PI/9 | Power Window, Gain −0,05 |
 | 6 Korn | fein, temporal | Film Grain OFX, 35 mm fein, Deckkraft ~15 % |
 | Zeichnung | Shot-Match der gezeichneten Clips auf das gegradete Realbild (Stärke 0,8) | je Übergang mit `scripts/match_lut.py` erzeugen |
 
 ## Nachweis (Pilot)
 - LUT gegen Filterkette geprüft: mittlere Abweichung 1,3/255, max 6/255.
-- Übergang v004: Mittelfarbe vor/nach ΔE 2,3; Helligkeit +24 bis +30 % gegenüber Petrol v3.
+- Übergang v004: Mittelfarbe vor/nach Delta E 2,3; Helligkeit +24 bis +30 % gegenüber Petrol v3.
 - Nikon-D7000-Material (kein Log): Node 1 weglassen, Node 3 gleiche LUT, Primär je Shot.

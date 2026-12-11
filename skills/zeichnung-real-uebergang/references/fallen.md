@@ -10,7 +10,7 @@
 | Figur unpassend gekleidet (Hoodie in 32 °C) | Figurenblatt aus anderer Szene | Kleidung im Prompt festlegen (Kurzarm-Trikot, Shorts) |
 | Kling-Clip endet verschoben | Startbild unausgerichtet (andere Größe als Endbild) | Start- und Endbild beide aus `align_plate.py` (gleiche Auflösung) |
 | Helligkeitssprung in der Blende | Realbild nach Look in Schatten dunkler als Zeichnung | Primärkurve nur fürs Realbild, Luma oben/unten vergleichen |
-| Farbsprung (ΔE 16) | Zeichnung kühler/satter als Grade | `match_lut.py` Stärke 0,8 → ΔE ≤ 5 |
+| Farbsprung (Delta E 16) | Zeichnung kühler/satter als Grade | `match_lut.py` Stärke 0,8 → Delta E ≤ 5 |
 | Look kaum sichtbar | Zu kleine Werte nach kontrastreicher Hersteller-LUT | Kanalkurven je R/G/B statt nur colorbalance; Wirkung messen (mittlere Änderung der LUT > 0,05) |
 | Look „zu dunkel/zu kalt“ (Kunde) | Petrol-Look v3 | Sonne-Look v5: +20 % Luma, Lab b* von −7 auf −1, Kontrast erhalten; zu viel (v4 +31 %) wirkt milchig |
 | Vignette frisst das Bild | `vignette=PI/5` | `PI/9` |

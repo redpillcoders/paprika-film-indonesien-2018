@@ -3,7 +3,7 @@
 Aufruf: python3 -I scripts/make_look_lut.py <ausgabe.cube> --chain "<ffmpeg-Filterkette>" [--title "Name"]
 Nur pixelweise Filter (eq, colorbalance, curves, huesaturation, lut3d …) – keine räumlichen (Korn, Vignette, Blur).
 Verfahren: Hald-CLUT Level 8 (64³) durch die Kette schicken, trilinear auf 33³ abtasten, als .cube schreiben."""
-import argparse, subprocess, tempfile
+import argparse, subprocess, sys, tempfile
 from pathlib import Path
 import numpy as np, cv2
 
@@ -11,7 +11,9 @@ a = argparse.ArgumentParser(); a.add_argument("out"); a.add_argument("--chain", 
 a.add_argument("--size", type=int, default=33); o = a.parse_args()
 tmp = Path(tempfile.mkdtemp()); src, dst = tmp / "id.png", tmp / "look.png"
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "haldclutsrc=level=8", "-frames:v", "1", "-pix_fmt", "rgb48be", str(src)], check=True)
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-vf", f"format=gbrpf32le,{o.chain},format=rgb48be", "-frames:v", "1", str(dst)], check=True)
+r = subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-vf", f"format=gbrpf32le,{o.chain},format=rgb48be", "-frames:v", "1", str(dst)],
+                   capture_output=True, text=True)
+if r.returncode: sys.exit(f"Filterkette ungültig (nur pixelweise Filter erlaubt): {r.stderr.strip()[-400:]}")
 img = cv2.imread(str(dst), cv2.IMREAD_UNCHANGED)[:, :, ::-1].astype(np.float64) / 65535.0   # BGR→RGB, 0..1
 N = 64; lut = img.reshape(-1, 3).reshape(N, N, N, 3)   # Hald-Reihenfolge: Index = r + g·N + b·N² → lut[b, g, r]
 def sample(r, g, b):   # trilinear in lut[b,g,r], Koordinaten 0..1

@@ -1,0 +1,965 @@
+{
+  "skill": {
+    "name": "zeichnung-real-uebergang",
+    "source": "/home/user/paprika-film-indonesien-2018/skills/zeichnung-real-uebergang",
+    "scanned_at": "2026-12-11T20:21:12.142333+00:00",
+    "origin": {
+      "type": "directory",
+      "source": "skills/zeichnung-real-uebergang"
+    }
+  },
+  "risk_assessment": {
+    "score": 15,
+    "severity": "LOW",
+    "recommendation": "SAFE",
+    "max_issue_severity": "MEDIUM"
+  },
+  "components": [
+    {
+      "path": "SKILL.md",
+      "type": "markdown",
+      "lines": 86,
+      "executable": false,
+      "size_bytes": 8951,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "assets/look_paprika_kino_sonne_v5.chain.txt",
+      "type": "text",
+      "lines": 1,
+      "executable": false,
+      "size_bytes": 369,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "assets/look_paprika_kino_sonne_v5.cube",
+      "type": "other",
+      "lines": 35942,
+      "executable": false,
+      "size_bytes": 970768,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "references/davinci.md",
+      "type": "markdown",
+      "lines": 18,
+      "executable": false,
+      "size_bytes": 1754,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "references/fallen.md",
+      "type": "markdown",
+      "lines": 29,
+      "executable": false,
+      "size_bytes": 3610,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "references/source.md",
+      "type": "markdown",
+      "lines": 6,
+      "executable": false,
+      "size_bytes": 722,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "scripts/align_plate.py",
+      "type": "python",
+      "lines": 60,
+      "executable": true,
+      "size_bytes": 3970,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "scripts/make_look_lut.py",
+      "type": "python",
+      "lines": 34,
+      "executable": true,
+      "size_bytes": 2658,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "scripts/match_lut.py",
+      "type": "python",
+      "lines": 32,
+      "executable": true,
+      "size_bytes": 2159,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    },
+    {
+      "path": "scripts/transition.py",
+      "type": "python",
+      "lines": 70,
+      "executable": true,
+      "size_bytes": 5508,
+      "source_url": null,
+      "source_identity": null,
+      "source_digest": null
+    }
+  ],
+  "structured_summaries": [],
+  "issues": [
+    {
+      "id": "AST4",
+      "finding_id": "finding-cd9f44194949486bb61ec758a0e66f8d",
+      "category": "Dangerous Code Execution",
+      "pattern": "subprocess module call",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "scripts/make_look_lut.py",
+        "start_line": 13,
+        "end_line": 13,
+        "start_column": 0,
+        "end_column": 154
+      },
+      "finding": "subprocess.run([\"ffmpeg\", \"-v\", \"error\", \"-y\", \"-f\", \"lavfi\", \"-i\", \"haldclutsrc=level=8\", \"-frames:v\", \"1\", \"-pix_fmt\", \"rgb48be\", str(src)], check=True)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection.",
+      "remediation": "Use subprocess.run() with shell=False and an explicit argument list. Validate all inputs and avoid passing user-controlled data to commands.",
+      "code_snippet": "a = argparse.ArgumentParser(); a.add_argument(\"out\"); a.add_argument(\"--chain\", required=True); a.add_argument(\"--title\", default=\"Look\")\na.add_argument(\"--size\", type=int, default=33); o = a.parse_args()\ntmp = Path(tempfile.mkdtemp()); src, dst = tmp / \"id.png\", tmp / \"look.png\"\nsubprocess.run([\"ffmpeg\", \"-v\", \"error\", \"-y\", \"-f\", \"lavfi\", \"-i\", \"haldclutsrc=level=8\", \"-frames:v\", \"1\", \"-pix_fmt\", \"rgb48be\", str(src)], check=True)\nr = subprocess.run([\"ffmpeg\", \"-v\", \"error\", \"-y\", \"-i\", str(src), \"-vf\", f\"format=gbrpf32le,{o.chain},format=rgb48be\", \"-frames:v\", \"1\", str(dst)],\n                   capture_output=True, text=True)\nif r.returncode: sys.exit(f\"Filterkette ung\u00fcltig (nur pixelweise Filter erlaubt): {r.stderr.strip()[-400:]}\")",
+      "intent": null,
+      "tags": [
+        "Dangerous Code Execution"
+      ],
+      "evidence": {},
+      "match_fingerprint": "152241d80767ce3726b13f152b47878ad14782ad15ae8e902a88407be929da7b",
+      "occurrences": [
+        {
+          "file": "scripts/make_look_lut.py",
+          "start_line": 13,
+          "end_line": 13,
+          "start_column": 0,
+          "end_column": 154
+        }
+      ],
+      "surface": "code"
+    },
+    {
+      "id": "AST4",
+      "finding_id": "finding-2972220dabd5460991a47d203a953e6a",
+      "category": "Dangerous Code Execution",
+      "pattern": "subprocess module call",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "scripts/make_look_lut.py",
+        "start_line": 14,
+        "end_line": 15,
+        "start_column": 4,
+        "end_column": 50
+      },
+      "finding": "subprocess.run([\"ffmpeg\", \"-v\", \"error\", \"-y\", \"-i\", str(src), \"-vf\", f\"format=gbrpf32le,{o.chain},format=rgb48be\", \"-frames:v\", \"1\", str(dst)],\n                   capture_output=True, text=True)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection.",
+      "remediation": "Use subprocess.run() with shell=False and an explicit argument list. Validate all inputs and avoid passing user-controlled data to commands.",
+      "code_snippet": "a.add_argument(\"--size\", type=int, default=33); o = a.parse_args()\ntmp = Path(tempfile.mkdtemp()); src, dst = tmp / \"id.png\", tmp / \"look.png\"\nsubprocess.run([\"ffmpeg\", \"-v\", \"error\", \"-y\", \"-f\", \"lavfi\", \"-i\", \"haldclutsrc=level=8\", \"-frames:v\", \"1\", \"-pix_fmt\", \"rgb48be\", str(src)], check=True)\nr = subprocess.run([\"ffmpeg\", \"-v\", \"error\", \"-y\", \"-i\", str(src), \"-vf\", f\"format=gbrpf32le,{o.chain},format=rgb48be\", \"-frames:v\", \"1\", str(dst)],\n                   capture_output=True, text=True)\nif r.returncode: sys.exit(f\"Filterkette ung\u00fcltig (nur pixelweise Filter erlaubt): {r.stderr.strip()[-400:]}\")\nimg = cv2.imread(str(dst), cv2.IMREAD_UNCHANGED)[:, :, ::-1].astype(np.float64) / 65535.0   # BGR\u2192RGB, 0..1",
+      "intent": null,
+      "tags": [
+        "Dangerous Code Execution"
+      ],
+      "evidence": {},
+      "match_fingerprint": "a9492324cf2c50c497c4be0a635b2038e77989bde6a12ebc19e5166aeb3afb5d",
+      "occurrences": [
+        {
+          "file": "scripts/make_look_lut.py",
+          "start_line": 14,
+          "end_line": 15,
+          "start_column": 4,
+          "end_column": 50
+        }
+      ],
+      "surface": "code"
+    },
+    {
+      "id": "AST4",
+      "finding_id": "finding-c1bb796489cf4752b0e7d7819f627644",
+      "category": "Dangerous Code Execution",
+      "pattern": "subprocess module call",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "scripts/transition.py",
+        "start_line": 38,
+        "end_line": 38,
+        "start_column": 8,
+        "end_column": 139
+      },
+      "finding": "subprocess.run([\"ffprobe\", \"-v\", \"error\", \"-show_entries\", \"format=duration\", \"-of\", \"csv=p=0\", p], capture_output=True, text=True)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection.",
+      "remediation": "Use subprocess.run() with shell=False and an explicit argument list. Validate all inputs and avoid passing user-controlled data to commands.",
+      "code_snippet": "if o.real_out <= o.real_in: sys.exit(\"--real-out muss gr\u00f6\u00dfer als --real-in sein\")\n\ndef dur(p):\n    q = subprocess.run([\"ffprobe\", \"-v\", \"error\", \"-show_entries\", \"format=duration\", \"-of\", \"csv=p=0\", p], capture_output=True, text=True)\n    try: return float(q.stdout)\n    except ValueError: sys.exit(f\"Video nicht lesbar: {p} ({q.stderr.strip()[-200:]})\")\n",
+      "intent": null,
+      "tags": [
+        "Dangerous Code Execution"
+      ],
+      "evidence": {},
+      "match_fingerprint": "9b64cc6cb24d0135bc75970f7956142ee0143328a531f4824f55a35cfc373d7e",
+      "occurrences": [
+        {
+          "file": "scripts/transition.py",
+          "start_line": 38,
+          "end_line": 38,
+          "start_column": 8,
+          "end_column": 139
+        }
+      ],
+      "surface": "code"
+    },
+    {
+      "id": "AST4",
+      "finding_id": "finding-ed4966c60f664ab0bd9cbfa24e78f9fd",
+      "category": "Dangerous Code Execution",
+      "pattern": "subprocess module call",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "scripts/transition.py",
+        "start_line": 67,
+        "end_line": 67,
+        "start_column": 4,
+        "end_column": 55
+      },
+      "finding": "subprocess.run(cmd, capture_output=True, text=True)",
+      "explanation": "subprocess module calls execute external commands. Without careful input validation, this enables command injection.",
+      "remediation": "Use subprocess.run() with shell=False and an explicit argument list. Validate all inputs and avoid passing user-controlled data to commands.",
+      "code_snippet": "      f\"[d][r]{xf}{finish},format=yuv420p[v]\")\ncmd = [\"ffmpeg\", \"-v\", \"error\", \"-y\", \"-i\", o.drawn, \"-i\", o.real, \"-filter_complex\", fc, \"-map\", \"[v]\", \"-an\",\n       \"-c:v\", \"libx264\", \"-crf\", \"16\", \"-preset\", \"slow\", \"-tune\", \"film\", \"-movflags\", \"+faststart\", o.out]\nr = subprocess.run(cmd, capture_output=True, text=True)\nif r.returncode: sys.exit(f\"ffmpeg-Fehler: {r.stderr.strip()[-600:]}\")\nprint(f\"{o.out}: gezeichnet {d_drawn:.2f}s + Halt {o.hold}s, \u00dcbergang {o.style} {o.dur}s ab {off:.2f}s\"\n      f\"{' (Realbild eingefroren)' if o.freeze else ''}, echt {o.real_in}\u2013{o.real_out}s, Gesamt {off + o.dur + (o.real_out - o.real_in):.2f}s\")",
+      "intent": null,
+      "tags": [
+        "Dangerous Code Execution"
+      ],
+      "evidence": {},
+      "match_fingerprint": "e55aac9e108cbbef10353ab0cd0c5c768c57c57e907c37b506cfe011b5574c4c",
+      "occurrences": [
+        {
+          "file": "scripts/transition.py",
+          "start_line": 67,
+          "end_line": 67,
+          "start_column": 4,
+          "end_column": 55
+        }
+      ],
+      "surface": "code"
+    }
+  ],
+  "suppressed_count": 0,
+  "suppressed": [],
+  "metadata": {
+    "has_executable_scripts": true,
+    "skillspector_version": "2.13.7",
+    "llm_requested": false,
+    "llm_available": false,
+    "meta_analysis_applied": false,
+    "inference_usage": [],
+    "llm_provenance": {
+      "schema_version": 1,
+      "provider": {
+        "configured_adapter": "unknown",
+        "resolved_adapter": "unknown",
+        "effective_adapter": "not_applicable",
+        "effective_adapters": [],
+        "service": "unknown",
+        "routing": {
+          "deployment_override": null,
+          "deployment_source": "unknown",
+          "api_version": null,
+          "api_version_source": "unknown"
+        }
+      },
+      "analyzers": [
+        {
+          "analyzer_id": "mcp_tool_poisoning",
+          "model": "z-ai/glm-5.3-flash",
+          "model_source": "resolved_configuration",
+          "analyzer_revision": {
+            "value": "2.13.7",
+            "source": "skillspector_package",
+            "source_revision": {
+              "value": "unknown",
+              "source": "unknown"
+            }
+          }
+        },
+        {
+          "analyzer_id": "semantic_developer_intent",
+          "model": "z-ai/glm-5.3-flash",
+          "model_source": "resolved_configuration",
+          "analyzer_revision": {
+            "value": "2.13.7",
+            "source": "skillspector_package",
+            "source_revision": {
+              "value": "unknown",
+              "source": "unknown"
+            }
+          }
+        },
+        {
+          "analyzer_id": "semantic_quality_policy",
+          "model": "z-ai/glm-5.3-flash",
+          "model_source": "resolved_configuration",
+          "analyzer_revision": {
+            "value": "2.13.7",
+            "source": "skillspector_package",
+            "source_revision": {
+              "value": "unknown",
+              "source": "unknown"
+            }
+          }
+        },
+        {
+          "analyzer_id": "semantic_security_discovery",
+          "model": "z-ai/glm-5.3-flash",
+          "model_source": "resolved_configuration",
+          "analyzer_revision": {
+            "value": "2.13.7",
+            "source": "skillspector_package",
+            "source_revision": {
+              "value": "unknown",
+              "source": "unknown"
+            }
+          }
+        },
+        {
+          "analyzer_id": "meta_analyzer",
+          "model": "z-ai/glm-5.3-flash",
+          "model_source": "resolved_configuration",
+          "analyzer_revision": {
+            "value": "2.13.7",
+            "source": "skillspector_package",
+            "source_revision": {
+              "value": "unknown",
+              "source": "unknown"
+            }
+          }
+        }
+      ],
+      "sampling": {
+        "temperature": {
+          "requested": null,
+          "source": "provider_default",
+          "forwarded_to_client": null,
+          "adapter_support": false,
+          "provider_support": "unknown"
+        },
+        "seed": {
+          "requested": null,
+          "source": "unset",
+          "forwarded_to_client": null,
+          "adapter_support": false,
+          "provider_support": "unknown"
+        },
+        "reasoning_effort": {
+          "requested": null,
+          "source": "provider_default",
+          "forwarded_to_client": null,
+          "adapter_support": false,
+          "provider_support": "unknown"
+        }
+      },
+      "determinism": {
+        "classification": "not_applicable",
+        "control_status": "not_applied",
+        "provider_guarantee": false,
+        "reason": "LLM analysis was not executed for this scan."
+      }
+    },
+    "filtering_mode": "heuristic"
+  },
+  "execution_successful": true,
+  "analysis_completeness": {
+    "total_components": 10,
+    "scanned_components": 10,
+    "coverage_percent": 100.0,
+    "is_complete": true,
+    "status": "complete_with_caveats",
+    "execution_successful": true,
+    "fully_inspected_files": 10,
+    "partially_inspected_files": 0,
+    "entirely_uninspected_files": 0,
+    "ledger_exceptions": [
+      {
+        "outcome": "partial",
+        "phase": "reference_resolution",
+        "reason_code": "reference_missing",
+        "message": "A local path-like reference does not match any bundled artifact, such as a file the skill writes at runtime.",
+        "path": "SKILL.md",
+        "start_line": 58,
+        "end_line": 58,
+        "fatal": false
+      }
+    ],
+    "scope_exclusions": [],
+    "analyzer_statuses": [
+      {
+        "analyzer_id": "artifact_integrity",
+        "status": "completed",
+        "planned_work": 10,
+        "completed": 10,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "behavioral_ast",
+        "status": "completed",
+        "planned_work": 4,
+        "completed": 4,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "behavioral_taint_tracking",
+        "status": "completed",
+        "planned_work": 4,
+        "completed": 4,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "bundled_execution_surface",
+        "status": "not_applicable",
+        "planned_work": 0,
+        "completed": 0,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "no_applicable_files",
+        "message": "No files matched this analyzer's applicability contract."
+      },
+      {
+        "analyzer_id": "mcp_least_privilege",
+        "status": "completed",
+        "planned_work": 5,
+        "completed": 5,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "mcp_rug_pull",
+        "status": "completed",
+        "planned_work": 10,
+        "completed": 10,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "mcp_tool_poisoning",
+        "status": "completed",
+        "planned_work": 1,
+        "completed": 1,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "meta_analyzer",
+        "status": "disabled",
+        "planned_work": 0,
+        "completed": 0,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "disabled_by_configuration",
+        "message": "Analyzer was disabled by the requested configuration."
+      },
+      {
+        "analyzer_id": "semantic_developer_intent",
+        "status": "disabled",
+        "planned_work": 0,
+        "completed": 0,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "disabled_by_configuration",
+        "message": "Analyzer was disabled by the requested configuration."
+      },
+      {
+        "analyzer_id": "semantic_quality_policy",
+        "status": "disabled",
+        "planned_work": 0,
+        "completed": 0,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "disabled_by_configuration",
+        "message": "Analyzer was disabled by the requested configuration."
+      },
+      {
+        "analyzer_id": "semantic_security_discovery",
+        "status": "disabled",
+        "planned_work": 0,
+        "completed": 0,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "disabled_by_configuration",
+        "message": "Analyzer was disabled by the requested configuration."
+      },
+      {
+        "analyzer_id": "static_patterns_agent_snooping",
+        "status": "completed",
+        "planned_work": 10,
+        "completed": 10,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_anti_refusal",
+        "status": "completed",
+        "planned_work": 10,
+        "completed": 10,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_data_exfiltration",
+        "status": "completed",
+        "planned_work": 10,
+        "completed": 10,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_deserialization",
+        "status": "completed",
+        "planned_work": 10,
+        "completed": 10,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_excessive_agency",
+        "status": "completed",
+        "planned_work": 10,
+        "completed": 10,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_harmful_content",
+        "status": "completed",
+        "planned_work": 10,
+        "completed": 10,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_memory_poisoning",
+        "status": "completed",
+        "planned_work": 10,
+        "completed": 10,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_output_handling",
+        "status": "completed",
+        "planned_work": 10,
+        "completed": 10,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_privilege_escalation",
+        "status": "completed",
+        "planned_work": 10,
+        "completed": 10,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_prompt_injection",
+        "status": "completed",
+        "planned_work": 10,
+        "completed": 10,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_rogue_agent",
+        "status": "completed",
+        "planned_work": 10,
+        "completed": 10,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_ssrf",
+        "status": "completed",
+        "planned_work": 10,
+        "completed": 10,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_supply_chain",
+        "status": "completed",
+        "planned_work": 10,
+        "completed": 10,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_system_prompt_leakage",
+        "status": "completed",
+        "planned_work": 10,
+        "completed": 10,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_tool_misuse",
+        "status": "completed",
+        "planned_work": 10,
+        "completed": 10,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_yara",
+        "status": "completed",
+        "planned_work": 10,
+        "completed": 10,
+        "partial": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      }
+    ],
+    "references": [
+      {
+        "source_path": "SKILL.md",
+        "line": 21,
+        "column": 138,
+        "evidence": "- Hersteller-LUT f\u00fcr das Log-Profil der Kamera. DJI Mavic Pro 1: offizielle Phantom-4-D-Log-LUT (gleiche Kurve), Bezug und Pr\u00fcfsumme in `references/davinci.md`.",
+        "target_path": "references/davinci.md",
+        "status": "resolved",
+        "disposition": "analyzed",
+        "reference_kind": "quoted_or_code"
+      },
+      {
+        "source_path": "SKILL.md",
+        "line": 27,
+        "column": 4,
+        "evidence": "| `scripts/align_plate.py <real.png> <zeichnung.png> <out.png> [--check v.jpg]` | richtet die Zeichnung per Homographie aus, misst Kantendeckung | gesamt \u2265 0,60",
+        "target_path": "scripts/align_plate.py",
+        "status": "resolved",
+        "disposition": "analyzed",
+        "reference_kind": "plain_path"
+      },
+      {
+        "source_path": "SKILL.md",
+        "line": 28,
+        "column": 4,
+        "evidence": "| `scripts/match_lut.py <zeichnung.png> <real_graded.png> <match.cube> [--strength 0.8]` | Shot-Match der Zeichnung auf das gegradete Realbild | Delta E der Mit",
+        "target_path": "scripts/match_lut.py",
+        "status": "resolved",
+        "disposition": "analyzed",
+        "reference_kind": "plain_path"
+      },
+      {
+        "source_path": "SKILL.md",
+        "line": 29,
+        "column": 4,
+        "evidence": "| `scripts/make_look_lut.py <out.cube> --chain \"<ffmpeg-Kette>\"` | backt einen Look als 33er-LUT f\u00fcr ffmpeg und Resolve | mittlere \u00c4nderung > 0,05, sonst wirkt ",
+        "target_path": "scripts/make_look_lut.py",
+        "status": "resolved",
+        "disposition": "analyzed",
+        "reference_kind": "plain_path"
+      },
+      {
+        "source_path": "SKILL.md",
+        "line": 30,
+        "column": 4,
+        "evidence": "| `scripts/transition.py <gezeichnet.mp4> <real.mp4> <out.mp4> \u2026` | rendert Halt, Malflecken-Blende, Grade und Filmfinish | Dauer und Aufl\u00f6sung per ffprobe, Del",
+        "target_path": "scripts/transition.py",
+        "status": "resolved",
+        "disposition": "analyzed",
+        "reference_kind": "plain_path"
+      },
+      {
+        "source_path": "SKILL.md",
+        "line": 36,
+        "column": 272,
+        "evidence": "same position\u201c verlangen und die markanten Objekte aufz\u00e4hlen. Prompt-Vorlagen: `references/fallen.md`.",
+        "target_path": "references/fallen.md",
+        "status": "resolved",
+        "disposition": "analyzed",
+        "reference_kind": "quoted_or_code"
+      },
+      {
+        "source_path": "SKILL.md",
+        "line": 37,
+        "column": 28,
+        "evidence": "4. **Deckung pr\u00fcfen** mit `align_plate.py` und `--check`. Die Zellpr\u00fcfung ist n\u00f6tig, weil ein dominanter Bereich (z. B. ein Zaun) einen fehlenden Bildteil sonst",
+        "target_path": "scripts/align_plate.py",
+        "status": "resolved",
+        "disposition": "analyzed",
+        "reference_kind": "quoted_or_code"
+      },
+      {
+        "source_path": "SKILL.md",
+        "line": 38,
+        "column": 314,
+        "evidence": "e**, eine Handlung, \u201eStatic camera\u201c. Das letzte Bild des Clips noch einmal mit `align_plate.py` gegen die Platte pr\u00fcfen.",
+        "target_path": "scripts/align_plate.py",
+        "status": "resolved",
+        "disposition": "analyzed",
+        "reference_kind": "quoted_or_code"
+      },
+      {
+        "source_path": "SKILL.md",
+        "line": 40,
+        "column": 16,
+        "evidence": "- Look-LUT `assets/look_paprika_kino_sonne_v5.cube` (Standard Paprika Rider: etwa 20 % heller, Schatten leicht petrol, Lichter warm).",
+        "target_path": "assets/look_paprika_kino_sonne_v5.cube",
+        "status": "resolved",
+        "disposition": "analyzed",
+        "reference_kind": "quoted_or_code"
+      },
+      {
+        "source_path": "SKILL.md",
+        "line": 42,
+        "column": 70,
+        "evidence": "- Shot-Match der Zeichnung auf das fertig gegradete Realbild mit `match_lut.py`.",
+        "target_path": "scripts/match_lut.py",
+        "status": "resolved",
+        "disposition": "analyzed",
+        "reference_kind": "quoted_or_code"
+      },
+      {
+        "source_path": "SKILL.md",
+        "line": 43,
+        "column": 30,
+        "evidence": "7. **\u00dcbergang rendern** mit `transition.py` (siehe Beispiel). `--freeze` h\u00e4lt das echte Bild w\u00e4hrend der Blende still und l\u00e4sst es danach laufen. Das ist n\u00f6tig,",
+        "target_path": "scripts/transition.py",
+        "status": "resolved",
+        "disposition": "analyzed",
+        "reference_kind": "quoted_or_code"
+      },
+      {
+        "source_path": "SKILL.md",
+        "line": 53,
+        "column": 12,
+        "evidence": "python3 -I scripts/align_plate.py real_0s.png platte.png platte_aligned.png --check vergleich.jpg",
+        "target_path": "scripts/align_plate.py",
+        "status": "resolved",
+        "disposition": "analyzed",
+        "reference_kind": "plain_path"
+      },
+      {
+        "source_path": "SKILL.md",
+        "line": 54,
+        "column": 12,
+        "evidence": "python3 -I scripts/match_lut.py platte_aligned.png real_graded.png match.cube --strength 0.8",
+        "target_path": "scripts/match_lut.py",
+        "status": "resolved",
+        "disposition": "analyzed",
+        "reference_kind": "plain_path"
+      },
+      {
+        "source_path": "SKILL.md",
+        "line": 55,
+        "column": 12,
+        "evidence": "python3 -I scripts/transition.py gezeichnet.mp4 drohne.mp4 uebergang.mp4 --real-in 1.8 --real-out 7.76 \\",
+        "target_path": "scripts/transition.py",
+        "status": "resolved",
+        "disposition": "analyzed",
+        "reference_kind": "plain_path"
+      },
+      {
+        "source_path": "SKILL.md",
+        "line": 58,
+        "column": 29,
+        "evidence": "--primary \"curves=master='0/0.03 0.15/0.22 0.4/0.48 0.8/0.78 1/0.97'\" \\",
+        "target_path": null,
+        "status": "missing",
+        "disposition": "partial",
+        "reference_kind": "plain_path"
+      },
+      {
+        "source_path": "SKILL.md",
+        "line": 58,
+        "column": 36,
+        "evidence": "--primary \"curves=master='0/0.03 0.15/0.22 0.4/0.48 0.8/0.78 1/0.97'\" \\",
+        "target_path": null,
+        "status": "missing",
+        "disposition": "partial",
+        "reference_kind": "plain_path"
+      },
+      {
+        "source_path": "SKILL.md",
+        "line": 58,
+        "column": 46,
+        "evidence": "--primary \"curves=master='0/0.03 0.15/0.22 0.4/0.48 0.8/0.78 1/0.97'\" \\",
+        "target_path": null,
+        "status": "missing",
+        "disposition": "partial",
+        "reference_kind": "plain_path"
+      },
+      {
+        "source_path": "SKILL.md",
+        "line": 58,
+        "column": 55,
+        "evidence": "--primary \"curves=master='0/0.03 0.15/0.22 0.4/0.48 0.8/0.78 1/0.97'\" \\",
+        "target_path": null,
+        "status": "missing",
+        "disposition": "partial",
+        "reference_kind": "plain_path"
+      },
+      {
+        "source_path": "SKILL.md",
+        "line": 58,
+        "column": 64,
+        "evidence": "--primary \"curves=master='0/0.03 0.15/0.22 0.4/0.48 0.8/0.78 1/0.97'\" \\",
+        "target_path": null,
+        "status": "missing",
+        "disposition": "partial",
+        "reference_kind": "plain_path"
+      },
+      {
+        "source_path": "SKILL.md",
+        "line": 59,
+        "column": 10,
+        "evidence": "--look assets/look_paprika_kino_sonne_v5.cube --drawn-lut match.cube \\",
+        "target_path": "assets/look_paprika_kino_sonne_v5.cube",
+        "status": "resolved",
+        "disposition": "analyzed",
+        "reference_kind": "plain_path"
+      },
+      {
+        "source_path": "SKILL.md",
+        "line": 62,
+        "column": 34,
+        "evidence": "Eigenen Look backen: `python3 -I scripts/make_look_lut.py look.cube --chain \"$(cat assets/look_paprika_kino_sonne_v5.chain.txt)\"`.",
+        "target_path": "scripts/make_look_lut.py",
+        "status": "resolved",
+        "disposition": "analyzed",
+        "reference_kind": "plain_path"
+      },
+      {
+        "source_path": "SKILL.md",
+        "line": 62,
+        "column": 84,
+        "evidence": "Eigenen Look backen: `python3 -I scripts/make_look_lut.py look.cube --chain \"$(cat assets/look_paprika_kino_sonne_v5.chain.txt)\"`.",
+        "target_path": "assets/look_paprika_kino_sonne_v5.chain.txt",
+        "status": "resolved",
+        "disposition": "analyzed",
+        "reference_kind": "plain_path"
+      },
+      {
+        "source_path": "SKILL.md",
+        "line": 77,
+        "column": 92,
+        "evidence": "| Farb- oder Helligkeitssprung in der Blende | Zeichnung nicht an das Grade angeglichen | `match_lut.py`, Prim\u00e4rkorrektur nur f\u00fcrs Realbild |",
+        "target_path": "scripts/match_lut.py",
+        "status": "resolved",
+        "disposition": "analyzed",
+        "reference_kind": "quoted_or_code"
+      },
+      {
+        "source_path": "SKILL.md",
+        "line": 81,
+        "column": 32,
+        "evidence": "Weitere F\u00e4lle mit Messwerten: `references/fallen.md`. DaVinci-Node-Aufbau: `references/davinci.md`. Herkunft und Pr\u00fcfstand: `references/source.md`.",
+        "target_path": "references/fallen.md",
+        "status": "resolved",
+        "disposition": "analyzed",
+        "reference_kind": "quoted_or_code"
+      },
+      {
+        "source_path": "SKILL.md",
+        "line": 81,
+        "column": 77,
+        "evidence": "Weitere F\u00e4lle mit Messwerten: `references/fallen.md`. DaVinci-Node-Aufbau: `references/davinci.md`. Herkunft und Pr\u00fcfstand: `references/source.md`.",
+        "target_path": "references/davinci.md",
+        "status": "resolved",
+        "disposition": "analyzed",
+        "reference_kind": "quoted_or_code"
+      },
+      {
+        "source_path": "SKILL.md",
+        "line": 81,
+        "column": 126,
+        "evidence": "Weitere F\u00e4lle mit Messwerten: `references/fallen.md`. DaVinci-Node-Aufbau: `references/davinci.md`. Herkunft und Pr\u00fcfstand: `references/source.md`.",
+        "target_path": "references/source.md",
+        "status": "resolved",
+        "disposition": "analyzed",
+        "reference_kind": "quoted_or_code"
+      }
+    ],
+    "limitations": [],
+    "findings_before_filtering": 4,
+    "findings_after_filtering": 4,
+    "dependency_inspection": {
+      "enabled": false,
+      "status": "not_requested",
+      "mode": "static_local",
+      "locked_entries": 0,
+      "inspected_artifacts": 0,
+      "artifacts": []
+    }
+  }
+}
