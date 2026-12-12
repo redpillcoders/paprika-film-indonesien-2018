@@ -37,3 +37,6 @@
 - `scripts/karte_anim.py` + `06_storyboard/karte_stops.json`: je Station `<id>_in.mp4` (Linie → Pin → Name → Foto-Kärtchen → Fahrt ins Foto, letztes Bild = Foto) und `<id>_out.mp4` (aus dem Foto zurück auf die Karte); Vorspann Flugbogen Kuala Lumpur → Banda Aceh. Technikprobe 68 s, 1080p/25, Render 79 s. Fotos fehlen noch (Platzhalter).
 - Schrift Barlow Condensed (OFL) in `assets/fonts/`.
 - Offen: Nachzeichnung der Grundkarte im Master-Stil (Atlas, Angebot 0,072 USD, nicht bestätigt), Deckungsprüfung gegen `basis.png`, Karten-Takte ins Drehbuch, Fotos je Station.
+- Nachtrag: Album von der Session aus erreichbar; Proxy `20180531_131049` (1280×720, 23,976 fps, 84,4 s) und 290 Foto-Vorschauen lokal geladen. Stationsfotos vorläufig gesetzt (`karte_stops.json`): Banda Aceh 20180531_111434, Bireuen 20180603_083015 (Pidie-Gegend), Takengon 20180609_114823, Ketambe 20180616_101253, Toba 20180628_090421; Barus/Sibolga und Medan ohne Albumfoto. Technikprobe v002 (68,2 s).
+- Übergang 2.3: Realbild 0 s gezogen (mit DJI-LUT), als Vorlage bei Atlas; Angebot Nachzeichnung 0,061 USD nicht bestätigt.
+- Hinweis: Repo ist laut GitHub **öffentlich** (IST-ZUSTAND nennt es privat) – Akos entscheidet.

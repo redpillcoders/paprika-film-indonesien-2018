@@ -1,16 +1,71 @@
 {
   "_hinweis": "Stationen der Sumatra-Karte. route_km aus karte.json (scripts/karte_basis.py). foto: Pfad zum Keyframe/Foto der Szene (16:9) oder null = Platzhalter. Reihenfolge = Reihenfolge im Film.",
   "fps": 25,
-  "groesse": [1920, 1080],
-  "flug": {"von": "Kuala Lumpur", "nach": "Banda Aceh", "dauer": 4.0},
-  "stationen": [
-    {"id": "banda-aceh", "label": "BANDA ACEH", "pin": "Banda Aceh", "route_km": 0.0, "foto": null},
-    {"id": "bireuen", "label": "BIREUEN", "pin": "Bireuen", "route_km": 191.1, "foto": null},
-    {"id": "takengon", "label": "TAKENGON", "pin": "Takengon", "route_km": 289.1, "foto": null},
-    {"id": "ketambe", "label": "KETAMBE · KUTACANE", "pin": "Ketambe", "route_km": 499.0, "foto": null},
-    {"id": "sibolga", "label": "BARUS · SIBOLGA", "pin": "Sibolga", "route_km": 904.6, "foto": null},
-    {"id": "toba", "label": "TOBASEE · SAMOSIR", "pin": "Samosir", "route_km": 1090.7, "foto": null},
-    {"id": "medan", "label": "MEDAN", "pin": "Medan", "route_km": 1315.6, "foto": null}
+  "groesse": [
+    1920,
+    1080
   ],
-  "faehre_km": [[1083.2, 1093.1]]
+  "flug": {
+    "von": "Kuala Lumpur",
+    "nach": "Banda Aceh",
+    "dauer": 4.0
+  },
+  "stationen": [
+    {
+      "id": "banda-aceh",
+      "label": "BANDA ACEH",
+      "pin": "Banda Aceh",
+      "route_km": 0.0,
+      "foto": "00_brief/referenzen/google_photos/20180531_111434.jpg"
+    },
+    {
+      "id": "bireuen",
+      "label": "BIREUEN",
+      "pin": "Bireuen",
+      "route_km": 191.1,
+      "foto": "00_brief/referenzen/google_photos/20180603_083015.jpg"
+    },
+    {
+      "id": "takengon",
+      "label": "TAKENGON",
+      "pin": "Takengon",
+      "route_km": 289.1,
+      "foto": "00_brief/referenzen/google_photos/20180609_114823.jpg"
+    },
+    {
+      "id": "ketambe",
+      "label": "KETAMBE · KUTACANE",
+      "pin": "Ketambe",
+      "route_km": 499.0,
+      "foto": "00_brief/referenzen/google_photos/20180616_101253.jpg"
+    },
+    {
+      "id": "sibolga",
+      "label": "BARUS · SIBOLGA",
+      "pin": "Sibolga",
+      "route_km": 904.6,
+      "foto": null
+    },
+    {
+      "id": "toba",
+      "label": "TOBASEE · SAMOSIR",
+      "pin": "Samosir",
+      "route_km": 1090.7,
+      "foto": "00_brief/referenzen/google_photos/20180628_090421.jpg"
+    },
+    {
+      "id": "medan",
+      "label": "MEDAN",
+      "pin": "Medan",
+      "route_km": 1315.6,
+      "foto": null
+    }
+  ],
+  "faehre_km": [
+    [
+      1083.2,
+      1093.1
+    ]
+  ],
+  "_foto_hinweis": "Vorläufige Auswahl (Claude, 12.12., aus dem Album, ohne erkennbare Fremde): Bireuen = Reisfelder Pidie-Gegend 03.06. (auf dem Weg, nicht in Bireuen); Barus/Sibolga und Medan ohne Albumfoto. Album-Vorschauen 900 px – für die Endfassung Originale laden (album_fetch.py --original)."
 }
