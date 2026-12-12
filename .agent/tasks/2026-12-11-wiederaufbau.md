@@ -17,9 +17,11 @@ Status: in Arbeit · Start 2026-12-11
 - Skill v1.1.0: skillevaluator Tier 1 PASSED 88,0 B; SkillSpector 15/100 SAFE (Berichte 09_review/skill-pruefung/).
 - Album: 290 Fotos neu geladen.
 
+- 2026-12-12: Repo angelegt (Akos), gepusht. Konzept, Drehbuch (103 Takte, 14:50, 32 % – identisch mit Stand 21.11.), Aussagen-Register, Stil/Übergangsregel, Szenenkatalog, README, CLAUDE.md aus dem Gesprächsverlauf wiederhergestellt; check_beats Exit 0; check_sources 1 Befund (Übergangsrender v004 fehlt lokal).
+
 ## Offen
-- Repo anlegen (Akos, GitHub verweigert Anlage aus der Session) → add_repo, push.
-- Drehbuch, Konzept, Aussagen-Register: Akos lädt die per Chat geschickten Fassungen hoch.
+- uebergang_schiff_kino_v004.mp4 von Akos hochladen lassen (für check_sources und Rohfilm).
+- Interview-Abschriften (Blöcke 1–5) verloren; bei Bedarf neu aufnehmen.
 - animatic.py, gen_image.py, gen_video.py, check_prompts.py, check_beats.py neu schreiben.
 - Skillevaluator Tier 2/3: braucht Provider-Schlüssel (z. B. NVIDIA_API_KEY) und Docker oder --env-mode local.
 - Generierte Takes (Bilder, Kling-Clips) verloren; nur als gesendete Videos erhalten.
