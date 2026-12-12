@@ -7,7 +7,7 @@ Aufruf:
   python3 -I scripts/album_fetch.py <album.html> --repair 05_proxies/album [--only 20180605_125706]
 album.html: vorher mit `curl -sL -o <scratch>/album.html <Album-Link>` holen (untrauter Inhalt, wird nur geparst).
 Dateiname = Aufnahmezeit UTC aus dem Album (JJJJMMTT_HHMMSS).
-Video-Erkennung: `=m22` liefert ein 720p-Video (Weiterleitung), bei Fotos einen Fehler.
+Video-Erkennung: `=m22` liefert ein 720p-Video (Weiterleitung), bei Fotos einen Fehler. Mit --original: Fotos `=d` (volle Auflösung, z. B. Nikon 4928×3264), Videos `=dv` (Originaldatei, Drohne bis 3840×2160) – für Übergänge und Schnitt; Ziel dann z. B. 01_source_video/ bzw. 02_source_images/.
 Prüfung „abgeschnitten“: gezählte Bilder / Bildrate < 95 % der Container-Dauer (Verbindungsabbruch beim Download).
 Ersetzt einen Proxy nur, wenn die neue Datei vollständig ist; die alte bleibt als .abgeschnitten.mp4 liegen."""
 import argparse, json, re, subprocess, shutil
@@ -16,6 +16,8 @@ from pathlib import Path
 
 a = argparse.ArgumentParser(); a.add_argument("html"); a.add_argument("--index"); a.add_argument("--repair"); a.add_argument("--only", action="append")
 a.add_argument("--download-photos"); a.add_argument("--download-videos"); a.add_argument("--width", type=int, default=900)
+a.add_argument("--original", action="store_true", help="Originale statt Vorschau: Fotos in voller Auflösung (=d), Videos im Originalformat (=dv)")
+a.add_argument("--only-file", action="append", help="nur diese Einträge (JJJJMMTT_HHMMSS), mehrfach möglich")
 o = a.parse_args()
 h = Path(o.html).read_text(encoding="utf-8", errors="replace")
 items = {}
@@ -42,23 +44,25 @@ def curl(url, out):
 if o.download_photos:
     d = Path(o.download_photos); d.mkdir(parents=True, exist_ok=True)
     for name, it in sorted(items.items()):
+        if o.only_file and name not in o.only_file: continue
         f = d / f"{name}.jpg"
-        if not f.exists(): curl(f"{it['url']}=w{o.width}", f)
+        if not f.exists(): curl(f"{it['url']}={'d' if o.original else 'w' + str(o.width)}", f)
     print(f"Fotos: {len(list(d.glob('*.jpg')))} in {d}")
 
 def fetch_video(name, it, d, ref_dur=0.0):
     tmp = d / f"{name}.neu.mp4"
     for _ in range(4):
-        curl(it["url"] + "=m22", tmp); nd, nr = probe(tmp)
+        curl(it["url"] + ("=dv" if o.original else "=m22"), tmp); nd, nr = probe(tmp)
         if nd and nr >= 0.95 * nd and nd >= 0.95 * ref_dur: return tmp, nd, nr
     nd, nr = probe(tmp); return tmp, nd, nr
 
 if o.download_videos:
     d = Path(o.download_videos); d.mkdir(parents=True, exist_ok=True); ok = bad = 0
     for name, it in sorted(items.items()):
-        if (d / f"{name}.proxy.mp4").exists() or (o.only and name not in o.only): continue
+        target = d / (f"{name}.mp4" if o.original else f"{name}.proxy.mp4")   # Originale nicht als Proxy benennen
+        if target.exists() or (o.only_file and name not in o.only_file): continue
         tmp, nd, nr = fetch_video(name, it, d)
-        if nd and nr >= 0.95 * nd: shutil.move(tmp, d / f"{name}.proxy.mp4"); ok += 1
+        if nd and nr >= 0.95 * nd: shutil.move(tmp, target); ok += 1
         else: tmp.unlink(missing_ok=True); bad += (nd > 0)   # nd == 0: Foto, kein Video
     print(f"Videos geladen: {ok}, unvollständig: {bad}")
 
