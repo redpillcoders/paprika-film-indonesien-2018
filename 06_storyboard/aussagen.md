@@ -42,6 +42,8 @@ Hinweis Wiederaufbau 2026-12-12: Die Interview-Abschriften (`04_transcripts/inte
 | A-36 | Land wunderschön, aber teils sehr dreckig, Müll in Flüssen | Block 1 | belegt |
 | A-37 | Blaues Hotel in Banda Aceh, laut Akos als einziges ringsum vom Tsunami verschont; 2–3 Tage dort | Block 5 | Aussage des Creators, Fakt ungeprüft [FRAGE: Hotelname] |
 | A-38 | „This is my last Picture from Indonesia“ als Schlusszeile | Block 4 | belegt |
+| A-39 | Hostel in Kuala Lumpur hieß Space Hostel; Chinatown wirkte wie eine Mischung aus Istanbul, Peking und Bangkok | Chat 2026-12-12 (Auftrag Prolog) | belegt; Lage des Hostels (in/bei Chinatown?) [FRAGE] |
+| A-40 | Abends allein an der Bar mit einem Bier | Chat 2026-12-12 (Auftrag Prolog) | belegt; Verhältnis zum Bier in der Kapsel (A-05) [FRAGE] |
 
 ## Nur Hintergrund, nicht im Film (Wunsch Akos)
 - Private Gründe für die Reiseroute werden nicht erzählt. Die Weltreise davor ist nicht Teil des Films (Scope: nur Indonesien).

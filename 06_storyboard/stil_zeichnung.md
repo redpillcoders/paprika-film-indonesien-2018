@@ -1,7 +1,17 @@
 # Stil der Zeichnungen und Übergänge – Indonesien 2018
-Stand 2026-11-21, wiederhergestellt 2026-12-12 aus dem Gesprächsverlauf (Entscheidungen von Akos).
+Stand 2026-12-12: Master-Stil European Graphic Novel / Ligne claire festgelegt (Akos). Ältere Teile wiederhergestellt aus dem Gesprächsverlauf (Stand 2026-11-21).
 
-## Look der gezeichneten Szenen (entschieden 20.11.)
+## MASTER-STIL (verbindlich ab 2026-12-12, entschieden von Akos) – gilt für alle kommenden Szenen und Übergänge
+Realistischer europäischer Graphic-Novel-Look in Ligne-Claire-Tradition, Vorbild: Atlas-Cloud-Beispielvideo von Akos (Datei/Link im Repo noch nicht hinterlegt – nachtragen, Ablage `09_review/renders/`, nicht versioniert).
+- **Linie:** klare, gleichmäßige dunkle Outlines um alle Formen; keine Schraffur-Orgien, keine fotografische Textur, kein Rauschen. Muss eindeutig als Zeichnung lesbar sein (AIV-001).
+- **Proportionen:** realistisch – Architektur mit korrekter Perspektive und echten Maßen, Figuren mit natürlichen Körperproportionen (kein Cartoon, kein Manga, keine übergroßen Köpfe).
+- **Licht:** atmosphärisch und motiviert (Laternen, Neon, Abendlicht, Tropendunst); weiche Lichtkanten in flächigen Farbfeldern, Schatten in ein bis zwei Stufen.
+- **Farbe:** natürliche Farben je Ort, gedeckt, kein Rosa-Stich, „kein LSD-Trip“; Ortsanker bleiben (KL-Hostel blau-violett, Chinatown rot/warm, Dschungel natürliches Grün).
+- **Bewegung:** jede gezeichnete Einstellung hat subtile Kamera- oder Parallax-Bewegung (langsame Fahrt, Ebenen gegeneinander) – kein statisches Standbild. Das gilt auch **vor dem Übergang**: die Bewegung läuft bis in den Morph hinein und endet exakt auf der deckungsgleichen Platte (letztes Bild = Platte), sonst entstehen Doppelkonturen.
+- **Prompt-Anker (englisch, an jeden Bildprompt):** „realistic European graphic novel style, ligne claire: clean uniform dark ink outlines, realistic architecture and human proportions, flat natural colour fields with soft atmospheric light, one or two shadow tones, no photographic texture, no text, no letters, no logos.“ Keine Künstler-, Serien-, Verlags- oder Studionamen (AIV-004).
+- **Übergänge:** Deckung, Farbangleichung und Grade bleiben wie in der Übergangsregel unten. Neu ist die Bewegung vor dem Morph (Punkt 5 „ruhige Kamera“ gilt nur noch für die echte Aufnahme nach der Blende). Ob die Blende selbst Malflecken (Standard v004) oder ein generierter Morph (erstes/letztes Bild) ist, entscheidet der Pilot an 2.3.
+
+## Look der gezeichneten Szenen bis 2026-12-11 (abgelöst durch den Master-Stil oben, nur zur Nachvollziehbarkeit)
 - Filmisch gezeichnet, halbrealistisch, handgemalt, leichter Retro-Ton. Inspiration: Comic-Cover-Ästhetik der 80er; **keine** Namen, Logos, Schriften oder Cover-Raster bekannter Spiele oder Studios (Markenrecht; nur der Stil ist frei).
 - Dschungel sieht nach Dschungel aus: natürliche Farben, „kein LSD-Trip“ (Akos). Leichter Retro-Hauch erlaubt.
 - Kuala Lumpur: weißes Kapselhostel im Raumschiff-Stil mit blau-violettem Licht (nach Akos' Screenshots, nur als Text beschrieben, nicht hochgeladen).

@@ -17,3 +17,10 @@
 - Aus dem Gesprächsverlauf wiederhergestellt: konzept.md (Entwurf 2, Zielzeit 30 min, 14 offene Fragen), drehbuch.md (Entwurf 2 chronologisch, 103 Takte, 14:50, 32 % gezeichnet – identisch mit Stand 21.11.), aussagen.md (A-01…A-38), stil_zeichnung.md mit Übergangsregel, szenenkatalog.md; storyboard.md/clipliste.md neu erzeugt.
 - scripts/check_beats.py ins Projekt übernommen (Exit 0). README.md als Einstieg für Reviews (Gemini), CLAUDE.md als Projektkarte.
 - album_index.json nicht ins Repo (enthält Freigabe-Links zu den Album-Fotos).
+
+## 2026-12-12 – Prolog Kuala Lumpur → Flug → Banda Aceh, Master-Stil
+- Master-Stil festgelegt (Akos): realistischer European Graphic Novel / Ligne claire, Bewegung schon vor dem Morph (`stil_zeichnung.md`); alter Look als abgelöst markiert.
+- Aussagen A-39 (Space Hostel, Chinatown = Istanbul/Peking/Bangkok) und A-40 (allein an der Bar mit Bier), Quelle Chat 2026-12-12.
+- Drehbuch: neue Takte 1.4a Chinatown bei Nacht, 1.6a Allein an der Bar, 1.11 Anflug auf Sumatra [FRAGE Fensterplatz]; 2.3 um Pilot-Variante 2,5-s-Morph ergänzt.
+- drehbuch2storyboard: 106 Takte, 15:12, Animation 34 %, 40 Clips (30 neu); check_beats Exit 0.
+- Generierung nicht gestartet: Atlas-Guthaben 0,00 USD, Budgetfreigabe Kapitel 1/2 offen; Proxy 20180531_131049 nicht lokal.

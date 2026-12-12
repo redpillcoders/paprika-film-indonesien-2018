@@ -55,6 +55,13 @@ Der Film beginnt hier, chronologisch. Weißes Kapselhostel, blau-violettes Licht
 - Ton: Marktgeräusche
 - VO: [Stille 2s] Leute kamen, Leute gingen. (A-14)
 
+### 1.4a · 8s · A · Chinatown bei Nacht
+- Quelle: il-01j [neu]
+- Zu sehen: Chinatown Kuala Lumpur bei Nacht: enge Gasse, rote Laternen, Garküchen mit Dampf, Läden und Schilder ohne lesbare Schrift; ein Mix aus Basar, alter Hofgasse und Nachtmarkt. Akos allein, von hinten, im Kurzarm-Hemd. Passanten ohne erkennbare Gesichter.
+- Bewegung: langsame Seitwärtsfahrt mit Parallax (Laternen vorne, Gasse hinten), er geht in die Tiefe
+- Ton: Garküchen, Stimmen, Wok
+- VO: Abends Chinatown. Ein bisschen Istanbul, ein bisschen Peking, ein bisschen Bangkok. (A-39)
+
 ### 1.5 · 9s · A · Karte auf dem Laptop
 - Quelle: il-01c (fertig)
 - Zu sehen: Laptop-Bildschirm mit einer Karte Indonesiens, sein Finger zieht eine Linie von Westen nach Osten.
@@ -68,6 +75,13 @@ Der Film beginnt hier, chronologisch. Weißes Kapselhostel, blau-violettes Licht
 - Bewegung: Kamera steht, er hebt die Dose
 - Ton: Musik hält
 - VO: Kein Rennen. Keine Frist. Ich hatte Zeit. [Stille 2s] (A-03, A-04)
+
+### 1.6a · 8s · A · Allein an der Bar
+- Quelle: il-01k [neu]
+- Zu sehen: Kleine Bar am Abend, Akos allein am Tresen, ein Glas Bier vor sich, nachdenklich. Warmes, ruhiges Licht, Barhocker neben ihm leer, Barkeeper nur unscharf im Hintergrund.
+- Bewegung: sehr langsame Fahrt auf ihn zu, leichte Parallax am Tresen
+- Ton: Bar gedämpft, Gläser
+- VO: [Stille 2s] Ein Bier. Allein am Tresen. (A-40)
 
 ### 1.7 · 7s · A · Rezeption, Kommen und Gehen
 - Quelle: il-01e (fertig)
@@ -97,6 +111,13 @@ Der Film beginnt hier, chronologisch. Weißes Kapselhostel, blau-violettes Licht
 - Ton: Triebwerk fern
 - VO: Den Kilometer Null von Indonesien habe ich nie gesehen. Mein Start war Banda Aceh. (A-17)
 
+### 1.11 · 6s · A · Anflug auf Sumatra
+- Quelle: il-01l [neu] [FRAGE: Fensterplatz, Küste beim Anflug gesehen? Sonst nur Wolken wie 1.9]
+- Zu sehen: Blick durch das Flugzeugfenster beim Sinkflug: grüne Küste Nordsumatras, Brandung, Flussmündung, dahinter Berge im Dunst. Kein Ort beschriftet.
+- Bewegung: langsame Drift des Bildes im Fenster, Tragfläche steht (Parallax)
+- Ton: Triebwerk, Fahrwerk fährt aus
+- VO: [Stille 3s]
+
 ## Kapitel 2 – Banda Aceh
 Die Stadt, die der Tsunami gezeichnet hat. Signatur: gezeichnet ankommen, real werden.
 
@@ -117,7 +138,7 @@ Die Stadt, die der Tsunami gezeichnet hat. Signatur: gezeichnet ankommen, real w
 ### 2.3 · 10s · R+VO · Übergang ins echte Bild, die Drohne steigt
 - Quelle: 05_proxies/album/20180531_131049.proxy.mp4@0-10 (Übergang: 09_review/renders/uebergang_schiff_kino_v004.mp4)
 - Zu sehen: Das gezeichnete Bild löst sich in Malflecken auf, darunter dieselbe Stelle echt. Die Drohne hebt ab, steigt über Zaun und Brücke. (Überblendung)
-- Bewegung: Malflecken-Übergang 3 s auf eingefrorenem Realbild, dann Drohne steigt (Standard laut stil_zeichnung.md)
+- Bewegung: Malflecken-Übergang 3 s auf eingefrorenem Realbild, dann Drohne steigt (Standard laut stil_zeichnung.md). Pilot-Variante (Auftrag Akos 12.12.): neue deckungsgleiche Platte im Master-Stil, 2,5 s Bild-zu-Video mit erstem Bild = Platte und letztem Bild = Realbild 0 s, leichte Vorwärts-/Aufwärtsbewegung; Abnahme gegen Referenz v004, erst dann Standard.
 - Ton: Rotoren der Drohne
 - VO: [Stille 2s] Hier hat der Tsunami ein Schiff in die Stadt getragen. (A-12)
 

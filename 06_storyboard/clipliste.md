@@ -1,5 +1,5 @@
 # Clipliste gezeichnete Einstellungen (erzeugt aus drehbuch.md)
-37 Clips, davon 27 neu zu zeichnen. Regel: Standbild zuerst (AIV-010), eine Handlung je Clip (AIV-011), Kling 5 s, Nutzlänge im Schnitt.
+40 Clips, davon 30 neu zu zeichnen. Regel: Standbild zuerst (AIV-010), eine Handlung je Clip (AIV-011), Kling 5 s, Nutzlänge im Schnitt.
 
 | # | Einstellung | Länge im Film | Zu sehen (Startbild) | Handlung im Clip | Status |
 |---|---|---|---|---|---|
@@ -7,11 +7,14 @@
 | 1.2 | il-01b (fertig) | 8 s | Akos sitzt in der Kapsel, Laptop mit Code auf den Knien, eine Bierdose neben sich. | langsamer Zoom auf das Gesicht | vorhanden/prüfen |
 | 1.3 | il-01f [neu] | 8 s | Akos von hinten auf einer belebten Straße im Zentrum, Hochhäuser, Garküchen, Mopeds. Tageslicht, schwül. Passanten ohne erkennbare Gesichter. | Er geht vom Betrachter weg, Kamera folgt langsam. | neu |
 | 1.4 | il-01g [neu] | 8 s | Überdachter Markt, Stände mit Obst und Gewürzen, Akos zwischen den Ständen, schaut sich um. [FRAGE: Name des Markts, Google-Maps-Link] | Langsamer Schwenk über die Stände bis zu ihm | neu |
+| 1.4a | il-01j [neu] | 8 s | Chinatown Kuala Lumpur bei Nacht: enge Gasse, rote Laternen, Garküchen mit Dampf, Läden und Schilder ohne lesbare Schrift; ein Mix aus Basar, alter Hofgasse und Nachtmarkt. Akos allein, von hinten, im Kurzarm-Hemd. Passanten ohne erkennbare Gesichter. | langsame Seitwärtsfahrt mit Parallax (Laternen vorne, Gasse hinten), er geht in die Tiefe | neu |
 | 1.5 | il-01c (fertig) | 9 s | Laptop-Bildschirm mit einer Karte Indonesiens, sein Finger zieht eine Linie von Westen nach Osten. | Kamera über die Schulter, der Finger zieht die Linie | vorhanden/prüfen |
 | 1.6 | il-01d (fertig) | 8 s | Akos lehnt sich in der Kapsel zurück, hebt die Bierdose wie zum Anstoßen mit niemandem. | Kamera steht, er hebt die Dose | vorhanden/prüfen |
+| 1.6a | il-01k [neu] | 8 s | Kleine Bar am Abend, Akos allein am Tresen, ein Glas Bier vor sich, nachdenklich. Warmes, ruhiges Licht, Barhocker neben ihm leer, Barkeeper nur unscharf im Hintergrund. | sehr langsame Fahrt auf ihn zu, leichte Parallax am Tresen | neu |
 | 1.7 | il-01e (fertig) | 7 s | Rezeption des Hostels, Reisende mit Rucksäcken kommen und gehen, Akos mit Laptoptasche dazwischen. | langsamer Zoom | vorhanden/prüfen |
 | 1.8 | il-01h [neu] | 8 s | Hostel-Eingang, Akos schiebt sein Stahl-Gravelrad mit Rennlenker in einen großen Radkarton, das Vorderrad liegt daneben. | Er schiebt das Rad in den Karton. | neu |
 | 1.9 | il-01i [neu] | 7 s | Flugzeugfenster, Wolken, Akos' Hand am Becher auf dem Klapptisch, der Becher zittert. | Das Bild ruckelt, der Becher zittert. | neu |
+| 1.11 | il-01l [neu] [FRAGE: Fensterplatz, Küste beim Anflug gesehen? Sonst nur Wolken wie 1.9] | 6 s | Blick durch das Flugzeugfenster beim Sinkflug: grüne Küste Nordsumatras, Brandung, Flussmündung, dahinter Berge im Dunst. Kein Ort beschriftet. | langsame Drift des Bildes im Fenster, Tragfläche steht (Parallax) | neu |
 | 2.1 | il-02a [neu] | 8 s | Ankunftshalle, Akos mit Radkarton auf dem Gepäckwagen, drei Taxifahrer umringen ihn und reden auf ihn ein. Fahrer ohne Ähnlichkeit mit echten Personen. | Die Fahrer treten näher heran. | neu |
 | 2.2 | il-02z (fertig, Clip mv-02z) | 5 s | Gezeichnet: Akos im Kurzarm-Trikot neben seinem Rad am Zaun, Fußgängerbrücke, dahinter das rot-weiße Kraftwerksschiff. Er geht rechts aus dem Bild. | Er nimmt die Hand vom Sattel und geht aus dem Bild. | vorhanden/prüfen |
 | 2.7 | il-02c [neu] | 7 s | Ein blaues Hotel zwischen neueren Häusern, Abendlicht, Akos' Rad an der Treppe. | langsamer Zoom auf das Haus | neu |
