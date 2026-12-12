@@ -1,15 +1,15 @@
 # Clipliste gezeichnete Einstellungen (erzeugt aus drehbuch.md)
-40 Clips, davon 30 neu zu zeichnen. Regel: Standbild zuerst (AIV-010), eine Handlung je Clip (AIV-011), Kling 5 s, Nutzlänge im Schnitt.
+40 Clips, davon 31 neu zu zeichnen. Regel: Standbild zuerst (AIV-010), eine Handlung je Clip (AIV-011), Kling 5 s, Nutzlänge im Schnitt.
 
 | # | Einstellung | Länge im Film | Zu sehen (Startbild) | Handlung im Clip | Status |
 |---|---|---|---|---|---|
 | 1.1 | il-01a (fertig) | 8 s | Langer weißer Flur, Reihen von Kapseln, blau-violettes Licht, eine Kapsel offen. | Fahrt den Flur entlang | vorhanden/prüfen |
-| 1.2 | il-01b (fertig) | 8 s | Akos sitzt in der Kapsel, Laptop mit Code auf den Knien, eine Bierdose neben sich. | langsamer Zoom auf das Gesicht | vorhanden/prüfen |
+| 1.2 | il-01b (fertig) | 8 s | Akos sitzt in der Kapsel, Laptop mit Code auf den Knien. | langsamer Zoom auf das Gesicht | vorhanden/prüfen |
 | 1.3 | il-01f [neu] | 8 s | Akos von hinten auf einer belebten Straße im Zentrum, Hochhäuser, Garküchen, Mopeds. Tageslicht, schwül. Passanten ohne erkennbare Gesichter. | Er geht vom Betrachter weg, Kamera folgt langsam. | neu |
 | 1.4 | il-01g [neu] | 8 s | Überdachter Markt, Stände mit Obst und Gewürzen, Akos zwischen den Ständen, schaut sich um. [FRAGE: Name des Markts, Google-Maps-Link] | Langsamer Schwenk über die Stände bis zu ihm | neu |
 | 1.4a | il-01j [neu] | 8 s | Chinatown Kuala Lumpur bei Nacht: enge Gasse, rote Laternen, Garküchen mit Dampf, Läden und Schilder ohne lesbare Schrift; ein Mix aus Basar, alter Hofgasse und Nachtmarkt. Akos allein, von hinten, im Kurzarm-Hemd. Passanten ohne erkennbare Gesichter. | langsame Seitwärtsfahrt mit Parallax (Laternen vorne, Gasse hinten), er geht in die Tiefe | neu |
 | 1.5 | il-01c (fertig) | 9 s | Laptop-Bildschirm mit einer Karte Indonesiens, sein Finger zieht eine Linie von Westen nach Osten. | Kamera über die Schulter, der Finger zieht die Linie | vorhanden/prüfen |
-| 1.6 | il-01d (fertig) | 8 s | Akos lehnt sich in der Kapsel zurück, hebt die Bierdose wie zum Anstoßen mit niemandem. | Kamera steht, er hebt die Dose | vorhanden/prüfen |
+| 1.6 | il-01d [neu] (alter Take zeigte Bierdose; Bier nur an der Bar, Entscheidung Akos 12.12.) | 8 s | Akos lehnt sich in der Kapsel zurück, klappt den Laptop zu und schaut an die Kapseldecke. Kein Getränk. | Kamera steht, er klappt den Laptop zu | neu |
 | 1.6a | il-01k [neu] | 8 s | Kleine Bar am Abend, Akos allein am Tresen, ein Glas Bier vor sich, nachdenklich. Warmes, ruhiges Licht, Barhocker neben ihm leer, Barkeeper nur unscharf im Hintergrund. | sehr langsame Fahrt auf ihn zu, leichte Parallax am Tresen | neu |
 | 1.7 | il-01e (fertig) | 7 s | Rezeption des Hostels, Reisende mit Rucksäcken kommen und gehen, Akos mit Laptoptasche dazwischen. | langsamer Zoom | vorhanden/prüfen |
 | 1.8 | il-01h [neu] | 8 s | Hostel-Eingang, Akos schiebt sein Stahl-Gravelrad mit Rennlenker in einen großen Radkarton, das Vorderrad liegt daneben. | Er schiebt das Rad in den Karton. | neu |

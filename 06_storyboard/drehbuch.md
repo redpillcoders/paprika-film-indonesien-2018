@@ -25,7 +25,7 @@ Hinweis Wiederaufbau 2026-12-11: „fertig“ bei gezeichneten Einstellungen hei
 - VO: –
 
 ## Kapitel 1 – Kuala Lumpur
-Der Film beginnt hier, chronologisch. Weißes Kapselhostel, blau-violettes Licht. Ein Mann allein mit Laptop. Die Ruhe vor der Reise.
+Der Film beginnt hier, chronologisch. Weißes Kapselhostel, blau-violettes Licht. Ein Mann allein mit Laptop, abends allein an der Bar. Die Ruhe vor der Reise.
 
 ### 1.1 · 8s · A · Kapselflur
 - Quelle: il-01a (fertig)
@@ -36,7 +36,7 @@ Der Film beginnt hier, chronologisch. Weißes Kapselhostel, blau-violettes Licht
 
 ### 1.2 · 8s · A · In der Kapsel, Laptop
 - Quelle: il-01b (fertig)
-- Zu sehen: Akos sitzt in der Kapsel, Laptop mit Code auf den Knien, eine Bierdose neben sich.
+- Zu sehen: Akos sitzt in der Kapsel, Laptop mit Code auf den Knien.
 - Bewegung: langsamer Zoom auf das Gesicht
 - Ton: Tastatur
 - VO: Tagsüber habe ich für meine Kunden programmiert. (A-06, A-14)
@@ -69,10 +69,10 @@ Der Film beginnt hier, chronologisch. Weißes Kapselhostel, blau-violettes Licht
 - Ton: Musik leise
 - VO: Nach Europa wollte ich nicht. Indonesien lag gleich gegenüber. Von seinem westlichsten Punkt einmal quer durch. (A-01, A-02)
 
-### 1.6 · 8s · A · Das Bier
-- Quelle: il-01d (fertig)
-- Zu sehen: Akos lehnt sich in der Kapsel zurück, hebt die Bierdose wie zum Anstoßen mit niemandem.
-- Bewegung: Kamera steht, er hebt die Dose
+### 1.6 · 8s · A · Zurücklehnen
+- Quelle: il-01d [neu] (alter Take zeigte Bierdose; Bier nur an der Bar, Entscheidung Akos 12.12.)
+- Zu sehen: Akos lehnt sich in der Kapsel zurück, klappt den Laptop zu und schaut an die Kapseldecke. Kein Getränk.
+- Bewegung: Kamera steht, er klappt den Laptop zu
 - Ton: Musik hält
 - VO: Kein Rennen. Keine Frist. Ich hatte Zeit. [Stille 2s] (A-03, A-04)
 

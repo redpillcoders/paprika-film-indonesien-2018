@@ -18,7 +18,7 @@ Bewegung: jede gezeichnete Einstellung als Bild-zu-Video-Clip (eine Handlung je 
 | Einstieg | chronologisch in Kuala Lumpur, Frage „Wohin als Nächstes?“ | Akos 21.11. |
 | Person | Akos, Radfahrer mit Laptop, programmiert unterwegs für Kunden | A-06 |
 | Einsatz | erst die Reise, in Ketambe das Leben | A-09 |
-| Plant | Bier allein in der Kapsel in Kuala Lumpur → Payoff: Avocado-Saft, das Ritual, das Indonesien ihm gegeben hat | A-05, A-35 |
+| Plant | Bier allein an der Bar in Kuala Lumpur (Kapsel ohne Bier, Entscheidung Akos 12.12.) → Payoff: Avocado-Saft, das Ritual, das Indonesien ihm gegeben hat | A-40, A-35 |
 | Plant 2 | „Geschoben habe ich nie“ (Sumatra, 20–25 %) → Payoff: 15 km Schieben im Vulkansand am Bromo | A-24, A-34 |
 | Wendung | Bienen in Ketambe, Schock, Wochen mit Nachwirkung, Spritzen | A-09, A-10, A-30 |
 | Uhr | Route auf der Karte, der Strich wächst von Banda Aceh bis Bromo | [FRAGE: Gesamtstrecke] |

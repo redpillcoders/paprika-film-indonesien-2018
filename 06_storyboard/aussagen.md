@@ -43,7 +43,7 @@ Hinweis Wiederaufbau 2026-12-12: Die Interview-Abschriften (`04_transcripts/inte
 | A-37 | Blaues Hotel in Banda Aceh, laut Akos als einziges ringsum vom Tsunami verschont; 2–3 Tage dort | Block 5 | Aussage des Creators, Fakt ungeprüft [FRAGE: Hotelname] |
 | A-38 | „This is my last Picture from Indonesia“ als Schlusszeile | Block 4 | belegt |
 | A-39 | Hostel in Kuala Lumpur hieß Space Hostel; Chinatown wirkte wie eine Mischung aus Istanbul, Peking und Bangkok | Chat 2026-12-12 (Auftrag Prolog) | belegt; Lage des Hostels (in/bei Chinatown?) [FRAGE] |
-| A-40 | Abends allein an der Bar mit einem Bier | Chat 2026-12-12 (Auftrag Prolog) | belegt; Verhältnis zum Bier in der Kapsel (A-05) [FRAGE] |
+| A-40 | Abends allein an der Bar mit einem Bier | Chat 2026-12-12 (Auftrag Prolog) | belegt; Bier nur an der Bar, nicht in der Kapsel (Akos 12.12.) |
 | A-41 | Beim Anflug auf Banda Aceh die Küste Sumatras durchs Fenster gesehen | Chat 2026-12-12 | belegt |
 
 ## Nur Hintergrund, nicht im Film (Wunsch Akos)
