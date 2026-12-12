@@ -2,6 +2,8 @@
 
 Hybrid-Doku über Akos' Radreise durch Indonesien (Mai–August 2018): gezeichnete und animierte Szenen für das, was keine Kamera gesehen hat, echte Drohnen- und Kameraaufnahmen für alles andere. Ungarischer Voiceover (Akos spricht selbst), Untertitel DE/EN, YouTube-Kanal „Paprika Rider“.
 
+**Ist-Zustand mit allen Speicherorten:** [`IST-ZUSTAND.md`](IST-ZUSTAND.md)
+
 **Stand:** Konzept-Phase, zur Freigabe durch Akos. Drehbuch für die ersten ~15 min steht; Ziel sind 30 min, die zweite Hälfte kommt aus dem August-Material (Mac) und weiteren Erinnerungen.
 
 ## Zum Lesen (Reihenfolge)
