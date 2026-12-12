@@ -1,5 +1,5 @@
 {
-  "_hinweis": "Stationen der Sumatra-Karte. route_km aus karte.json (scripts/karte_basis.py). foto: Pfad zum Keyframe/Foto der Szene (16:9) oder null = Platzhalter. Reihenfolge = Reihenfolge im Film.",
+  "_hinweis": "Stationen der Sumatra-Karte. route_km aus karte.json (scripts/karte_basis.py). foto: Pfad zum Keyframe/Foto der Szene (16:9) oder null = Platzhalter. wahrzeichen: moschee | batakhaus (kleine Zeichnung neben dem Pin). Reihenfolge = Reihenfolge im Film.",
   "fps": 25,
   "groesse": [
     1920,
@@ -16,7 +16,8 @@
       "label": "BANDA ACEH",
       "pin": "Banda Aceh",
       "route_km": 0.0,
-      "foto": "00_brief/referenzen/google_photos/20180531_111434.jpg"
+      "foto": "00_brief/referenzen/google_photos/20180531_111434.jpg",
+      "wahrzeichen": "moschee"
     },
     {
       "id": "bireuen",
@@ -51,7 +52,12 @@
       "label": "TOBASEE · SAMOSIR",
       "pin": "Samosir",
       "route_km": 1090.7,
-      "foto": "00_brief/referenzen/google_photos/20180628_090421.jpg"
+      "foto": "00_brief/referenzen/google_photos/20180628_090421.jpg",
+      "wahrzeichen": "batakhaus",
+      "wahrzeichen_versatz": [
+        -24,
+        16
+      ]
     },
     {
       "id": "medan",
