@@ -1,0 +1,16 @@
+{
+  "_hinweis": "Stationen der Sumatra-Karte. route_km aus karte.json (scripts/karte_basis.py). foto: Pfad zum Keyframe/Foto der Szene (16:9) oder null = Platzhalter. Reihenfolge = Reihenfolge im Film.",
+  "fps": 25,
+  "groesse": [1920, 1080],
+  "flug": {"von": "Kuala Lumpur", "nach": "Banda Aceh", "dauer": 4.0},
+  "stationen": [
+    {"id": "banda-aceh", "label": "BANDA ACEH", "pin": "Banda Aceh", "route_km": 0.0, "foto": null},
+    {"id": "bireuen", "label": "BIREUEN", "pin": "Bireuen", "route_km": 191.1, "foto": null},
+    {"id": "takengon", "label": "TAKENGON", "pin": "Takengon", "route_km": 289.1, "foto": null},
+    {"id": "ketambe", "label": "KETAMBE · KUTACANE", "pin": "Ketambe", "route_km": 499.0, "foto": null},
+    {"id": "sibolga", "label": "BARUS · SIBOLGA", "pin": "Sibolga", "route_km": 904.6, "foto": null},
+    {"id": "toba", "label": "TOBASEE · SAMOSIR", "pin": "Samosir", "route_km": 1090.7, "foto": null},
+    {"id": "medan", "label": "MEDAN", "pin": "Medan", "route_km": 1315.6, "foto": null}
+  ],
+  "faehre_km": [[1083.2, 1093.1]]
+}

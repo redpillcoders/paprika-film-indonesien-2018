@@ -30,3 +30,10 @@
 - scripts/medienliste.py: alle 290 Album-Einträge als Listen (86 Videos, 64,5 min; 204 Fotos; 47 im Drehbuch verwendet) – medienliste_videos.md, medienliste_fotos.md, medienliste.csv.
 - album_fetch.py: --original (Fotos =d, Videos =dv) und --only-file; getestet: Foto 4928×3264, Nikon-Video 1920×1080 bei ca. 20 Mbit/s.
 - IST-ZUSTAND.md: Speicherorte und Ladebefehle für neue Sessions.
+
+## 2026-12-12 – Sumatra-Karte: Route, Grundkarte, Animations-Baukasten
+- `05_proxies/route_sumatra.gpx` (Akos, ridewithgps-Route 58100659, geplant, nicht aufgezeichnet): 40.833 Punkte, 1.316 km, Banda Aceh → Medan; Höhenmeter laut App 18.000 (eigene Glättung 13.800, hängt vom Fenster ab).
+- `scripts/karte_basis.py`: maßstabsgetreue Grundkarte (Web-Mercator, 2816×1584, 0,36 km/px, Natural Earth 10m, gemeinfrei) + Route in Pixeln → `05_proxies/karte/karte.json`, `basis.png`. Route liegt zu 97,3 % auf Land; Rest = Fähre Tobasee (km 1083–1093) und Küstenungenauigkeit bis ca. 3,5 km.
+- `scripts/karte_anim.py` + `06_storyboard/karte_stops.json`: je Station `<id>_in.mp4` (Linie → Pin → Name → Foto-Kärtchen → Fahrt ins Foto, letztes Bild = Foto) und `<id>_out.mp4` (aus dem Foto zurück auf die Karte); Vorspann Flugbogen Kuala Lumpur → Banda Aceh. Technikprobe 68 s, 1080p/25, Render 79 s. Fotos fehlen noch (Platzhalter).
+- Schrift Barlow Condensed (OFL) in `assets/fonts/`.
+- Offen: Nachzeichnung der Grundkarte im Master-Stil (Atlas, Angebot 0,072 USD, nicht bestätigt), Deckungsprüfung gegen `basis.png`, Karten-Takte ins Drehbuch, Fotos je Station.
