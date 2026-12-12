@@ -112,11 +112,11 @@ Der Film beginnt hier, chronologisch. Weißes Kapselhostel, blau-violettes Licht
 - VO: Den Kilometer Null von Indonesien habe ich nie gesehen. Mein Start war Banda Aceh. (A-17)
 
 ### 1.11 · 6s · A · Anflug auf Sumatra
-- Quelle: il-01l [neu] [FRAGE: Fensterplatz, Küste beim Anflug gesehen? Sonst nur Wolken wie 1.9]
+- Quelle: il-01l [neu] (Küste gesehen: A-41)
 - Zu sehen: Blick durch das Flugzeugfenster beim Sinkflug: grüne Küste Nordsumatras, Brandung, Flussmündung, dahinter Berge im Dunst. Kein Ort beschriftet.
 - Bewegung: langsame Drift des Bildes im Fenster, Tragfläche steht (Parallax)
 - Ton: Triebwerk, Fahrwerk fährt aus
-- VO: [Stille 3s]
+- VO: [Stille 3s] (A-41)
 
 ## Kapitel 2 – Banda Aceh
 Die Stadt, die der Tsunami gezeichnet hat. Signatur: gezeichnet ankommen, real werden.

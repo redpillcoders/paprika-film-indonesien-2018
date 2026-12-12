@@ -14,7 +14,7 @@
 | 1.7 | il-01e (fertig) | 7 s | Rezeption des Hostels, Reisende mit Rucksäcken kommen und gehen, Akos mit Laptoptasche dazwischen. | langsamer Zoom | vorhanden/prüfen |
 | 1.8 | il-01h [neu] | 8 s | Hostel-Eingang, Akos schiebt sein Stahl-Gravelrad mit Rennlenker in einen großen Radkarton, das Vorderrad liegt daneben. | Er schiebt das Rad in den Karton. | neu |
 | 1.9 | il-01i [neu] | 7 s | Flugzeugfenster, Wolken, Akos' Hand am Becher auf dem Klapptisch, der Becher zittert. | Das Bild ruckelt, der Becher zittert. | neu |
-| 1.11 | il-01l [neu] [FRAGE: Fensterplatz, Küste beim Anflug gesehen? Sonst nur Wolken wie 1.9] | 6 s | Blick durch das Flugzeugfenster beim Sinkflug: grüne Küste Nordsumatras, Brandung, Flussmündung, dahinter Berge im Dunst. Kein Ort beschriftet. | langsame Drift des Bildes im Fenster, Tragfläche steht (Parallax) | neu |
+| 1.11 | il-01l [neu] (Küste gesehen: A-41) | 6 s | Blick durch das Flugzeugfenster beim Sinkflug: grüne Küste Nordsumatras, Brandung, Flussmündung, dahinter Berge im Dunst. Kein Ort beschriftet. | langsame Drift des Bildes im Fenster, Tragfläche steht (Parallax) | neu |
 | 2.1 | il-02a [neu] | 8 s | Ankunftshalle, Akos mit Radkarton auf dem Gepäckwagen, drei Taxifahrer umringen ihn und reden auf ihn ein. Fahrer ohne Ähnlichkeit mit echten Personen. | Die Fahrer treten näher heran. | neu |
 | 2.2 | il-02z (fertig, Clip mv-02z) | 5 s | Gezeichnet: Akos im Kurzarm-Trikot neben seinem Rad am Zaun, Fußgängerbrücke, dahinter das rot-weiße Kraftwerksschiff. Er geht rechts aus dem Bild. | Er nimmt die Hand vom Sattel und geht aus dem Bild. | vorhanden/prüfen |
 | 2.7 | il-02c [neu] | 7 s | Ein blaues Hotel zwischen neueren Häusern, Abendlicht, Akos' Rad an der Treppe. | langsamer Zoom auf das Haus | neu |

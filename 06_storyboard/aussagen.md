@@ -44,6 +44,7 @@ Hinweis Wiederaufbau 2026-12-12: Die Interview-Abschriften (`04_transcripts/inte
 | A-38 | „This is my last Picture from Indonesia“ als Schlusszeile | Block 4 | belegt |
 | A-39 | Hostel in Kuala Lumpur hieß Space Hostel; Chinatown wirkte wie eine Mischung aus Istanbul, Peking und Bangkok | Chat 2026-12-12 (Auftrag Prolog) | belegt; Lage des Hostels (in/bei Chinatown?) [FRAGE] |
 | A-40 | Abends allein an der Bar mit einem Bier | Chat 2026-12-12 (Auftrag Prolog) | belegt; Verhältnis zum Bier in der Kapsel (A-05) [FRAGE] |
+| A-41 | Beim Anflug auf Banda Aceh die Küste Sumatras durchs Fenster gesehen | Chat 2026-12-12 | belegt |
 
 ## Nur Hintergrund, nicht im Film (Wunsch Akos)
 - Private Gründe für die Reiseroute werden nicht erzählt. Die Weltreise davor ist nicht Teil des Films (Scope: nur Indonesien).

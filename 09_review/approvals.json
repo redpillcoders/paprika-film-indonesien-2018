@@ -20,6 +20,18 @@
       "by": null,
       "at": null,
       "files": []
+    },
+    {
+      "gate": "budget-prolog",
+      "status": "approved",
+      "by": "Akos",
+      "at": "2026-12-12",
+      "limit_usd": 5.0,
+      "platform": "Atlas Cloud",
+      "scope": "Kapitel 1 + Übergang 2.3 (Keyframes, Animationen, Übergang)",
+      "files": [
+        "08_vfx/prolog/costs.jsonl"
+      ]
     }
   ]
 }
