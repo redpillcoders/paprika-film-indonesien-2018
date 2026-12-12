@@ -24,6 +24,7 @@
 - Drehbuch: neue Takte 1.4a Chinatown bei Nacht, 1.6a Allein an der Bar, 1.11 Anflug auf Sumatra [FRAGE Fensterplatz]; 2.3 um Pilot-Variante 2,5-s-Morph ergänzt.
 - drehbuch2storyboard: 106 Takte, 15:12, Animation 34 %, 40 Clips (30 neu); check_beats Exit 0.
 - Generierung nicht gestartet: Atlas-Guthaben 0,00 USD, Budgetfreigabe Kapitel 1/2 offen; Proxy 20180531_131049 nicht lokal.
+
 ## 2026-12-12 – Komplette Medienlisten, Originale aus dem Album
 - Akos: Medien bleiben in Google Fotos, nichts kopieren. Leere Drive-Ordner 01–03 in den Papierkorb (nur LUT-Ordner bleibt).
 - scripts/medienliste.py: alle 290 Album-Einträge als Listen (86 Videos, 64,5 min; 204 Fotos; 47 im Drehbuch verwendet) – medienliste_videos.md, medienliste_fotos.md, medienliste.csv.

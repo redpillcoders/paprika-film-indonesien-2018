@@ -28,10 +28,10 @@ Qualität im Album (gemessen): Drohne bis 3840×2160, Nikon-Video 1920×1080 bei
 | Datei | Stand |
 |---|---|
 | `06_storyboard/konzept.md` | Entwurf 2: Hybrid, chronologisch ab Kuala Lumpur, Zielzeit 30 min, Animation ≤ 40 %, Kosten, 14 offene Fragen |
-| `06_storyboard/drehbuch.md` | Entwurf 2: 103 Szenen, 14:50 min, 32 % gezeichnet; Kapitel 1–7 |
-| `06_storyboard/storyboard.md`, `clipliste.md` | daraus erzeugt; 37 gezeichnete Clips, davon 27 neu |
-| `06_storyboard/aussagen.md` | 38 belegte Aussagen (A-01…A-38) |
-| `06_storyboard/stil_zeichnung.md` | Zeichenstil, Figur, Prompt-Regeln, Übergangsregel |
+| `06_storyboard/drehbuch.md` | Entwurf 2 + Prolog (andere Session, 12.12.): 106 Szenen, 15:12 min, 34 % gezeichnet; Kapitel 1–7 |
+| `06_storyboard/storyboard.md`, `clipliste.md` | daraus erzeugt; 40 gezeichnete Clips, davon 31 neu |
+| `06_storyboard/aussagen.md` | 41 belegte Aussagen (A-01…A-41) |
+| `06_storyboard/stil_zeichnung.md` | **Master-Stil Ligne claire (ab 12.12.)**, Figur, Prompt-Regeln, Übergangsregel |
 | `05_proxies/szenenkatalog.md` | Sichtung aller Album-Videos und -Fotos |
 Prüfungen: `check_beats.py` Exit 0; `check_sources.py` 1 Befund (Referenz-Übergang fehlt lokal).
 
