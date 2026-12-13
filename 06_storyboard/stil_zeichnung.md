@@ -37,3 +37,13 @@ Referenz: `09_review/renders/uebergang_schiff_kino_v004.mp4` (Akos hat die Datei
 5. **Ruhige Kamera:** Übergang auf stehendem Realbild (`--freeze`), danach läuft die echte Bewegung.
 6. **Bewegte Übergänge (geplant, noch nicht erprobt):** Zeichnung → Real: die letzten 2–3 s vor dem Realclip werden vorgezeichnet; Real → Zeichnung: die ersten 2–3 s danach nachgezeichnet. Zwei deckungsgleiche Schlüsselbilder, Übertragung auf jedes Bild per optischem Fluss aus dem echten Clip; Überblendung läuft in der Bewegung. Kosten je Übergang ca. 0,15–0,30 USD. Erst Pilot, dann Standard.
 Ausführlich mit Fallen und Messwerten: Skill `skills/zeichnung-real-uebergang/`.
+
+## Videomodell (verbindlich ab 2026-12-13, entschieden von Akos) – Atlas Cloud, Alibaba HappyWan
+Im Katalog geprüft am 13.12.2026 (Preview-Modell; Parameter vor jedem Aufruf neu prüfen).
+- **Erzähl-Animationen (bis 15–30 s am Stück):** `alibaba/happywan/reference-to-video` mit festem Figuren- und Stilbild in `reference_images`, oder `alibaba/happywan/image-to-video`, wenn ein Keyframe das erste Bild ist. Technisch bis 45 s.
+- **Übergänge Zeichnung ↔ Real (2–3 s):** `alibaba/happywan/image-to-video` mit `image` = gezeichnete Platte und `last_image` = echtes Bild 1 des Clips (so heißen die Parameter; `first_frame`/`last_frame` gibt es nicht). Mindestlänge 2 s. Abnahme weiter nach Skill `zeichnung-real-uebergang` (Deckung, Farbe, kein Sprung am Schnitt).
+- **Ausweichmodelle:** nur wenn bei komplexen Drohnenfahrten die Geometrie driftet – Seedance (`bytedance/seedance-2.5/image-to-video`) oder Kling (`kwaivgi/kling-v3.0-pro/image-to-video` mit `end_image`).
+- **Auflösung:** `720p` für Arbeitsfassungen, `1080p` für Endtakes. **Immer ausdrücklich setzen** – Voreinstellung ist 1080p.
+- **Dauer immer ausdrücklich setzen** (`duration`): Voreinstellung ist „smart“ (−1) und wird im Katalog mit 8,10 USD veranschlagt.
+- **Ton:** `generate_audio: false` (eigenes Voiceover und Sounddesign); `true` nur für Atmo-Versuche. Preis ist gleich.
+- **Kosten (Angebot 13.12.):** 720p = 0,09 USD je Sekunde (8 s = 0,72 USD). 1080p laut Katalog etwa das Doppelte, also rund 2,70 USD für 15 s und 5,40 USD für 30 s – vor jedem Endtake Angebot holen und gegen die Kapitelfreigabe prüfen (AIV-002).

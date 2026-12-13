@@ -45,3 +45,8 @@
 - Rückmeldung Akos: Karte gut, aber mehr Topografie/Berge, „ruhig gezeichneter“ (Vorlagen: Geländekarte, Wanderkarte mit Höhenlinien), Inselname längs der Insel, Mini-Palmen, leichte Wellen, Wahrzeichen (Moschee Banda Aceh), Kamera fliegt in die Stadt zum Foto statt Foto zur Kamera.
 - `karte_basis.py` neu: echtes Höhenmodell (Terrarium-Kacheln Zoom 9, 126 Stück, nicht im Repo), flache Höhenstufen cremefarben→grün→ocker→braun, Höhenlinien 250/1000 m als Tuschelinien, Schummerung in drei Tönen, Meer in Tiefenstufen mit Gradkreuzen, Küstenkontur, Seen (Toba mit Samosir aus Natural Earth, Uferkorrektur entlang der Route), „SUMATRA“ als echte Schrift (Crimson Text, OFL) längs der Insel. Ausgabe `05_proxies/karte/topo.png` + `karte.json` (342 Palmen, 742 Wellen, 7 Gipfel). Route auf Land 99,5 % (Rest = Fähre). Bildmodell für die Karte nicht nötig, Atlas-Angebot zurückgezogen.
 - `karte_anim.py` neu: Wellen und Palmen animiert, Gipfelzeichen, Wahrzeichen (moschee, batakhaus; `wahrzeichen` in `karte_stops.json`), Foto-Kärtchen liegt fest auf der Karte, Zoomflug bis das Foto das Bild füllt (letztes Bild = Foto). Technikprobe v003: 79,4 s, 1080p/25, Render 2 min.
+
+## 2026-12-13 – Wahrzeichen, Videomodell HappyWan
+- Karte: Wahrzeichen nach Wahl Akos – Takengon Kaffeebohnen, Ketambe Orang-Utan, Sibolga Surfer, Medan Große Moschee (Masjid Raya Al-Mashun, aus seinem Maps-Link); Technikprobe v004 (79,4 s).
+- `stil_zeichnung.md`: Abschnitt Videomodell – HappyWan als Hauptmodell (IDs, Parameter, Auflösung, Ton, Kosten), Seedance/Kling nur als Ausweichmodelle.
+- Angebot Chinatown-Animation 1.4a (HappyWan image-to-video, 720p, 8 s, ohne Ton): 0,72 USD, nicht bestätigt.

@@ -1,5 +1,5 @@
 {
-  "_hinweis": "Stationen der Sumatra-Karte. route_km aus karte.json (scripts/karte_basis.py). foto: Pfad zum Keyframe/Foto der Szene (16:9) oder null = Platzhalter. wahrzeichen: moschee | batakhaus (kleine Zeichnung neben dem Pin). Reihenfolge = Reihenfolge im Film.",
+  "_hinweis": "Stationen der Sumatra-Karte. route_km aus karte.json (scripts/karte_basis.py). foto: Pfad zum Keyframe/Foto der Szene (16:9) oder null = Platzhalter. wahrzeichen: moschee | moschee_medan (Masjid Raya Al-Mashun, Wahl Akos 13.12.) | kaffee | orangutan | surfer | batakhaus (kleine Zeichnung neben dem Pin). Reihenfolge = Reihenfolge im Film.",
   "fps": 25,
   "groesse": [
     1920,
@@ -31,21 +31,28 @@
       "label": "TAKENGON",
       "pin": "Takengon",
       "route_km": 289.1,
-      "foto": "00_brief/referenzen/google_photos/20180609_114823.jpg"
+      "foto": "00_brief/referenzen/google_photos/20180609_114823.jpg",
+      "wahrzeichen": "kaffee"
     },
     {
       "id": "ketambe",
       "label": "KETAMBE · KUTACANE",
       "pin": "Ketambe",
       "route_km": 499.0,
-      "foto": "00_brief/referenzen/google_photos/20180616_101253.jpg"
+      "foto": "00_brief/referenzen/google_photos/20180616_101253.jpg",
+      "wahrzeichen": "orangutan"
     },
     {
       "id": "sibolga",
       "label": "BARUS · SIBOLGA",
       "pin": "Sibolga",
       "route_km": 904.6,
-      "foto": null
+      "foto": null,
+      "wahrzeichen": "surfer",
+      "wahrzeichen_versatz": [
+        -36,
+        12
+      ]
     },
     {
       "id": "toba",
@@ -64,7 +71,12 @@
       "label": "MEDAN",
       "pin": "Medan",
       "route_km": 1315.6,
-      "foto": null
+      "foto": null,
+      "wahrzeichen": "moschee_medan",
+      "wahrzeichen_versatz": [
+        -34,
+        -3
+      ]
     }
   ],
   "faehre_km": [

@@ -97,6 +97,9 @@ def draw_peaks(img, cam):
 
 def rect(img, x0, y0, x1, y1, fill, lw):
     pts = [(x0, y0), (x1, y0), (x1, y1), (x0, y1)]; cv2.fillPoly(img, [P16(pts)], fill, cv2.LINE_AA, 4); poly(img, pts, INK, lw, True)
+def ell(img, cx, cy, ax, ay, ang, fill, lw):
+    c = tuple(P16((cx, cy))); axes = (max(1, int(ax * 16)), max(1, int(ay * 16)))
+    cv2.ellipse(img, c, axes, ang, 0, 360, fill, -1, cv2.LINE_AA, 4); cv2.ellipse(img, c, axes, ang, 0, 360, INK, max(1, int(round(lw))), cv2.LINE_AA, 4)
 def dome(img, cx, cy, r, lw):
     cv2.circle(img, tuple(P16((cx, cy))), int(r * 16), (36, 32, 30), -1, cv2.LINE_AA, 4); poly(img, [(cx, cy - r), (cx, cy - r * 1.7)], INK, lw)
 def draw_landmark(img, kind, c, w):
@@ -109,6 +112,39 @@ def draw_landmark(img, kind, c, w):
         for sgn in (-1, 1): dome(img, x + sgn * w * 0.33, y - w * 0.30, w * 0.095, lw)
         rect(img, x - w * 0.19, y - w * 0.40, x + w * 0.19, y, WH, lw); dome(img, x, y - w * 0.47, w * 0.165, lw)
         for dx in (-0.36, -0.1, 0.1, 0.36): rect(img, x + (dx - 0.035) * w, y - w * 0.15, x + (dx + 0.035) * w, y, (60, 56, 52), lw * 0.5)
+    elif kind == "moschee_medan":   # Große Moschee Medan: achteckiger Bau, große schwarze Kuppel, vier kleine, ein Minarett
+        mx = x + w * 0.74; rect(img, mx - w * 0.04, y - w * 0.82, mx + w * 0.04, y, WH, lw); dome(img, mx, y - w * 0.84, w * 0.055, lw)
+        for sgn in (-1, 1):
+            rect(img, x + sgn * w * 0.44 - w * 0.1, y - w * 0.24, x + sgn * w * 0.44 + w * 0.1, y, WH, lw); dome(img, x + sgn * w * 0.44, y - w * 0.28, w * 0.1, lw)
+        okt = [(x - w * 0.34, y), (x - w * 0.34, y - w * 0.3), (x - w * 0.24, y - w * 0.4), (x + w * 0.24, y - w * 0.4), (x + w * 0.34, y - w * 0.3), (x + w * 0.34, y)]
+        cv2.fillPoly(img, [P16(okt)], WH, cv2.LINE_AA, 4); poly(img, okt, INK, lw, True)
+        rect(img, x - w * 0.34, y - w * 0.3, x + w * 0.34, y - w * 0.24, (150, 156, 78), lw * 0.6)
+        rect(img, x - w * 0.2, y - w * 0.48, x + w * 0.2, y - w * 0.4, WH, lw); dome(img, x, y - w * 0.56, w * 0.2, lw)
+        for dx in (-0.2, 0, 0.2): rect(img, x + (dx - 0.045) * w, y - w * 0.17, x + (dx + 0.045) * w, y, (60, 56, 52), lw * 0.5)
+    elif kind == "orangutan":       # hängt an einem Ast
+        OR, FACE = (38, 104, 206), (150, 190, 226)
+        poly(img, [(x - w * 0.62, y - w * 0.96), (x + w * 0.62, y - w * 0.92)], INK, lw * 3.4); poly(img, [(x - w * 0.62, y - w * 0.96), (x + w * 0.62, y - w * 0.92)], (60, 96, 130), lw * 1.8)
+        for sgn in (-1, 1):
+            arm = [(x + sgn * w * 0.15, y - w * 0.5), (x + sgn * w * 0.36, y - w * 0.7), (x + sgn * w * 0.3, y - w * 0.94)]; leg = [(x + sgn * w * 0.12, y - w * 0.12), (x + sgn * w * 0.28, y)]
+            for pts in (arm, leg): poly(img, pts, INK, lw * 4.6); poly(img, pts, OR, lw * 2.8)
+        ell(img, x, y - w * 0.32, w * 0.23, w * 0.29, 0, OR, lw); ell(img, x, y - w * 0.66, w * 0.17, w * 0.17, 0, OR, lw)
+        ell(img, x, y - w * 0.63, w * 0.11, w * 0.115, 0, FACE, lw * 0.6)
+        for sgn in (-1, 1): cv2.circle(img, tuple(P16((x + sgn * w * 0.045, y - w * 0.66))), max(1, int(w * 0.02 * 16)), INK, -1, cv2.LINE_AA, 4)
+    elif kind == "kaffee":          # zwei Kaffeebohnen
+        for bx, by, ang, colb in ((-0.2, -0.34, -35, (44, 74, 128)), (0.22, -0.22, 24, (34, 58, 104))):
+            cx, cy = x + bx * w, y + by * w; ell(img, cx, cy, w * 0.27, w * 0.18, ang, colb, lw)
+            ca, sa = math.cos(math.radians(ang)), math.sin(math.radians(ang))
+            poly(img, [(cx - ca * w * 0.21, cy - sa * w * 0.21), (cx - ca * w * 0.07 + sa * w * 0.04, cy - sa * w * 0.07 - ca * w * 0.04),
+                       (cx + ca * w * 0.07 - sa * w * 0.04, cy + sa * w * 0.07 + ca * w * 0.04), (cx + ca * w * 0.21, cy + sa * w * 0.21)], INK, lw * 1.1)
+    elif kind == "surfer":          # Welle mit Surfer
+        wave = [(x - w * 0.62, y), (x - w * 0.5, y - w * 0.26), (x - w * 0.2, y - w * 0.55), (x + w * 0.15, y - w * 0.7), (x + w * 0.42, y - w * 0.62), (x + w * 0.52, y - w * 0.42),
+                (x + w * 0.36, y - w * 0.5), (x + w * 0.16, y - w * 0.44), (x + w * 0.06, y - w * 0.2), (x + w * 0.3, y - w * 0.05), (x + w * 0.62, y)]
+        cv2.fillPoly(img, [P16(wave)], (196, 168, 66), cv2.LINE_AA, 4); poly(img, wave, INK, lw, True)
+        poly(img, [(x - w * 0.16, y - w * 0.5), (x + w * 0.14, y - w * 0.63), (x + w * 0.38, y - w * 0.57)], CREAM, lw * 1.4)
+        ell(img, x - w * 0.2, y - w * 0.34, w * 0.25, w * 0.04, -30, CREAM, lw * 0.8)
+        hip, sh = (x - w * 0.2, y - w * 0.56), (x - w * 0.15, y - w * 0.74)
+        for pts in ([(x - w * 0.3, y - w * 0.3), hip, (x - w * 0.1, y - w * 0.4)], [hip, sh], [(x - w * 0.36, y - w * 0.7), sh, (x + w * 0.04, y - w * 0.76)]): poly(img, pts, INK, lw * 1.7)
+        cv2.circle(img, tuple(P16((sh[0] + w * 0.02, sh[1] - w * 0.08))), int(w * 0.055 * 16), INK, -1, cv2.LINE_AA, 4)
     elif kind == "batakhaus":  # Stelzenhaus mit geschwungenem Satteldach
         for dx in (-0.3, 0, 0.3): poly(img, [(x + dx * w, y), (x + dx * w, y - w * 0.14)], INK, lw * 1.4)
         rect(img, x - w * 0.36, y - w * 0.36, x + w * 0.36, y - w * 0.12, (88, 120, 166), lw)
