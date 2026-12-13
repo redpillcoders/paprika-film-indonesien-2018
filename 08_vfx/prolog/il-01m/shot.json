@@ -1,0 +1,12 @@
+{
+  "shot": "il-01m",
+  "keyframe": {
+    "take": 1,
+    "model": "bytedance/seedream-v5.0-pro/text-to-image",
+    "prediction_id": "ae35e231404f4dea911686a97dab27e4",
+    "size": "2048*1152",
+    "sha256": "f688af4000e16651c3ac0630b1543037d5287f04ba38be50a95b0848a2dd361a",
+    "status": "vorläufig abgenommen (Claude): Zwillingstürme bei Nacht, hell beleuchtet, Brücke, keine Schrift, kein Logo; Abnahme Akos offen",
+    "at": "2026-12-13"
+  }
+}

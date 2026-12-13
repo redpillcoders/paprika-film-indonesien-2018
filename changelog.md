@@ -59,3 +59,4 @@
 - Anflug 1.11 animiert (HappyWan 720p, 6 s, 0,54 USD), vorläufig abgenommen.
 - Übergang 2.3 als Morph (HappyWan, image = Platte, last_image = Realbild, 3 s, 0,27 USD): letztes Bild gegen Realbild Versatz 0,03 px, Delta E 1,4, mittlere Abweichung 4,6/255 – keine Geometriedrift, Ausweichmodell nicht nötig.
 - Prolog-Kosten bisher 2,419 von 5,00 USD (davon 0,756 für die verworfene Pub-Fassung der Bar).
+- Türme-Bild il-01m (0,036 USD) erzeugt und als `flug.foto` gesetzt; Vorspann neu gerendert. Angebote Kartenbilder Medan (Große Moschee) und Sibolga (Küste mit Surfer) je 0,036 USD offen. Prolog 2,455 von 5,00 USD.
