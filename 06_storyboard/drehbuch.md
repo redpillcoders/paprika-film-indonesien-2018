@@ -104,10 +104,10 @@ Der Film beginnt hier, chronologisch. Weißes Kapselhostel, blau-violettes Licht
 - Ton: Triebwerk, Ruckeln
 - VO: Der Flug nach Banda Aceh war unruhig. (A-15)
 
-### 1.10 · 7s · Karte · Flugbogen
-- Quelle: Grafik (OpenStreetMap)
-- Zu sehen: Karte Malakkastraße, Linie Kuala Lumpur → Banda Aceh. Ganz im Norden ein Punkt: Kilometer Null.
-- Bewegung: Die Linie wächst, Kamera folgt
+### 1.10 · 8s · Karte · Flugbogen
+- Quelle: Karte (scripts/karte_anim.py, 00_flug) + il-01m [neu] (Zwillingstürme bei Nacht, Wunsch Akos 13.12.)
+- Zu sehen: Letztes Bild aus Kuala Lumpur: die zwei Türme bei Nacht, bildfüllend. Die Kamera fährt heraus, das Bild wird zum Kärtchen auf der gezeichneten Karte der Malakkastraße. Gestrichelter Flugbogen Kuala Lumpur → Banda Aceh. Ganz im Norden ein Punkt: Kilometer Null.
+- Bewegung: heraus aus dem Bild auf die Karte, die Linie wächst, Kamera fährt in Banda Aceh wieder hinein
 - Ton: Triebwerk fern
 - VO: Den Kilometer Null von Indonesien habe ich nie gesehen. Mein Start war Banda Aceh. (A-17)
 

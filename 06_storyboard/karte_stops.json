@@ -1,5 +1,5 @@
 {
-  "_hinweis": "Stationen der Sumatra-Karte. route_km aus karte.json (scripts/karte_basis.py). foto: Pfad zum Keyframe/Foto der Szene (16:9) oder null = Platzhalter. wahrzeichen: moschee | moschee_medan (Masjid Raya Al-Mashun, Wahl Akos 13.12.) | kaffee | orangutan | surfer | batakhaus (kleine Zeichnung neben dem Pin). Reihenfolge = Reihenfolge im Film. wahrzeichen_breite / wahrzeichen_versatz: Größe und Lage in Kartenpixeln (Standard 30 bzw. [-30,-3]).",
+  "_hinweis": "Stationen der Sumatra-Karte. route_km aus karte.json (scripts/karte_basis.py). foto: Pfad zum Keyframe/Foto der Szene (16:9) oder null = Platzhalter. wahrzeichen: moschee | moschee_medan (Masjid Raya Al-Mashun, Wahl Akos 13.12.) | kaffee | orangutan | surfer | batakhaus (kleine Zeichnung neben dem Pin). Reihenfolge = Reihenfolge im Film. wahrzeichen_breite / wahrzeichen_versatz: Größe und Lage in Kartenpixeln (Standard 30 bzw. [-30,-3]). flug: Vorspann beginnt bildfüllend mit flug.foto (Türme von Kuala Lumpur bei Nacht), fährt heraus auf die Karte, Flugbogen, hinein nach Banda Aceh. wahrzeichen_extra: Wahrzeichen an Orten ohne Station.",
   "fps": 25,
   "groesse": [
     1920,
@@ -8,7 +8,11 @@
   "flug": {
     "von": "Kuala Lumpur",
     "nach": "Banda Aceh",
-    "dauer": 4.0
+    "label": "KUALA LUMPUR",
+    "foto": null,
+    "raus": 2.0,
+    "halt": 0.8,
+    "dauer": 5.0
   },
   "stationen": [
     {
@@ -86,5 +90,16 @@
       1093.1
     ]
   ],
-  "_foto_hinweis": "Vorläufige Auswahl (Claude, 12.12., aus dem Album, ohne erkennbare Fremde): Bireuen = Reisfelder Pidie-Gegend 03.06. (auf dem Weg, nicht in Bireuen); Barus/Sibolga und Medan ohne Albumfoto. Album-Vorschauen 900 px – für die Endfassung Originale laden (album_fetch.py --original)."
+  "_foto_hinweis": "Vorläufige Auswahl (Claude, 12.12., aus dem Album, ohne erkennbare Fremde): Bireuen = Reisfelder Pidie-Gegend 03.06. (auf dem Weg, nicht in Bireuen); Barus/Sibolga und Medan ohne Albumfoto. Album-Vorschauen 900 px – für die Endfassung Originale laden (album_fetch.py --original).",
+  "wahrzeichen_extra": [
+    {
+      "pin": "Kuala Lumpur",
+      "wahrzeichen": "zwillingstuerme",
+      "breite": 44,
+      "versatz": [
+        -40,
+        6
+      ]
+    }
+  ]
 }

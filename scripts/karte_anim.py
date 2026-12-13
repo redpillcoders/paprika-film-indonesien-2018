@@ -149,6 +149,20 @@ def draw_landmark(img, kind, c, w):
         hip, sh = (x - w * 0.22, y - w * 0.53), (x - w * 0.17, y - w * 0.72)
         for pts in ([(x - w * 0.33, y - w * 0.25), hip, (x - w * 0.11, y - w * 0.37)], [hip, sh], [(x - w * 0.4, y - w * 0.68), sh, (x + w * 0.04, y - w * 0.75)]): poly(img, pts, INK, lw * 2.0)
         cv2.circle(img, tuple(P16((sh[0] + w * 0.02, sh[1] - w * 0.09))), int(w * 0.06 * 16), INK, -1, cv2.LINE_AA, 4)
+    elif kind == "zwillingstuerme":  # Kuala Lumpur bei Nacht: zwei Türme mit Brücke, erleuchtete Fenster, Mond
+        NAVY, TOWER, LICHT = (84, 50, 28), (120, 96, 78), (130, 226, 255)
+        cv2.circle(img, tuple(P16((x, y - w * 0.66))), int(w * 0.78 * 16), NAVY, -1, cv2.LINE_AA, 4); cv2.circle(img, tuple(P16((x, y - w * 0.66))), int(w * 0.78 * 16), INK, max(1, int(round(lw * 1.2))), cv2.LINE_AA, 4)
+        cv2.circle(img, tuple(P16((x + w * 0.46, y - w * 1.1))), int(w * 0.09 * 16), (214, 240, 250), -1, cv2.LINE_AA, 4)
+        for sgn in (-1, 1):
+            cx = x + sgn * w * 0.22
+            prof = [(0.13, 0.0), (0.13, 0.78), (0.10, 0.80), (0.10, 0.96), (0.065, 0.98), (0.065, 1.08), (0.03, 1.10), (0.0, 1.30)]
+            pts = [(cx - a_ * w, y - h_ * w) for a_, h_ in prof] + [(cx + a_ * w, y - h_ * w) for a_, h_ in prof[::-1]]
+            cv2.fillPoly(img, [P16(pts)], TOWER, cv2.LINE_AA, 4); poly(img, pts, INK, lw, True)
+            for row in range(9):
+                for colx in (-0.07, 0.0, 0.07):
+                    if (row * 3 + int(colx * 100) + (2 if sgn > 0 else 0)) % 4: cv2.circle(img, tuple(P16((cx + colx * w, y - (0.08 + row * 0.08) * w))), max(1, int(w * 0.017 * 16)), LICHT, -1, cv2.LINE_AA, 4)
+        rect(img, x - w * 0.1, y - w * 0.5, x + w * 0.1, y - w * 0.44, (170, 178, 186), lw * 0.8)
+        for sgn in (-1, 1): poly(img, [(x + sgn * w * 0.09, y - w * 0.3), (x, y - w * 0.44)], INK, lw)
     elif kind == "batakhaus":  # Stelzenhaus mit geschwungenem Satteldach
         for dx in (-0.3, 0, 0.3): poly(img, [(x + dx * w, y), (x + dx * w, y - w * 0.14)], INK, lw * 1.4)
         rect(img, x - w * 0.36, y - w * 0.36, x + w * 0.36, y - w * 0.12, (88, 120, 166), lw)
@@ -260,6 +274,9 @@ def scene(cam, km, t):
         if st.get("wahrzeichen"):
             c = cam.scr(st["_pin"] + np.array(st.get("wahrzeichen_versatz", LM_OFF), np.float32))
             if -300 < c[0] < OW + 300 and -300 < c[1] < OH + 300: draw_landmark(f, st["wahrzeichen"], c, st.get("wahrzeichen_breite", LM_W) * cam.k)
+    for e in C.get("wahrzeichen_extra", []):
+        c = cam.scr(np.array([WP[e["pin"]]["x"], WP[e["pin"]]["y"]], np.float32) + np.array(e.get("versatz", [0, 0]), np.float32))
+        if -300 < c[0] < OW + 300 and -300 < c[1] < OH + 300: draw_landmark(f, e["wahrzeichen"], c, e.get("breite", LM_W) * cam.k)
     draw_route(f, cam, km); return f
 
 VW_LEG, VW_STOP = 1250.0, 760.0   # Ausschnittbreite in Kartenpixeln: unterwegs / am Ort
@@ -318,22 +335,40 @@ def render_stop(st, km_from, cam_from):
     w.close(); print(f"{st['id']}: _in {n_in / FPS:.1f} s, _out {w.n / FPS:.1f} s"); return cam_stop
 
 def render_flug():
-    """Vorspann: gestrichelter Flugbogen Kuala Lumpur -> Banda Aceh auf der ganzen Karte (Drehbuch 1.10)."""
+    """Vorspann (Drehbuch 1.10): beginnt bildfüllend mit dem letzten Bild aus Kuala Lumpur (Türme bei Nacht), die Kamera
+    fährt heraus auf die Karte, der gestrichelte Flugbogen wächst nach Banda Aceh, die Kamera fährt dort wieder hinein."""
     fl = C["flug"]; p0 = np.array([WP[fl["von"]]["x"], WP[fl["von"]]["y"]], np.float32); p1 = np.array([WP[fl["nach"]]["x"], WP[fl["nach"]]["y"]], np.float32)
     ctrl = (p0 + p1) / 2 + np.array([0, -260.0]); ts = np.linspace(0, 1, 160)[:, None]
     arc = (1 - ts) ** 2 * p0 + 2 * (1 - ts) * ts * ctrl + ts ** 2 * p1
-    full = Cam(MW / 2, MH / 2, MW).fix(); end = Cam(p1[0] + 22, p1[1] - 62, VW_STOP).fix(); lab = label_patch(fl["von"].upper())
-    w = Writer(out / "00_flug.mp4"); n = int(fl["dauer"] * FPS)
-    for i in range(n):
-        u = (i + 1) / n; cam = mix(full, end, ease(clamp((u - 0.55) / 0.45))); f = scene(cam, 0, i / FPS); kk = int(ease(clamp(u / 0.8)) * 159)
-        s = cam.scr(arc[:kk + 1])
+    full = Cam(MW / 2, MH / 2, MW).fix(); end = Cam(p1[0] + 22, p1[1] - 62, VW_STOP).fix(); lab = label_patch(fl.get("label", fl["von"].upper()))
+    cam_kl = Cam(p0[0] + 22, p0[1] - 62, VW_STOP).fix(); cam_card = Cam(p0[0] + CARD_OFF[0], p0[1] + CARD_OFF[1], CARD_W)
+    photo = load_photo(fl.get("foto"), fl.get("label", fl["von"].upper())); card = make_card(photo)
+    w = Writer(out / "00_flug.mp4"); t = 0.0; dt = 1 / FPS
+    def kl_frame(cam, card_a, zoom_t):
+        f = scene(cam, 0, t); a0 = cam.scr(p0)
+        cv2.circle(f, (int(a0[0]), int(a0[1])), int(9 * U), INK, -1, cv2.LINE_AA); cv2.circle(f, (int(a0[0]), int(a0[1])), int(5 * U), CREAM, -1, cv2.LINE_AA)
+        lx = a0[0] + 26 * U if a0[0] + 26 * U + lab.shape[1] < OW - 10 * U else a0[0] - 26 * U - lab.shape[1]
+        blit(f, lab, lx, a0[1] + 10 * U, 1 - clamp(zoom_t * 3))
+        if card_a > 0:
+            calm = 1 - ease(clamp(zoom_t * 1.5)); c = cam.scr(p0 + CARD_OFF)
+            draw_card(f, card, c, CARD_W * cam.k, -4.0 * calm, clamp(card_a))
+        return f
+    n = int(fl.get("raus", 2.0) * FPS)
+    for i in range(n):                                   # aus dem Bild heraus auf die Karte
+        u = 1 - i / n; f = kl_frame(fly(cam_kl, cam_card, ease(u)), 1.0, u); w.add(photo if i == 0 else f); t += dt
+    n = int(fl.get("halt", 0.8) * FPS)
+    for i in range(n): w.add(kl_frame(cam_kl, 1 - (i + 1) / n, 0.0)); t += dt      # Kärtchen blendet aus
+    n = int(fl["dauer"] * FPS)
+    for i in range(n):                                   # Flugbogen, Kamera weit, dann hinein nach Banda Aceh
+        u = (i + 1) / n; cam = mix(mix(cam_kl, full, ease(clamp(u / 0.3))), end, ease(clamp((u - 0.55) / 0.45)))
+        f = scene(cam, 0, t); kk = int(ease(clamp((u - 0.08) / 0.72)) * 159); s_ = cam.scr(arc[:kk + 1])
         for j in range(0, kk, 6):
-            poly(f, s[j:j + 4], INK, 9 * U); poly(f, s[j:j + 4], CREAM, 5 * U)
+            poly(f, s_[j:j + 4], INK, 9 * U); poly(f, s_[j:j + 4], CREAM, 5 * U)
         a0 = cam.scr(p0); cv2.circle(f, (int(a0[0]), int(a0[1])), int(9 * U), INK, -1, cv2.LINE_AA); cv2.circle(f, (int(a0[0]), int(a0[1])), int(5 * U), CREAM, -1, cv2.LINE_AA)
-        lx = a0[0] + 20 * U if a0[0] + 20 * U + lab.shape[1] < OW - 10 * U else a0[0] - 20 * U - lab.shape[1]
-        blit(f, lab, lx, a0[1] - 30 * U, clamp(u * 4) * (1 - clamp((u - 0.55) / 0.2)))
-        h = s[-1]; glow(f, h, 24 * U, GLOW, 0.8); cv2.circle(f, (int(h[0]), int(h[1])), int(6 * U), CREAM, -1, cv2.LINE_AA)
-        w.add(f)
+        lx = a0[0] + 26 * U if a0[0] + 26 * U + lab.shape[1] < OW - 10 * U else a0[0] - 26 * U - lab.shape[1]
+        blit(f, lab, lx, a0[1] + 10 * U, 1 - clamp((u - 0.55) / 0.2))
+        h = s_[-1]; glow(f, h, 24 * U, GLOW, 0.8); cv2.circle(f, (int(h[0]), int(h[1])), int(6 * U), CREAM, -1, cv2.LINE_AA)
+        w.add(f); t += dt
     w.close(); print(f"00_flug: {w.n / FPS:.1f} s"); return end
 
 nur = set(o.nur.split(",")) if o.nur else None

@@ -8,5 +8,19 @@
     "sha256": "d2e955f750d9ca3a6ba813def8dffca96d08f270e7fc7a4989a070321d332404",
     "status": "vorläufig abgenommen (Claude): Sichtprüfung: Stil Ligne claire, Küste, Flussmündung, Tragfläche, keine Schrift",
     "at": "2026-12-13"
+  },
+  "animation": {
+    "take": 1,
+    "model": "alibaba/happywan/image-to-video",
+    "prediction_id": "6404c101a7d342a8a450fd0193fd4883",
+    "params": {
+      "resolution": "720p",
+      "duration": 6,
+      "generate_audio": false
+    },
+    "ergebnis": "1280x720, 24 fps, 145 Bilder, 6,04 s",
+    "sha256": "719af7a86b5148969e95d616551c099b164d80b33fda4f4b9f8a27d482b06a6a",
+    "status": "vorläufig abgenommen (Claude, 4 Standbilder: Fenster und Tragfläche stehen, Küste zieht vorbei und kommt näher, Stil gehalten); Abnahme Akos offen",
+    "at": "2026-12-13"
   }
 }

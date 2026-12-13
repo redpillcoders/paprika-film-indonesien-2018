@@ -14,5 +14,31 @@
       "ergebnis": "OK"
     },
     "at": "2026-12-13"
+  },
+  "morph": {
+    "take": 1,
+    "model": "alibaba/happywan/image-to-video",
+    "prediction_id": "b80a14cb2eff48ad8848edafd1fa639f",
+    "params": {
+      "image": "platte_aligned (asset_0b267fae…)",
+      "last_image": "Realbild 0 s mit DJI-LUT (asset_1a49da76…)",
+      "resolution": "720p",
+      "duration": 3,
+      "generate_audio": false
+    },
+    "ergebnis": "1280x720, 24 fps, 73 Bilder, 3,04 s",
+    "sha256": "0219f01d51e77c8b351b9cf6ebd43efda6f171bafbdd566b39838f0be37be0f9",
+    "messung": {
+      "letztes_bild_gegen_realbild": {
+        "versatz_px": [
+          0.03,
+          0.0
+        ],
+        "delta_e_mittelfarbe": 1.4,
+        "mittlere_abweichung_255": 4.6
+      }
+    },
+    "status": "vorläufig abgenommen (Claude): Zeichnung geht ohne Geometriedrift ins Realbild über; Abnahme Akos gegen Referenz v004 offen",
+    "at": "2026-12-13"
   }
 }

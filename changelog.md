@@ -55,3 +55,7 @@
 - Chinatown 1.4a Take 1 von Akos abgenommen; Drehbuch 1.4a auf (fertig) und tatsächliche Bewegung angepasst.
 - Keyframes Bar (il-01k) und Flugzeugfenster (il-01l) sowie Übergangsplatte Schiff erzeugt (zusammen 0,133 USD). Platte: Kantendeckung 0,95 gesamt / 0,90 schwächste Zelle (Schwelle 0,60/0,45) → OK. Prolog bisher 0,889 von 5,00 USD. HappyWan-Angebote: Bar 8 s 0,72, Fenster 6 s 0,54, Übergang 3 s (image = Platte, last_image = Realbild) 0,27 USD – nicht bestätigt.
 - Korrektur Akos: Bar war eine offene Straßenbar (A-42), kein Pub. Keyframe il-01k Take 1 verworfen; die darauf gestartete Animation (HappyWan, 8 s) ist nicht verwendbar. Drehbuch 1.6a neu beschrieben, neues Keyframe-Angebot 0,036 USD. Animationen Anflug und Übergang laufen (Predictions 6404c101…, b80a14cb…).
+- Karte: Kuala Lumpur mit Zwillingstürmen bei Nacht als Wahrzeichen (Wunsch Akos); Vorspann `00_flug` beginnt jetzt bildfüllend mit dem Türme-Bild (`flug.foto`, noch Platzhalter), fährt heraus auf die Karte, Flugbogen, hinein nach Banda Aceh (7,8 s). Drehbuch 1.10 angepasst (8 s, il-01m [neu]). Keyframe-Angebot Türme 0,036 USD offen.
+- Anflug 1.11 animiert (HappyWan 720p, 6 s, 0,54 USD), vorläufig abgenommen.
+- Übergang 2.3 als Morph (HappyWan, image = Platte, last_image = Realbild, 3 s, 0,27 USD): letztes Bild gegen Realbild Versatz 0,03 px, Delta E 1,4, mittlere Abweichung 4,6/255 – keine Geometriedrift, Ausweichmodell nicht nötig.
+- Prolog-Kosten bisher 2,419 von 5,00 USD (davon 0,756 für die verworfene Pub-Fassung der Bar).
