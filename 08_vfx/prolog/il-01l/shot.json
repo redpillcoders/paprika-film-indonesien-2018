@@ -1,0 +1,12 @@
+{
+  "shot": "il-01l",
+  "keyframe": {
+    "take": 1,
+    "model": "bytedance/seedream-v5.0-pro/text-to-image",
+    "prediction_id": "927c1a6d535c49ab8af0237e19ce4447",
+    "size": "2048*1152",
+    "sha256": "d2e955f750d9ca3a6ba813def8dffca96d08f270e7fc7a4989a070321d332404",
+    "status": "vorläufig abgenommen (Claude): Sichtprüfung: Stil Ligne claire, Küste, Flussmündung, Tragfläche, keine Schrift",
+    "at": "2026-12-13"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "shot": "uebergang-2-3",
+  "platte": {
+    "take": 1,
+    "model": "google/nano-banana-2.1/edit",
+    "prediction_id": "e9cd14408a1848da9c3d9cdb2e6c8338",
+    "vorlage": "20180531_131049 Bild 0 s mit DJI-LUT",
+    "sha256": "ce7a5e5ca4ed37ac7713736edd1c3f212af535affd867a1d88ed9f57327cb80a",
+    "deckung": {
+      "methode": "ecc",
+      "gesamt": 0.95,
+      "schwaechste_zelle": 0.9,
+      "schwelle": "0,60 / 0,45",
+      "ergebnis": "OK"
+    },
+    "at": "2026-12-13"
+  }
+}

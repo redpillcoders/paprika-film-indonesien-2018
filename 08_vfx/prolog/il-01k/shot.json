@@ -1,0 +1,12 @@
+{
+  "shot": "il-01k",
+  "keyframe": {
+    "take": 1,
+    "model": "bytedance/seedream-v5.0-pro/edit",
+    "prediction_id": "0449567843c0433c975e2f9cbfa32b86",
+    "size": "2048*1152",
+    "sha256": "11a12ea185bddec84fe8fd96e92126018c186a0f9ba3d8597365750e9b30cc53",
+    "status": "vorläufig abgenommen (Claude): Gesichtsreferenz asset_d989589d… (Akos, Einwilligung rights/consent); Sichtprüfung: Bart/Gesichtsform übernommen, keine Schrift, kein Logo; Schattierung malerischer als Chinatown",
+    "at": "2026-12-13"
+  }
+}

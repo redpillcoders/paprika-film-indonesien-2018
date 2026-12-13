@@ -1,2 +1,5 @@
 {"at":"2026-12-12T12:20:13Z","kapitel":"Prolog (Kap. 1/2)","shot":"il-01j","model":"bytedance/seedream-v5.0-pro/text-to-image","usd":0.036,"plattform":"Atlas Cloud"}
 {"at":"2026-12-13T10:09:47Z","kapitel":"Prolog (Kap. 1/2)","shot":"il-01j","model":"alibaba/happywan/image-to-video","usd":0.72,"plattform":"Atlas Cloud"}
+{"at": "2026-12-13T17:00:45Z", "kapitel": "Prolog (Kap. 1/2)", "shot": "il-01k", "model": "bytedance/seedream-v5.0-pro/edit", "usd": 0.036, "plattform": "Atlas Cloud"}
+{"at": "2026-12-13T17:00:45Z", "kapitel": "Prolog (Kap. 1/2)", "shot": "il-01l", "model": "bytedance/seedream-v5.0-pro/text-to-image", "usd": 0.036, "plattform": "Atlas Cloud"}
+{"at": "2026-12-13T17:00:45Z", "kapitel": "Prolog (Kap. 1/2)", "shot": "uebergang-2-3", "model": "google/nano-banana-2.1/edit", "usd": 0.0613, "plattform": "Atlas Cloud"}
