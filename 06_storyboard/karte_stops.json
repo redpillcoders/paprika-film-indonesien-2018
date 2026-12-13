@@ -1,5 +1,5 @@
 {
-  "_hinweis": "Stationen der Sumatra-Karte. route_km aus karte.json (scripts/karte_basis.py). foto: Pfad zum Keyframe/Foto der Szene (16:9) oder null = Platzhalter. wahrzeichen: moschee | moschee_medan (Masjid Raya Al-Mashun, Wahl Akos 13.12.) | kaffee | orangutan | surfer | batakhaus (kleine Zeichnung neben dem Pin). Reihenfolge = Reihenfolge im Film.",
+  "_hinweis": "Stationen der Sumatra-Karte. route_km aus karte.json (scripts/karte_basis.py). foto: Pfad zum Keyframe/Foto der Szene (16:9) oder null = Platzhalter. wahrzeichen: moschee | moschee_medan (Masjid Raya Al-Mashun, Wahl Akos 13.12.) | kaffee | orangutan | surfer | batakhaus (kleine Zeichnung neben dem Pin). Reihenfolge = Reihenfolge im Film. wahrzeichen_breite / wahrzeichen_versatz: Größe und Lage in Kartenpixeln (Standard 30 bzw. [-30,-3]).",
   "fps": 25,
   "groesse": [
     1920,
@@ -50,9 +50,10 @@
       "foto": null,
       "wahrzeichen": "surfer",
       "wahrzeichen_versatz": [
-        -36,
-        12
-      ]
+        -44,
+        16
+      ],
+      "wahrzeichen_breite": 48
     },
     {
       "id": "toba",

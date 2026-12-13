@@ -50,3 +50,4 @@
 - Karte: Wahrzeichen nach Wahl Akos – Takengon Kaffeebohnen, Ketambe Orang-Utan, Sibolga Surfer, Medan Große Moschee (Masjid Raya Al-Mashun, aus seinem Maps-Link); Technikprobe v004 (79,4 s).
 - `stil_zeichnung.md`: Abschnitt Videomodell – HappyWan als Hauptmodell (IDs, Parameter, Auflösung, Ton, Kosten), Seedance/Kling nur als Ausweichmodelle.
 - Angebot Chinatown-Animation 1.4a (HappyWan image-to-video, 720p, 8 s, ohne Ton): 0,72 USD, nicht bestätigt.
+- Surfer Sibolga größer (48 px), dunklere Welle, weiße Gischt, gelbes Brett; `wahrzeichen_breite` je Station. Technikprobe v005.

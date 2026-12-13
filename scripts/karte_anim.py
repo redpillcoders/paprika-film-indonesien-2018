@@ -136,15 +136,19 @@ def draw_landmark(img, kind, c, w):
             ca, sa = math.cos(math.radians(ang)), math.sin(math.radians(ang))
             poly(img, [(cx - ca * w * 0.21, cy - sa * w * 0.21), (cx - ca * w * 0.07 + sa * w * 0.04, cy - sa * w * 0.07 - ca * w * 0.04),
                        (cx + ca * w * 0.07 - sa * w * 0.04, cy + sa * w * 0.07 + ca * w * 0.04), (cx + ca * w * 0.21, cy + sa * w * 0.21)], INK, lw * 1.1)
-    elif kind == "surfer":          # Welle mit Surfer
+    elif kind == "surfer":          # Welle mit weißer Gischt und Surfer auf gelbem Brett
         wave = [(x - w * 0.62, y), (x - w * 0.5, y - w * 0.26), (x - w * 0.2, y - w * 0.55), (x + w * 0.15, y - w * 0.7), (x + w * 0.42, y - w * 0.62), (x + w * 0.52, y - w * 0.42),
                 (x + w * 0.36, y - w * 0.5), (x + w * 0.16, y - w * 0.44), (x + w * 0.06, y - w * 0.2), (x + w * 0.3, y - w * 0.05), (x + w * 0.62, y)]
-        cv2.fillPoly(img, [P16(wave)], (196, 168, 66), cv2.LINE_AA, 4); poly(img, wave, INK, lw, True)
-        poly(img, [(x - w * 0.16, y - w * 0.5), (x + w * 0.14, y - w * 0.63), (x + w * 0.38, y - w * 0.57)], CREAM, lw * 1.4)
-        ell(img, x - w * 0.2, y - w * 0.34, w * 0.25, w * 0.04, -30, CREAM, lw * 0.8)
-        hip, sh = (x - w * 0.2, y - w * 0.56), (x - w * 0.15, y - w * 0.74)
-        for pts in ([(x - w * 0.3, y - w * 0.3), hip, (x - w * 0.1, y - w * 0.4)], [hip, sh], [(x - w * 0.36, y - w * 0.7), sh, (x + w * 0.04, y - w * 0.76)]): poly(img, pts, INK, lw * 1.7)
-        cv2.circle(img, tuple(P16((sh[0] + w * 0.02, sh[1] - w * 0.08))), int(w * 0.055 * 16), INK, -1, cv2.LINE_AA, 4)
+        cv2.fillPoly(img, [P16(wave)], (150, 112, 28), cv2.LINE_AA, 4)
+        crest = [(x - w * 0.24, y - w * 0.5), (x - w * 0.02, y - w * 0.64), (x + w * 0.16, y - w * 0.69), (x + w * 0.42, y - w * 0.61), (x + w * 0.51, y - w * 0.43), (x + w * 0.36, y - w * 0.5), (x + w * 0.16, y - w * 0.45), (x + w * 0.02, y - w * 0.36)]
+        cv2.fillPoly(img, [P16(crest)], (250, 250, 250), cv2.LINE_AA, 4); poly(img, crest, INK, lw * 0.7, True); poly(img, wave, INK, lw * 1.2, True)
+        for fx, fy, fr in ((0.5, -0.3, 0.05), (0.4, -0.2, 0.04), (0.56, -0.16, 0.035), (-0.36, -0.5, 0.035)):
+            ell(img, x + fx * w, y + fy * w, fr * w, fr * w, 0, (250, 250, 250), lw * 0.6)
+        poly(img, [(x - w * 0.56, y - w * 0.04), (x - w * 0.3, y - w * 0.1), (x - w * 0.04, y - w * 0.04)], (250, 250, 250), lw * 1.2)
+        ell(img, x - w * 0.22, y - w * 0.3, w * 0.26, w * 0.05, -30, (60, 200, 250), lw * 0.9)
+        hip, sh = (x - w * 0.22, y - w * 0.53), (x - w * 0.17, y - w * 0.72)
+        for pts in ([(x - w * 0.33, y - w * 0.25), hip, (x - w * 0.11, y - w * 0.37)], [hip, sh], [(x - w * 0.4, y - w * 0.68), sh, (x + w * 0.04, y - w * 0.75)]): poly(img, pts, INK, lw * 2.0)
+        cv2.circle(img, tuple(P16((sh[0] + w * 0.02, sh[1] - w * 0.09))), int(w * 0.06 * 16), INK, -1, cv2.LINE_AA, 4)
     elif kind == "batakhaus":  # Stelzenhaus mit geschwungenem Satteldach
         for dx in (-0.3, 0, 0.3): poly(img, [(x + dx * w, y), (x + dx * w, y - w * 0.14)], INK, lw * 1.4)
         rect(img, x - w * 0.36, y - w * 0.36, x + w * 0.36, y - w * 0.12, (88, 120, 166), lw)
@@ -255,7 +259,7 @@ def scene(cam, km, t):
     for st in STATIONEN:
         if st.get("wahrzeichen"):
             c = cam.scr(st["_pin"] + np.array(st.get("wahrzeichen_versatz", LM_OFF), np.float32))
-            if -300 < c[0] < OW + 300 and -300 < c[1] < OH + 300: draw_landmark(f, st["wahrzeichen"], c, LM_W * cam.k)
+            if -300 < c[0] < OW + 300 and -300 < c[1] < OH + 300: draw_landmark(f, st["wahrzeichen"], c, st.get("wahrzeichen_breite", LM_W) * cam.k)
     draw_route(f, cam, km); return f
 
 VW_LEG, VW_STOP = 1250.0, 760.0   # Ausschnittbreite in Kartenpixeln: unterwegs / am Ort
