@@ -24,5 +24,19 @@
     "sha256": "554d9ed8aaa4ca656c713e18c4f3d2cf739a5f30c5d41d11f1cb0f7d151b83f0",
     "status": "abgenommen von Akos 2026-12-13 („Ja das ist ok“): offene Straßenbar, Terrasse, kleine Tische/Hocker, Autos, zweistöckige Bars mit Balkonen; kleine Schilder im Hintergrund mit Pseudoschrift – in der Animation prüfen",
     "at": "2026-12-13"
+  },
+  "animation_t2": {
+    "take": 2,
+    "model": "alibaba/happywan/image-to-video",
+    "prediction_id": "17522888fc504d63a4422ae972a44364",
+    "params": {
+      "resolution": "720p",
+      "duration": 8,
+      "generate_audio": false
+    },
+    "ergebnis": "1280x720, 24 fps, 193 Bilder, 8,04 s",
+    "sha256": "7507ada44baec3c7dae555332bacd371b2615c7a17111b978c4ce01bd3e9a1e2",
+    "status": "vorläufig abgenommen (Claude, 4 Standbilder: Fahrt auf ihn zu, Autos fahren, Stil gehalten, keine lesbare Schrift); Abnahme Akos offen",
+    "at": "2026-12-13"
   }
 }

@@ -77,7 +77,7 @@ Der Film beginnt hier, chronologisch. Weißes Kapselhostel, blau-violettes Licht
 - VO: Kein Rennen. Keine Frist. Ich hatte Zeit. [Stille 2s] (A-03, A-04)
 
 ### 1.6a · 8s · A · Allein an der Bar
-- Quelle: il-01k [neu] (Take 1 zeigte einen Innenraum-Pub – falsch, verworfen; Beschreibung Akos 13.12.: A-42)
+- Quelle: il-01k (fertig) (Take 2 Straßenbar nach A-42; Take 1 Innenraum-Pub verworfen)
 - Zu sehen: Offene Straßenbar am Abend, warm: Akos allein draußen an einem kleinen Tisch auf einem niedrigen Hocker, ein Glas Bier vor sich, Blick auf die Hauptstraße. Autos fahren vorbei. Die Straße entlang eine Bar neben der anderen, zweistöckig, offene Fronten, Terrassen und Balkone, alles hell und bunt beleuchtet, keine lesbare Schrift. Andere Gäste nur unscharf, ohne erkennbare Gesichter.
 - Bewegung: sehr langsame Fahrt auf ihn zu, Autos und Lichter ziehen im Hintergrund vorbei (Parallax)
 - Ton: Straße, vorbeifahrende Autos, Stimmen und Musik von den Nachbarbars, Gläser
@@ -112,7 +112,7 @@ Der Film beginnt hier, chronologisch. Weißes Kapselhostel, blau-violettes Licht
 - VO: Den Kilometer Null von Indonesien habe ich nie gesehen. Mein Start war Banda Aceh. (A-17)
 
 ### 1.11 · 6s · A · Anflug auf Sumatra
-- Quelle: il-01l [neu] (Küste gesehen: A-41)
+- Quelle: il-01l (fertig) (Küste gesehen: A-41)
 - Zu sehen: Blick durch das Flugzeugfenster beim Sinkflug: grüne Küste Nordsumatras, Brandung, Flussmündung, dahinter Berge im Dunst. Kein Ort beschriftet.
 - Bewegung: langsame Drift des Bildes im Fenster, Tragfläche steht (Parallax)
 - Ton: Triebwerk, Fahrwerk fährt aus
