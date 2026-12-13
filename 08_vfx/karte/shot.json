@@ -1,0 +1,21 @@
+{
+  "bilder": [
+    {
+      "ort": "Medan",
+      "datei": "medan_t1.png",
+      "model": "bytedance/seedream-v5.0-pro/text-to-image",
+      "prediction_id": "301f54bf79da4612a0552de6dfe2e831",
+      "sha256": "a3e93ae5057e22ca5ef5c21a62c4737d0326eb0eee6f0abdbf3b9426e307da7d",
+      "status": "vorläufig abgenommen (Claude): Große Moschee, schwarze Kuppeln, ein Minarett, keine Schrift"
+    },
+    {
+      "ort": "Sibolga",
+      "datei": "sibolga_t1.png",
+      "model": "bytedance/seedream-v5.0-pro/text-to-image",
+      "prediction_id": "1512145eec074800a42c17b4d04616fc",
+      "sha256": "30f612b58adffd6e1530e7959360209ed3556e84d3e91b45e7d4c3df6851889e",
+      "status": "vorläufig abgenommen (Claude): Bucht, Dschungelhügel, Surfer klein in der Welle, Fischerboote, keine Schrift; [FRAGE] Surfer dort wirklich gesehen?"
+    }
+  ],
+  "at": "2026-12-13"
+}
