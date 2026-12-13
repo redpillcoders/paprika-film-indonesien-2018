@@ -15,5 +15,14 @@
     "prediction_id": "cf9c076165524d7aa4fe606ff5bf9d2c",
     "status": "über die Atlas-Karte gestartet, bevor die Korrektur kam; basiert auf verworfenem Keyframe → nicht verwenden",
     "at": "2026-12-13"
+  },
+  "keyframe_t2": {
+    "take": 2,
+    "model": "bytedance/seedream-v5.0-pro/edit",
+    "prediction_id": "726ffd6a13974c7fb0872e26b2ad0f10",
+    "size": "2048*1152",
+    "sha256": "554d9ed8aaa4ca656c713e18c4f3d2cf739a5f30c5d41d11f1cb0f7d151b83f0",
+    "status": "abgenommen von Akos 2026-12-13 („Ja das ist ok“): offene Straßenbar, Terrasse, kleine Tische/Hocker, Autos, zweistöckige Bars mit Balkonen; kleine Schilder im Hintergrund mit Pseudoschrift – in der Animation prüfen",
+    "at": "2026-12-13"
   }
 }

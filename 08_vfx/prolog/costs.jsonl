@@ -7,3 +7,4 @@
 {"at": "2026-12-13T18:23:19Z", "kapitel": "Prolog (Kap. 1/2)", "shot": "il-01l", "model": "alibaba/happywan/image-to-video", "usd": 0.54, "notiz": "Animation Anflug", "plattform": "Atlas Cloud"}
 {"at": "2026-12-13T18:23:19Z", "kapitel": "Prolog (Kap. 1/2)", "shot": "uebergang-2-3", "model": "alibaba/happywan/image-to-video", "usd": 0.27, "notiz": "Morph Zeichnung→Real", "plattform": "Atlas Cloud"}
 {"at": "2026-12-13T18:28:37Z", "kapitel": "Prolog (Kap. 1/2)", "shot": "il-01m", "model": "bytedance/seedream-v5.0-pro/text-to-image", "usd": 0.036, "plattform": "Atlas Cloud"}
+{"at": "2026-12-13T19:49:03Z", "kapitel": "Prolog (Kap. 1/2)", "shot": "il-01k", "model": "bytedance/seedream-v5.0-pro/edit", "usd": 0.036, "notiz": "Keyframe Take 2 Straßenbar", "plattform": "Atlas Cloud"}
