@@ -77,11 +77,11 @@ Der Film beginnt hier, chronologisch. Weißes Kapselhostel, blau-violettes Licht
 - VO: Kein Rennen. Keine Frist. Ich hatte Zeit. [Stille 2s] (A-03, A-04)
 
 ### 1.6a · 8s · A · Allein an der Bar
-- Quelle: il-01k [neu]
-- Zu sehen: Kleine Bar am Abend, Akos allein am Tresen, ein Glas Bier vor sich, nachdenklich. Warmes, ruhiges Licht, Barhocker neben ihm leer, Barkeeper nur unscharf im Hintergrund.
-- Bewegung: sehr langsame Fahrt auf ihn zu, leichte Parallax am Tresen
-- Ton: Bar gedämpft, Gläser
-- VO: [Stille 2s] Ein Bier. Allein am Tresen. (A-40)
+- Quelle: il-01k [neu] (Take 1 zeigte einen Innenraum-Pub – falsch, verworfen; Beschreibung Akos 13.12.: A-42)
+- Zu sehen: Offene Straßenbar am Abend, warm: Akos allein draußen an einem kleinen Tisch auf einem niedrigen Hocker, ein Glas Bier vor sich, Blick auf die Hauptstraße. Autos fahren vorbei. Die Straße entlang eine Bar neben der anderen, zweistöckig, offene Fronten, Terrassen und Balkone, alles hell und bunt beleuchtet, keine lesbare Schrift. Andere Gäste nur unscharf, ohne erkennbare Gesichter.
+- Bewegung: sehr langsame Fahrt auf ihn zu, Autos und Lichter ziehen im Hintergrund vorbei (Parallax)
+- Ton: Straße, vorbeifahrende Autos, Stimmen und Musik von den Nachbarbars, Gläser
+- VO: [Stille 2s] Ein Bier. Allein am Tisch. (A-40, A-42)
 
 ### 1.7 · 7s · A · Rezeption, Kommen und Gehen
 - Quelle: il-01e (fertig)

@@ -6,7 +6,14 @@
     "prediction_id": "0449567843c0433c975e2f9cbfa32b86",
     "size": "2048*1152",
     "sha256": "11a12ea185bddec84fe8fd96e92126018c186a0f9ba3d8597365750e9b30cc53",
-    "status": "vorläufig abgenommen (Claude): Gesichtsreferenz asset_d989589d… (Akos, Einwilligung rights/consent); Sichtprüfung: Bart/Gesichtsform übernommen, keine Schrift, kein Logo; Schattierung malerischer als Chinatown",
+    "status": "verworfen (Akos 13.12.): Innenraum-Pub, die echte Bar war eine offene Straßenbar (A-42)",
+    "at": "2026-12-13"
+  },
+  "animation": {
+    "take": 1,
+    "model": "alibaba/happywan/image-to-video",
+    "prediction_id": "cf9c076165524d7aa4fe606ff5bf9d2c",
+    "status": "über die Atlas-Karte gestartet, bevor die Korrektur kam; basiert auf verworfenem Keyframe → nicht verwenden",
     "at": "2026-12-13"
   }
 }

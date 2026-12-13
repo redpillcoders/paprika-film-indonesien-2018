@@ -45,6 +45,7 @@ Hinweis Wiederaufbau 2026-12-12: Die Interview-Abschriften (`04_transcripts/inte
 | A-39 | Hostel in Kuala Lumpur hieß Space Hostel; Chinatown wirkte wie eine Mischung aus Istanbul, Peking und Bangkok | Chat 2026-12-12 (Auftrag Prolog) | belegt; Lage des Hostels (in/bei Chinatown?) [FRAGE] |
 | A-40 | Abends allein an der Bar mit einem Bier | Chat 2026-12-12 (Auftrag Prolog) | belegt; Bier nur an der Bar, nicht in der Kapsel (Akos 12.12.) |
 | A-41 | Beim Anflug auf Banda Aceh die Küste Sumatras durchs Fenster gesehen | Chat 2026-12-12 | belegt |
+| A-42 | Die Bar in Kuala Lumpur war eine offene Straßenbar: eine Bar neben der anderen an einer langen, hell beleuchteten Hauptstraße mit Autoverkehr, zwei Etagen, man sitzt draußen auf Terrasse oder Balkon an kleinen Tischen auf kleinen Bänken/Hockern und schaut auf die Straße; kein Pub | Chat 2026-12-13 | belegt; Sitzplatz (Terrasse unten oder Balkon oben) [FRAGE] |
 
 ## Nur Hintergrund, nicht im Film (Wunsch Akos)
 - Private Gründe für die Reiseroute werden nicht erzählt. Die Weltreise davor ist nicht Teil des Films (Scope: nur Indonesien).

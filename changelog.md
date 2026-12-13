@@ -54,3 +54,4 @@
 - Chinatown 1.4a animiert (HappyWan, 720p, 8 s, 0,72 USD): Take 1 vorläufig abgenommen. Prolog bisher 0,756 von 5,00 USD.
 - Chinatown 1.4a Take 1 von Akos abgenommen; Drehbuch 1.4a auf (fertig) und tatsächliche Bewegung angepasst.
 - Keyframes Bar (il-01k) und Flugzeugfenster (il-01l) sowie Übergangsplatte Schiff erzeugt (zusammen 0,133 USD). Platte: Kantendeckung 0,95 gesamt / 0,90 schwächste Zelle (Schwelle 0,60/0,45) → OK. Prolog bisher 0,889 von 5,00 USD. HappyWan-Angebote: Bar 8 s 0,72, Fenster 6 s 0,54, Übergang 3 s (image = Platte, last_image = Realbild) 0,27 USD – nicht bestätigt.
+- Korrektur Akos: Bar war eine offene Straßenbar (A-42), kein Pub. Keyframe il-01k Take 1 verworfen; die darauf gestartete Animation (HappyWan, 8 s) ist nicht verwendbar. Drehbuch 1.6a neu beschrieben, neues Keyframe-Angebot 0,036 USD. Animationen Anflug und Übergang laufen (Predictions 6404c101…, b80a14cb…).
