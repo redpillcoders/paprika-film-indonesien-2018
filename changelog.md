@@ -51,3 +51,4 @@
 - `stil_zeichnung.md`: Abschnitt Videomodell – HappyWan als Hauptmodell (IDs, Parameter, Auflösung, Ton, Kosten), Seedance/Kling nur als Ausweichmodelle.
 - Angebot Chinatown-Animation 1.4a (HappyWan image-to-video, 720p, 8 s, ohne Ton): 0,72 USD, nicht bestätigt.
 - Surfer Sibolga größer (48 px), dunklere Welle, weiße Gischt, gelbes Brett; `wahrzeichen_breite` je Station. Technikprobe v005.
+- Chinatown 1.4a animiert (HappyWan, 720p, 8 s, 0,72 USD): Take 1 vorläufig abgenommen. Prolog bisher 0,756 von 5,00 USD.
