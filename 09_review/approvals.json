@@ -32,6 +32,15 @@
       "files": [
         "08_vfx/prolog/costs.jsonl"
       ]
+    },
+    {
+      "gate": "take-il-01j",
+      "status": "approved",
+      "by": "Akos",
+      "at": "2026-12-13",
+      "files": [
+        "08_vfx/prolog/il-01j/shot.json"
+      ]
     }
   ]
 }

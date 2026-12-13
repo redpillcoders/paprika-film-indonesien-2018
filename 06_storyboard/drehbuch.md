@@ -56,9 +56,9 @@ Der Film beginnt hier, chronologisch. Weißes Kapselhostel, blau-violettes Licht
 - VO: [Stille 2s] Leute kamen, Leute gingen. (A-14)
 
 ### 1.4a · 8s · A · Chinatown bei Nacht
-- Quelle: il-01j [neu]
+- Quelle: il-01j (fertig)
 - Zu sehen: Chinatown Kuala Lumpur bei Nacht: enge Gasse, rote Laternen, Garküchen mit Dampf, Läden und Schilder ohne lesbare Schrift; ein Mix aus Basar, alter Hofgasse und Nachtmarkt. Akos allein, von hinten, im Kurzarm-Hemd. Passanten ohne erkennbare Gesichter.
-- Bewegung: langsame Seitwärtsfahrt mit Parallax (Laternen vorne, Gasse hinten), er geht in die Tiefe
+- Bewegung: ruhige Fahrt hinter ihm her, er geht in die Tiefe der Gasse, Dampf steigt (Take 1, abgenommen 13.12.)
 - Ton: Garküchen, Stimmen, Wok
 - VO: Abends Chinatown. Ein bisschen Istanbul, ein bisschen Peking, ein bisschen Bangkok. (A-39)
 
